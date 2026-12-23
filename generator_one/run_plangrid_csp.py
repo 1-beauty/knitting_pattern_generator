@@ -5,7 +5,7 @@ Plan-Grid+CSP 基线：密集周期目标 + CP-SAT 全局约束投影。
 回应"补充 CSP/ILP 强约束生成基线"的评审意见。与 Plan-Grid 共享 PatternPlan
 与区域实现（直接复用其归档运行产物作为密集周期目标网格），将 H1–H8 硬约束
 编码为 CP-SAT 约束模型，以"与密集目标网格汉明距离最小"为目标函数做全局
-最优投影。对比链：Plan-Grid（无约束处理）→ Plan-Grid+Repair（局部贪心修复）
+投影（仅 OPTIMAL 状态表示已证明最优）。对比链：Plan-Grid（无约束处理）→ Plan-Grid+Repair（局部贪心修复）
 → Plan-Grid+CSP（全局约束投影）→ Ours（事件级编译，生成期维护约束）。
 
 - 协议 A（test_01–10）：目标网格 = outputs/runs/baseline_comparison_internal/
@@ -29,7 +29,6 @@ import argparse
 import json
 import shutil
 import sys
-import time
 from pathlib import Path
 
 import numpy as np
@@ -41,8 +40,7 @@ from ortools.sat.python import cp_model
 
 from core import actions
 from rules import check_physical, check_craft_actions
-from run_baselines import TEST_PROMPTS, evaluate_grid
-from pipeline import action_grid_to_rgb
+from constraint_model import build_hard_model, solve_model
 from utils.file_io import save_image
 
 REPO = Path(__file__).resolve().parent.parent
@@ -57,7 +55,6 @@ _B_KNIT = actions.idx("b_knit")
 _MISS = actions.idx("miss")
 _TUCK = actions.tuck_ids()
 _SPLIT = actions.split_ids()
-_CARRIER = actions.idx("carrier")
 
 
 def load_grid_bmp(bmp_path: Path) -> np.ndarray:
@@ -89,101 +86,41 @@ def build_domains(target: np.ndarray) -> dict:
     return domains
 
 
-def solve_projection(target: np.ndarray, time_limit: float = TIME_LIMIT):
-    """CP-SAT 全局投影：在满足 H1–H8 的可行空间中找与 target 汉明距离最小的网格。"""
-    rows, cols = target.shape
+def solve_projection(target: np.ndarray, time_limit: float = TIME_LIMIT,
+                     *, workers: int = 1, seed: int = 0):
+    """Project onto encoded H1-H8; distinguish feasible and optimal results.
+
+    The legacy API and minimum-Hamming objective are retained. Solver settings,
+    objective bound and status are returned for reproducibility. The shared hard
+    model is also available separately for scope/group-aware comparisons.
+    """
+    target = np.asarray(target)
+    if target.ndim != 2 or not all(target.shape):
+        raise ValueError("target must be a nonempty two-dimensional action grid")
     domains = build_domains(target)
-    m = cp_model.CpModel()
-
-    X, lit = {}, {}
-    for (i, j), dom in domains.items():
-        X[(i, j)] = m.NewIntVarFromDomain(
-            cp_model.Domain.FromValues(dom), f"x_{i}_{j}")
-        for a in dom:
-            b = m.NewBoolVar(f"b_{i}_{j}_{a}")
-            m.Add(X[(i, j)] == a).OnlyEnforceIf(b)
-            m.Add(X[(i, j)] != a).OnlyEnforceIf(b.Not())
-            lit[(i, j, a)] = b
-
-    # H2：下方支撑（起针行=最后一行除外）
-    for i in range(rows - 1):
-        for j in range(cols):
-            sup = [lit[(i + 1, j, s)] for s in domains[(i + 1, j)]
-                   if actions.supports_above(s)]
-            for a in domains[(i, j)]:
-                if actions.requires_support(a):
-                    m.AddBoolOr(sup).OnlyEnforceIf(lit[(i, j, a)])
-
-    # H5：同行移针目标冲突（对目标列 t 的来源至多一个）
-    xfer_sources = ((-1, "xfer_r1"), (1, "xfer_l1"), (0, "xfer_f_b"), (0, "xfer_b_f"))
-    for i in range(rows):
-        for t in range(cols):
-            srcs = []
-            for dj, ab in xfer_sources:
-                j = t - dj if dj else t
-                if 0 <= j < cols:
-                    ai = actions.idx_safe(ab, -1)
-                    if ai >= 0 and (i, j, ai) in lit:
-                        srcs.append(lit[(i, j, ai)])
-            if len(srcs) > 1:
-                m.Add(sum(srcs) <= 1)
-
-    # H6：同列连续 Tuck 不超过堆叠上限（窗口大小 = 上限+1）
-    limit = actions.max_vertical_stack(next(iter(_TUCK))) or 3
-    for j in range(cols):
-        for i in range(rows - limit):
-            m.Add(sum(lit[(k, j, a)] for k in range(i, i + limit + 1)
-                      for a in domains[(k, j)] if a in _TUCK) <= limit)
-
-    # H7：carrier（DROP 语义）上方不得存在可支撑动作
-    for (i, j), dom in domains.items():
-        if _CARRIER not in dom or i == 0:
-            continue
-        for up in range(i):
-            for a in domains[(up, j)]:
-                if actions.supports_above(a):
-                    m.Add(lit[(up, j, a)] == 0).OnlyEnforceIf(lit[(i, j, _CARRIER)])
-
-    # H8：同行不得同时存在两个方向的床间移针
-    xfb, xbf = actions.idx("xfer_f_b"), actions.idx("xfer_b_f")
-    for i in range(rows):
-        fb = [lit[(i, j, xfb)] for j in range(cols) if (i, j, xfb) in lit]
-        bf = [lit[(i, j, xbf)] for j in range(cols) if (i, j, xbf) in lit]
-        if fb and bf:
-            has_fb, has_bf = m.NewBoolVar(f"hfb_{i}"), m.NewBoolVar(f"hbf_{i}")
-            m.Add(sum(fb) >= 1).OnlyEnforceIf(has_fb)
-            m.Add(sum(fb) == 0).OnlyEnforceIf(has_fb.Not())
-            m.Add(sum(bf) >= 1).OnlyEnforceIf(has_bf)
-            m.Add(sum(bf) == 0).OnlyEnforceIf(has_bf.Not())
-            m.Add(has_fb + has_bf <= 1)
-
-    # 目标函数：与密集目标的匹配格数最大化（H1/H3 由动作域天然满足）
-    m.Maximize(sum(lit[(i, j, int(target[i, j]))]
-                   for i in range(rows) for j in range(cols)))
-
-    solver = cp_model.CpSolver()
-    solver.parameters.max_time_in_seconds = time_limit
-    solver.parameters.num_search_workers = 8
-    t0 = time.time()
-    status = solver.Solve(m)
-    elapsed = time.time() - t0
-
+    model, X, lit = build_hard_model(domains, target.shape)
+    # A forbidden target action (e.g. a boundary transfer) is absent from its
+    # filtered domain and contributes zero, rather than raising KeyError.
+    model.Maximize(sum(lit.get((i, j, int(target[i, j])), 0)
+                       for i, j in domains))
+    solver, status, metadata = solve_model(
+        model, time_limit=time_limit, workers=workers, seed=seed)
     if status not in (cp_model.OPTIMAL, cp_model.FEASIBLE):
-        raise RuntimeError(f"CP-SAT 不可行（状态={status}）——安全动作域被破坏")
-
+        raise RuntimeError(f"CP-SAT projection has no solution: {metadata['status']}")
     solved = np.zeros_like(target)
-    for (i, j) in domains:
+    for i, j in domains:
         solved[i, j] = solver.Value(X[(i, j)])
-    changed = int((solved != target).sum())
-    return solved, {
-        "status": "OPTIMAL" if status == cp_model.OPTIMAL else "FEASIBLE",
-        "objective_matches": int(solver.ObjectiveValue()),
-        "changed_cells": changed,
-        "solve_time": round(elapsed, 3),
-    }
+    metadata.update({
+        "objective_matches": int(round(solver.ObjectiveValue())),
+        "changed_cells": int((solved != target).sum()),
+    })
+    return solved, metadata
 
 
 def run_protocol_a():
+    from run_baselines import TEST_PROMPTS, evaluate_grid
+    from pipeline import action_grid_to_rgb
+
     print("=" * 70)
     print("协议 A：test_01–10，目标 = baseline_comparison_internal/*/plan_grid")
     print("=" * 70)
@@ -207,6 +144,11 @@ def run_protocol_a():
             "execution_time": info["solve_time"], "success": True,
             "target_hard": tgt_hard, "solver_status": info["status"],
             "changed_cells": info["changed_cells"],
+            "cell_churn_fraction": float(info["changed_cells"] / target.size),
+            "repair_passes": 1 if info["changed_cells"] else 0,
+            "human_edit_count": None,
+            "human_edit_count_status": "not_measured_no_human_edit_protocol",
+            "solver": info,
         })
         results.append(m)
 
@@ -236,6 +178,8 @@ def run_protocol_a():
 
 
 def run_protocol_b():
+    from pipeline import action_grid_to_rgb
+
     print("=" * 70)
     print("协议 B：ABL-01–08，复用 internal_baseline/abl_*_plangrid 同一份 plan")
     print("=" * 70)
@@ -266,7 +210,12 @@ def run_protocol_b():
         rows_out.append({
             "case": case, "target_hard": tgt_hard, "hard": len(hard_after),
             "craft": craft_after, "changed_cells": info["changed_cells"],
+            "cell_churn_fraction": float(info["changed_cells"] / target.size),
+            "repair_passes": 1 if info["changed_cells"] else 0,
+            "human_edit_count": None,
+            "human_edit_count_status": "not_measured_no_human_edit_protocol",
             "solve_time": info["solve_time"], "solver_status": info["status"],
+            "solver": info,
         })
         print("{:<10} {:>6} {:>6} {:>6} {:>8} {:>7}".format(
             case, tgt_hard, len(hard_after), craft_after,

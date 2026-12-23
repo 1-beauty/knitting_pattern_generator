@@ -289,6 +289,7 @@ def run_evaluation(
                 result = method_fn(llm_client, prompt)
                 grid = result["action_grid"]
                 exec_time = result.get("execution_time", time.time() - t0)
+                stats = result.get("statistics") or {}
 
                 metrics = evaluate_grid(grid, expected)
                 metrics["method"] = method_key
@@ -296,6 +297,11 @@ def run_evaluation(
                 metrics["test_id"] = test_id
                 metrics["prompt"] = prompt
                 metrics["execution_time"] = round(exec_time, 2)
+                metrics["repair_passes"] = int((stats.get("llm_repair") or {}).get("rounds", 0))
+                metrics["cell_churn"] = int((stats.get("llm_repair") or {}).get("edits", 0))
+                metrics["cell_churn_fraction"] = metrics["cell_churn"] / int(np.asarray(grid).size)
+                metrics["human_edit_count"] = None
+                metrics["human_edit_count_status"] = "not_measured_no_human_edit_protocol"
                 metrics["success"] = True
 
                 # Save output
