@@ -1,0 +1,2543 @@
+{
+  "protocol": "50-case expanded fixed-plan replay",
+  "warning": "8 frozen PatternPlans are cycled across 50 IDs. This is a compiler replay, not 50 independent semantic parses.",
+  "rows": [
+    {
+      "case_id": "sem_01",
+      "source_plan": "abl_01_pattern_plan.json",
+      "method": "full",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.8105072975158691,
+      "events": 36,
+      "cell_count": 436
+    },
+    {
+      "case_id": "sem_01",
+      "source_plan": "abl_01_pattern_plan.json",
+      "method": "no_repair",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.8066325187683105,
+      "events": 36,
+      "cell_count": 436
+    },
+    {
+      "case_id": "sem_01",
+      "source_plan": "abl_01_pattern_plan.json",
+      "method": "no_layer_clip",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.8181474208831787,
+      "events": 36,
+      "cell_count": 436
+    },
+    {
+      "case_id": "sem_01",
+      "source_plan": "abl_01_pattern_plan.json",
+      "method": "no_wave_pair",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.8361570835113525,
+      "events": 36,
+      "cell_count": 436
+    },
+    {
+      "case_id": "sem_01",
+      "source_plan": "abl_01_pattern_plan.json",
+      "method": "dense",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.2625610828399658,
+      "events": 0,
+      "cell_count": 436
+    },
+    {
+      "case_id": "sem_02",
+      "source_plan": "abl_02_pattern_plan.json",
+      "method": "full",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.6206350326538086,
+      "events": 108,
+      "cell_count": 352
+    },
+    {
+      "case_id": "sem_02",
+      "source_plan": "abl_02_pattern_plan.json",
+      "method": "no_repair",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.601677656173706,
+      "events": 108,
+      "cell_count": 352
+    },
+    {
+      "case_id": "sem_02",
+      "source_plan": "abl_02_pattern_plan.json",
+      "method": "no_layer_clip",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.5944132804870605,
+      "events": 108,
+      "cell_count": 352
+    },
+    {
+      "case_id": "sem_02",
+      "source_plan": "abl_02_pattern_plan.json",
+      "method": "no_wave_pair",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.62422776222229,
+      "events": 108,
+      "cell_count": 352
+    },
+    {
+      "case_id": "sem_02",
+      "source_plan": "abl_02_pattern_plan.json",
+      "method": "dense",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.2211132049560547,
+      "events": 0,
+      "cell_count": 360
+    },
+    {
+      "case_id": "sem_03",
+      "source_plan": "abl_03_pattern_plan.json",
+      "method": "full",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.815300703048706,
+      "events": 69,
+      "cell_count": 475
+    },
+    {
+      "case_id": "sem_03",
+      "source_plan": "abl_03_pattern_plan.json",
+      "method": "no_repair",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.7749476432800293,
+      "events": 69,
+      "cell_count": 475
+    },
+    {
+      "case_id": "sem_03",
+      "source_plan": "abl_03_pattern_plan.json",
+      "method": "no_layer_clip",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.7788708209991455,
+      "events": 69,
+      "cell_count": 475
+    },
+    {
+      "case_id": "sem_03",
+      "source_plan": "abl_03_pattern_plan.json",
+      "method": "no_wave_pair",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.8144428730010986,
+      "events": 69,
+      "cell_count": 475
+    },
+    {
+      "case_id": "sem_03",
+      "source_plan": "abl_03_pattern_plan.json",
+      "method": "dense",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.27794790267944336,
+      "events": 0,
+      "cell_count": 422
+    },
+    {
+      "case_id": "sem_04",
+      "source_plan": "abl_04_pattern_plan.json",
+      "method": "full",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.3279447555541992,
+      "events": 72,
+      "cell_count": 300
+    },
+    {
+      "case_id": "sem_04",
+      "source_plan": "abl_04_pattern_plan.json",
+      "method": "no_repair",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.3042171001434326,
+      "events": 72,
+      "cell_count": 300
+    },
+    {
+      "case_id": "sem_04",
+      "source_plan": "abl_04_pattern_plan.json",
+      "method": "no_layer_clip",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.30669665336608887,
+      "events": 72,
+      "cell_count": 300
+    },
+    {
+      "case_id": "sem_04",
+      "source_plan": "abl_04_pattern_plan.json",
+      "method": "no_wave_pair",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.3096952438354492,
+      "events": 72,
+      "cell_count": 300
+    },
+    {
+      "case_id": "sem_04",
+      "source_plan": "abl_04_pattern_plan.json",
+      "method": "dense",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.11631011962890625,
+      "events": 0,
+      "cell_count": 302
+    },
+    {
+      "case_id": "sem_05",
+      "source_plan": "abl_05_pattern_plan.json",
+      "method": "full",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.23666715621948242,
+      "events": 98,
+      "cell_count": 217
+    },
+    {
+      "case_id": "sem_05",
+      "source_plan": "abl_05_pattern_plan.json",
+      "method": "no_repair",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.22868108749389648,
+      "events": 98,
+      "cell_count": 217
+    },
+    {
+      "case_id": "sem_05",
+      "source_plan": "abl_05_pattern_plan.json",
+      "method": "no_layer_clip",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.2318122386932373,
+      "events": 98,
+      "cell_count": 217
+    },
+    {
+      "case_id": "sem_05",
+      "source_plan": "abl_05_pattern_plan.json",
+      "method": "no_wave_pair",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.25806307792663574,
+      "events": 98,
+      "cell_count": 217
+    },
+    {
+      "case_id": "sem_05",
+      "source_plan": "abl_05_pattern_plan.json",
+      "method": "dense",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.0870046615600586,
+      "events": 0,
+      "cell_count": 187
+    },
+    {
+      "case_id": "sem_06",
+      "source_plan": "abl_06_pattern_plan.json",
+      "method": "full",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.36269354820251465,
+      "events": 120,
+      "cell_count": 466
+    },
+    {
+      "case_id": "sem_06",
+      "source_plan": "abl_06_pattern_plan.json",
+      "method": "no_repair",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.36417579650878906,
+      "events": 120,
+      "cell_count": 466
+    },
+    {
+      "case_id": "sem_06",
+      "source_plan": "abl_06_pattern_plan.json",
+      "method": "no_layer_clip",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.3686521053314209,
+      "events": 120,
+      "cell_count": 466
+    },
+    {
+      "case_id": "sem_06",
+      "source_plan": "abl_06_pattern_plan.json",
+      "method": "no_wave_pair",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.3625986576080322,
+      "events": 120,
+      "cell_count": 466
+    },
+    {
+      "case_id": "sem_06",
+      "source_plan": "abl_06_pattern_plan.json",
+      "method": "dense",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.12058162689208984,
+      "events": 0,
+      "cell_count": 478
+    },
+    {
+      "case_id": "sem_07",
+      "source_plan": "abl_07_pattern_plan.json",
+      "method": "full",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.7014553546905518,
+      "events": 101,
+      "cell_count": 488
+    },
+    {
+      "case_id": "sem_07",
+      "source_plan": "abl_07_pattern_plan.json",
+      "method": "no_repair",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.6694037914276123,
+      "events": 101,
+      "cell_count": 488
+    },
+    {
+      "case_id": "sem_07",
+      "source_plan": "abl_07_pattern_plan.json",
+      "method": "no_layer_clip",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.6471905708312988,
+      "events": 101,
+      "cell_count": 488
+    },
+    {
+      "case_id": "sem_07",
+      "source_plan": "abl_07_pattern_plan.json",
+      "method": "no_wave_pair",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.663318395614624,
+      "events": 101,
+      "cell_count": 488
+    },
+    {
+      "case_id": "sem_07",
+      "source_plan": "abl_07_pattern_plan.json",
+      "method": "dense",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.23705196380615234,
+      "events": 0,
+      "cell_count": 452
+    },
+    {
+      "case_id": "sem_08",
+      "source_plan": "abl_08_pattern_plan.json",
+      "method": "full",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.5002610683441162,
+      "events": 24,
+      "cell_count": 167
+    },
+    {
+      "case_id": "sem_08",
+      "source_plan": "abl_08_pattern_plan.json",
+      "method": "no_repair",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.4936709403991699,
+      "events": 24,
+      "cell_count": 167
+    },
+    {
+      "case_id": "sem_08",
+      "source_plan": "abl_08_pattern_plan.json",
+      "method": "no_layer_clip",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.5173149108886719,
+      "events": 24,
+      "cell_count": 167
+    },
+    {
+      "case_id": "sem_08",
+      "source_plan": "abl_08_pattern_plan.json",
+      "method": "no_wave_pair",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.5009381771087646,
+      "events": 24,
+      "cell_count": 167
+    },
+    {
+      "case_id": "sem_08",
+      "source_plan": "abl_08_pattern_plan.json",
+      "method": "dense",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.19422149658203125,
+      "events": 0,
+      "cell_count": 131
+    },
+    {
+      "case_id": "sem_09",
+      "source_plan": "abl_01_pattern_plan.json",
+      "method": "full",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.7984049320220947,
+      "events": 36,
+      "cell_count": 436
+    },
+    {
+      "case_id": "sem_09",
+      "source_plan": "abl_01_pattern_plan.json",
+      "method": "no_repair",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.8082430362701416,
+      "events": 36,
+      "cell_count": 436
+    },
+    {
+      "case_id": "sem_09",
+      "source_plan": "abl_01_pattern_plan.json",
+      "method": "no_layer_clip",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.8759059906005859,
+      "events": 36,
+      "cell_count": 436
+    },
+    {
+      "case_id": "sem_09",
+      "source_plan": "abl_01_pattern_plan.json",
+      "method": "no_wave_pair",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.8118724822998047,
+      "events": 36,
+      "cell_count": 436
+    },
+    {
+      "case_id": "sem_09",
+      "source_plan": "abl_01_pattern_plan.json",
+      "method": "dense",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.2960648536682129,
+      "events": 0,
+      "cell_count": 436
+    },
+    {
+      "case_id": "sem_10",
+      "source_plan": "abl_02_pattern_plan.json",
+      "method": "full",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.6445894241333008,
+      "events": 108,
+      "cell_count": 352
+    },
+    {
+      "case_id": "sem_10",
+      "source_plan": "abl_02_pattern_plan.json",
+      "method": "no_repair",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.6360437870025635,
+      "events": 108,
+      "cell_count": 352
+    },
+    {
+      "case_id": "sem_10",
+      "source_plan": "abl_02_pattern_plan.json",
+      "method": "no_layer_clip",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.6153957843780518,
+      "events": 108,
+      "cell_count": 352
+    },
+    {
+      "case_id": "sem_10",
+      "source_plan": "abl_02_pattern_plan.json",
+      "method": "no_wave_pair",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.6368410587310791,
+      "events": 108,
+      "cell_count": 352
+    },
+    {
+      "case_id": "sem_10",
+      "source_plan": "abl_02_pattern_plan.json",
+      "method": "dense",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.214036226272583,
+      "events": 0,
+      "cell_count": 360
+    },
+    {
+      "case_id": "sem_11",
+      "source_plan": "abl_03_pattern_plan.json",
+      "method": "full",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.8347866535186768,
+      "events": 69,
+      "cell_count": 475
+    },
+    {
+      "case_id": "sem_11",
+      "source_plan": "abl_03_pattern_plan.json",
+      "method": "no_repair",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.8288605213165283,
+      "events": 69,
+      "cell_count": 475
+    },
+    {
+      "case_id": "sem_11",
+      "source_plan": "abl_03_pattern_plan.json",
+      "method": "no_layer_clip",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.8163721561431885,
+      "events": 69,
+      "cell_count": 475
+    },
+    {
+      "case_id": "sem_11",
+      "source_plan": "abl_03_pattern_plan.json",
+      "method": "no_wave_pair",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.7626802921295166,
+      "events": 69,
+      "cell_count": 475
+    },
+    {
+      "case_id": "sem_11",
+      "source_plan": "abl_03_pattern_plan.json",
+      "method": "dense",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.3017253875732422,
+      "events": 0,
+      "cell_count": 422
+    },
+    {
+      "case_id": "sem_12",
+      "source_plan": "abl_04_pattern_plan.json",
+      "method": "full",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.3183937072753906,
+      "events": 72,
+      "cell_count": 300
+    },
+    {
+      "case_id": "sem_12",
+      "source_plan": "abl_04_pattern_plan.json",
+      "method": "no_repair",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.3108351230621338,
+      "events": 72,
+      "cell_count": 300
+    },
+    {
+      "case_id": "sem_12",
+      "source_plan": "abl_04_pattern_plan.json",
+      "method": "no_layer_clip",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.3096885681152344,
+      "events": 72,
+      "cell_count": 300
+    },
+    {
+      "case_id": "sem_12",
+      "source_plan": "abl_04_pattern_plan.json",
+      "method": "no_wave_pair",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.32909512519836426,
+      "events": 72,
+      "cell_count": 300
+    },
+    {
+      "case_id": "sem_12",
+      "source_plan": "abl_04_pattern_plan.json",
+      "method": "dense",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.11403346061706543,
+      "events": 0,
+      "cell_count": 302
+    },
+    {
+      "case_id": "sem_13",
+      "source_plan": "abl_05_pattern_plan.json",
+      "method": "full",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.2510397434234619,
+      "events": 98,
+      "cell_count": 217
+    },
+    {
+      "case_id": "sem_13",
+      "source_plan": "abl_05_pattern_plan.json",
+      "method": "no_repair",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.22864317893981934,
+      "events": 98,
+      "cell_count": 217
+    },
+    {
+      "case_id": "sem_13",
+      "source_plan": "abl_05_pattern_plan.json",
+      "method": "no_layer_clip",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.23556780815124512,
+      "events": 98,
+      "cell_count": 217
+    },
+    {
+      "case_id": "sem_13",
+      "source_plan": "abl_05_pattern_plan.json",
+      "method": "no_wave_pair",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.23856902122497559,
+      "events": 98,
+      "cell_count": 217
+    },
+    {
+      "case_id": "sem_13",
+      "source_plan": "abl_05_pattern_plan.json",
+      "method": "dense",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.08051824569702148,
+      "events": 0,
+      "cell_count": 187
+    },
+    {
+      "case_id": "sem_14",
+      "source_plan": "abl_06_pattern_plan.json",
+      "method": "full",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.3841826915740967,
+      "events": 120,
+      "cell_count": 466
+    },
+    {
+      "case_id": "sem_14",
+      "source_plan": "abl_06_pattern_plan.json",
+      "method": "no_repair",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.37606287002563477,
+      "events": 120,
+      "cell_count": 466
+    },
+    {
+      "case_id": "sem_14",
+      "source_plan": "abl_06_pattern_plan.json",
+      "method": "no_layer_clip",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.3592820167541504,
+      "events": 120,
+      "cell_count": 466
+    },
+    {
+      "case_id": "sem_14",
+      "source_plan": "abl_06_pattern_plan.json",
+      "method": "no_wave_pair",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.38494348526000977,
+      "events": 120,
+      "cell_count": 466
+    },
+    {
+      "case_id": "sem_14",
+      "source_plan": "abl_06_pattern_plan.json",
+      "method": "dense",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.12105512619018555,
+      "events": 0,
+      "cell_count": 478
+    },
+    {
+      "case_id": "sem_15",
+      "source_plan": "abl_07_pattern_plan.json",
+      "method": "full",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.6646144390106201,
+      "events": 101,
+      "cell_count": 488
+    },
+    {
+      "case_id": "sem_15",
+      "source_plan": "abl_07_pattern_plan.json",
+      "method": "no_repair",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.6545467376708984,
+      "events": 101,
+      "cell_count": 488
+    },
+    {
+      "case_id": "sem_15",
+      "source_plan": "abl_07_pattern_plan.json",
+      "method": "no_layer_clip",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.7038013935089111,
+      "events": 101,
+      "cell_count": 488
+    },
+    {
+      "case_id": "sem_15",
+      "source_plan": "abl_07_pattern_plan.json",
+      "method": "no_wave_pair",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.6884348392486572,
+      "events": 101,
+      "cell_count": 488
+    },
+    {
+      "case_id": "sem_15",
+      "source_plan": "abl_07_pattern_plan.json",
+      "method": "dense",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.2282848358154297,
+      "events": 0,
+      "cell_count": 452
+    },
+    {
+      "case_id": "sem_16",
+      "source_plan": "abl_08_pattern_plan.json",
+      "method": "full",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.49354052543640137,
+      "events": 24,
+      "cell_count": 167
+    },
+    {
+      "case_id": "sem_16",
+      "source_plan": "abl_08_pattern_plan.json",
+      "method": "no_repair",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.5042436122894287,
+      "events": 24,
+      "cell_count": 167
+    },
+    {
+      "case_id": "sem_16",
+      "source_plan": "abl_08_pattern_plan.json",
+      "method": "no_layer_clip",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.4765892028808594,
+      "events": 24,
+      "cell_count": 167
+    },
+    {
+      "case_id": "sem_16",
+      "source_plan": "abl_08_pattern_plan.json",
+      "method": "no_wave_pair",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.4933803081512451,
+      "events": 24,
+      "cell_count": 167
+    },
+    {
+      "case_id": "sem_16",
+      "source_plan": "abl_08_pattern_plan.json",
+      "method": "dense",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.18513083457946777,
+      "events": 0,
+      "cell_count": 131
+    },
+    {
+      "case_id": "sem_17",
+      "source_plan": "abl_01_pattern_plan.json",
+      "method": "full",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.8372893333435059,
+      "events": 36,
+      "cell_count": 436
+    },
+    {
+      "case_id": "sem_17",
+      "source_plan": "abl_01_pattern_plan.json",
+      "method": "no_repair",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.8473622798919678,
+      "events": 36,
+      "cell_count": 436
+    },
+    {
+      "case_id": "sem_17",
+      "source_plan": "abl_01_pattern_plan.json",
+      "method": "no_layer_clip",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.8487484455108643,
+      "events": 36,
+      "cell_count": 436
+    },
+    {
+      "case_id": "sem_17",
+      "source_plan": "abl_01_pattern_plan.json",
+      "method": "no_wave_pair",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.7824587821960449,
+      "events": 36,
+      "cell_count": 436
+    },
+    {
+      "case_id": "sem_17",
+      "source_plan": "abl_01_pattern_plan.json",
+      "method": "dense",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.2703073024749756,
+      "events": 0,
+      "cell_count": 436
+    },
+    {
+      "case_id": "sem_18",
+      "source_plan": "abl_02_pattern_plan.json",
+      "method": "full",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.6359622478485107,
+      "events": 108,
+      "cell_count": 352
+    },
+    {
+      "case_id": "sem_18",
+      "source_plan": "abl_02_pattern_plan.json",
+      "method": "no_repair",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.6424980163574219,
+      "events": 108,
+      "cell_count": 352
+    },
+    {
+      "case_id": "sem_18",
+      "source_plan": "abl_02_pattern_plan.json",
+      "method": "no_layer_clip",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.6151130199432373,
+      "events": 108,
+      "cell_count": 352
+    },
+    {
+      "case_id": "sem_18",
+      "source_plan": "abl_02_pattern_plan.json",
+      "method": "no_wave_pair",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.6211533546447754,
+      "events": 108,
+      "cell_count": 352
+    },
+    {
+      "case_id": "sem_18",
+      "source_plan": "abl_02_pattern_plan.json",
+      "method": "dense",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.20560765266418457,
+      "events": 0,
+      "cell_count": 360
+    },
+    {
+      "case_id": "sem_19",
+      "source_plan": "abl_03_pattern_plan.json",
+      "method": "full",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.7986934185028076,
+      "events": 69,
+      "cell_count": 475
+    },
+    {
+      "case_id": "sem_19",
+      "source_plan": "abl_03_pattern_plan.json",
+      "method": "no_repair",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.8074746131896973,
+      "events": 69,
+      "cell_count": 475
+    },
+    {
+      "case_id": "sem_19",
+      "source_plan": "abl_03_pattern_plan.json",
+      "method": "no_layer_clip",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.7908740043640137,
+      "events": 69,
+      "cell_count": 475
+    },
+    {
+      "case_id": "sem_19",
+      "source_plan": "abl_03_pattern_plan.json",
+      "method": "no_wave_pair",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.781421422958374,
+      "events": 69,
+      "cell_count": 475
+    },
+    {
+      "case_id": "sem_19",
+      "source_plan": "abl_03_pattern_plan.json",
+      "method": "dense",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.2661921977996826,
+      "events": 0,
+      "cell_count": 422
+    },
+    {
+      "case_id": "sem_20",
+      "source_plan": "abl_04_pattern_plan.json",
+      "method": "full",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.30376768112182617,
+      "events": 72,
+      "cell_count": 300
+    },
+    {
+      "case_id": "sem_20",
+      "source_plan": "abl_04_pattern_plan.json",
+      "method": "no_repair",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.32395434379577637,
+      "events": 72,
+      "cell_count": 300
+    },
+    {
+      "case_id": "sem_20",
+      "source_plan": "abl_04_pattern_plan.json",
+      "method": "no_layer_clip",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.3115992546081543,
+      "events": 72,
+      "cell_count": 300
+    },
+    {
+      "case_id": "sem_20",
+      "source_plan": "abl_04_pattern_plan.json",
+      "method": "no_wave_pair",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.31819868087768555,
+      "events": 72,
+      "cell_count": 300
+    },
+    {
+      "case_id": "sem_20",
+      "source_plan": "abl_04_pattern_plan.json",
+      "method": "dense",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.11401629447937012,
+      "events": 0,
+      "cell_count": 302
+    },
+    {
+      "case_id": "sem_21",
+      "source_plan": "abl_05_pattern_plan.json",
+      "method": "full",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.2402176856994629,
+      "events": 98,
+      "cell_count": 217
+    },
+    {
+      "case_id": "sem_21",
+      "source_plan": "abl_05_pattern_plan.json",
+      "method": "no_repair",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.23774313926696777,
+      "events": 98,
+      "cell_count": 217
+    },
+    {
+      "case_id": "sem_21",
+      "source_plan": "abl_05_pattern_plan.json",
+      "method": "no_layer_clip",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.2483201026916504,
+      "events": 98,
+      "cell_count": 217
+    },
+    {
+      "case_id": "sem_21",
+      "source_plan": "abl_05_pattern_plan.json",
+      "method": "no_wave_pair",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.23965024948120117,
+      "events": 98,
+      "cell_count": 217
+    },
+    {
+      "case_id": "sem_21",
+      "source_plan": "abl_05_pattern_plan.json",
+      "method": "dense",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.07966160774230957,
+      "events": 0,
+      "cell_count": 187
+    },
+    {
+      "case_id": "sem_22",
+      "source_plan": "abl_06_pattern_plan.json",
+      "method": "full",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.36809206008911133,
+      "events": 120,
+      "cell_count": 466
+    },
+    {
+      "case_id": "sem_22",
+      "source_plan": "abl_06_pattern_plan.json",
+      "method": "no_repair",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.3650786876678467,
+      "events": 120,
+      "cell_count": 466
+    },
+    {
+      "case_id": "sem_22",
+      "source_plan": "abl_06_pattern_plan.json",
+      "method": "no_layer_clip",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.36622142791748047,
+      "events": 120,
+      "cell_count": 466
+    },
+    {
+      "case_id": "sem_22",
+      "source_plan": "abl_06_pattern_plan.json",
+      "method": "no_wave_pair",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.3698122501373291,
+      "events": 120,
+      "cell_count": 466
+    },
+    {
+      "case_id": "sem_22",
+      "source_plan": "abl_06_pattern_plan.json",
+      "method": "dense",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.11964249610900879,
+      "events": 0,
+      "cell_count": 478
+    },
+    {
+      "case_id": "sem_23",
+      "source_plan": "abl_07_pattern_plan.json",
+      "method": "full",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.7028923034667969,
+      "events": 101,
+      "cell_count": 488
+    },
+    {
+      "case_id": "sem_23",
+      "source_plan": "abl_07_pattern_plan.json",
+      "method": "no_repair",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.6917121410369873,
+      "events": 101,
+      "cell_count": 488
+    },
+    {
+      "case_id": "sem_23",
+      "source_plan": "abl_07_pattern_plan.json",
+      "method": "no_layer_clip",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.7131741046905518,
+      "events": 101,
+      "cell_count": 488
+    },
+    {
+      "case_id": "sem_23",
+      "source_plan": "abl_07_pattern_plan.json",
+      "method": "no_wave_pair",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.7292561531066895,
+      "events": 101,
+      "cell_count": 488
+    },
+    {
+      "case_id": "sem_23",
+      "source_plan": "abl_07_pattern_plan.json",
+      "method": "dense",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.23272180557250977,
+      "events": 0,
+      "cell_count": 452
+    },
+    {
+      "case_id": "sem_24",
+      "source_plan": "abl_08_pattern_plan.json",
+      "method": "full",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.5000710487365723,
+      "events": 24,
+      "cell_count": 167
+    },
+    {
+      "case_id": "sem_24",
+      "source_plan": "abl_08_pattern_plan.json",
+      "method": "no_repair",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.5189049243927002,
+      "events": 24,
+      "cell_count": 167
+    },
+    {
+      "case_id": "sem_24",
+      "source_plan": "abl_08_pattern_plan.json",
+      "method": "no_layer_clip",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.4924633502960205,
+      "events": 24,
+      "cell_count": 167
+    },
+    {
+      "case_id": "sem_24",
+      "source_plan": "abl_08_pattern_plan.json",
+      "method": "no_wave_pair",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.4832882881164551,
+      "events": 24,
+      "cell_count": 167
+    },
+    {
+      "case_id": "sem_24",
+      "source_plan": "abl_08_pattern_plan.json",
+      "method": "dense",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.17064166069030762,
+      "events": 0,
+      "cell_count": 131
+    },
+    {
+      "case_id": "sem_25",
+      "source_plan": "abl_01_pattern_plan.json",
+      "method": "full",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.8028435707092285,
+      "events": 36,
+      "cell_count": 436
+    },
+    {
+      "case_id": "sem_25",
+      "source_plan": "abl_01_pattern_plan.json",
+      "method": "no_repair",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.8340535163879395,
+      "events": 36,
+      "cell_count": 436
+    },
+    {
+      "case_id": "sem_25",
+      "source_plan": "abl_01_pattern_plan.json",
+      "method": "no_layer_clip",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.8507099151611328,
+      "events": 36,
+      "cell_count": 436
+    },
+    {
+      "case_id": "sem_25",
+      "source_plan": "abl_01_pattern_plan.json",
+      "method": "no_wave_pair",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.8457722663879395,
+      "events": 36,
+      "cell_count": 436
+    },
+    {
+      "case_id": "sem_25",
+      "source_plan": "abl_01_pattern_plan.json",
+      "method": "dense",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.27255797386169434,
+      "events": 0,
+      "cell_count": 436
+    },
+    {
+      "case_id": "sem_26",
+      "source_plan": "abl_02_pattern_plan.json",
+      "method": "full",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.6182351112365723,
+      "events": 108,
+      "cell_count": 352
+    },
+    {
+      "case_id": "sem_26",
+      "source_plan": "abl_02_pattern_plan.json",
+      "method": "no_repair",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.5865192413330078,
+      "events": 108,
+      "cell_count": 352
+    },
+    {
+      "case_id": "sem_26",
+      "source_plan": "abl_02_pattern_plan.json",
+      "method": "no_layer_clip",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.6204793453216553,
+      "events": 108,
+      "cell_count": 352
+    },
+    {
+      "case_id": "sem_26",
+      "source_plan": "abl_02_pattern_plan.json",
+      "method": "no_wave_pair",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.623852014541626,
+      "events": 108,
+      "cell_count": 352
+    },
+    {
+      "case_id": "sem_26",
+      "source_plan": "abl_02_pattern_plan.json",
+      "method": "dense",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.21358394622802734,
+      "events": 0,
+      "cell_count": 360
+    },
+    {
+      "case_id": "sem_27",
+      "source_plan": "abl_03_pattern_plan.json",
+      "method": "full",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.8276853561401367,
+      "events": 69,
+      "cell_count": 475
+    },
+    {
+      "case_id": "sem_27",
+      "source_plan": "abl_03_pattern_plan.json",
+      "method": "no_repair",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.7857255935668945,
+      "events": 69,
+      "cell_count": 475
+    },
+    {
+      "case_id": "sem_27",
+      "source_plan": "abl_03_pattern_plan.json",
+      "method": "no_layer_clip",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.7263474464416504,
+      "events": 69,
+      "cell_count": 475
+    },
+    {
+      "case_id": "sem_27",
+      "source_plan": "abl_03_pattern_plan.json",
+      "method": "no_wave_pair",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.8206591606140137,
+      "events": 69,
+      "cell_count": 475
+    },
+    {
+      "case_id": "sem_27",
+      "source_plan": "abl_03_pattern_plan.json",
+      "method": "dense",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.2932870388031006,
+      "events": 0,
+      "cell_count": 422
+    },
+    {
+      "case_id": "sem_28",
+      "source_plan": "abl_04_pattern_plan.json",
+      "method": "full",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.3186476230621338,
+      "events": 72,
+      "cell_count": 300
+    },
+    {
+      "case_id": "sem_28",
+      "source_plan": "abl_04_pattern_plan.json",
+      "method": "no_repair",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.3096022605895996,
+      "events": 72,
+      "cell_count": 300
+    },
+    {
+      "case_id": "sem_28",
+      "source_plan": "abl_04_pattern_plan.json",
+      "method": "no_layer_clip",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.29975152015686035,
+      "events": 72,
+      "cell_count": 300
+    },
+    {
+      "case_id": "sem_28",
+      "source_plan": "abl_04_pattern_plan.json",
+      "method": "no_wave_pair",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.29871416091918945,
+      "events": 72,
+      "cell_count": 300
+    },
+    {
+      "case_id": "sem_28",
+      "source_plan": "abl_04_pattern_plan.json",
+      "method": "dense",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.10151505470275879,
+      "events": 0,
+      "cell_count": 302
+    },
+    {
+      "case_id": "sem_29",
+      "source_plan": "abl_05_pattern_plan.json",
+      "method": "full",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.2325880527496338,
+      "events": 98,
+      "cell_count": 217
+    },
+    {
+      "case_id": "sem_29",
+      "source_plan": "abl_05_pattern_plan.json",
+      "method": "no_repair",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.21956801414489746,
+      "events": 98,
+      "cell_count": 217
+    },
+    {
+      "case_id": "sem_29",
+      "source_plan": "abl_05_pattern_plan.json",
+      "method": "no_layer_clip",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.21954965591430664,
+      "events": 98,
+      "cell_count": 217
+    },
+    {
+      "case_id": "sem_29",
+      "source_plan": "abl_05_pattern_plan.json",
+      "method": "no_wave_pair",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.2461848258972168,
+      "events": 98,
+      "cell_count": 217
+    },
+    {
+      "case_id": "sem_29",
+      "source_plan": "abl_05_pattern_plan.json",
+      "method": "dense",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.0780942440032959,
+      "events": 0,
+      "cell_count": 187
+    },
+    {
+      "case_id": "sem_30",
+      "source_plan": "abl_06_pattern_plan.json",
+      "method": "full",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.36499595642089844,
+      "events": 120,
+      "cell_count": 466
+    },
+    {
+      "case_id": "sem_30",
+      "source_plan": "abl_06_pattern_plan.json",
+      "method": "no_repair",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.3522181510925293,
+      "events": 120,
+      "cell_count": 466
+    },
+    {
+      "case_id": "sem_30",
+      "source_plan": "abl_06_pattern_plan.json",
+      "method": "no_layer_clip",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.3610880374908447,
+      "events": 120,
+      "cell_count": 466
+    },
+    {
+      "case_id": "sem_30",
+      "source_plan": "abl_06_pattern_plan.json",
+      "method": "no_wave_pair",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.3928518295288086,
+      "events": 120,
+      "cell_count": 466
+    },
+    {
+      "case_id": "sem_30",
+      "source_plan": "abl_06_pattern_plan.json",
+      "method": "dense",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.1221764087677002,
+      "events": 0,
+      "cell_count": 478
+    },
+    {
+      "case_id": "sem_31",
+      "source_plan": "abl_07_pattern_plan.json",
+      "method": "full",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.7488775253295898,
+      "events": 101,
+      "cell_count": 488
+    },
+    {
+      "case_id": "sem_31",
+      "source_plan": "abl_07_pattern_plan.json",
+      "method": "no_repair",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.6928927898406982,
+      "events": 101,
+      "cell_count": 488
+    },
+    {
+      "case_id": "sem_31",
+      "source_plan": "abl_07_pattern_plan.json",
+      "method": "no_layer_clip",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.6967203617095947,
+      "events": 101,
+      "cell_count": 488
+    },
+    {
+      "case_id": "sem_31",
+      "source_plan": "abl_07_pattern_plan.json",
+      "method": "no_wave_pair",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.7050595283508301,
+      "events": 101,
+      "cell_count": 488
+    },
+    {
+      "case_id": "sem_31",
+      "source_plan": "abl_07_pattern_plan.json",
+      "method": "dense",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.24390339851379395,
+      "events": 0,
+      "cell_count": 452
+    },
+    {
+      "case_id": "sem_32",
+      "source_plan": "abl_08_pattern_plan.json",
+      "method": "full",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.5112321376800537,
+      "events": 24,
+      "cell_count": 167
+    },
+    {
+      "case_id": "sem_32",
+      "source_plan": "abl_08_pattern_plan.json",
+      "method": "no_repair",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.5131442546844482,
+      "events": 24,
+      "cell_count": 167
+    },
+    {
+      "case_id": "sem_32",
+      "source_plan": "abl_08_pattern_plan.json",
+      "method": "no_layer_clip",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.47863292694091797,
+      "events": 24,
+      "cell_count": 167
+    },
+    {
+      "case_id": "sem_32",
+      "source_plan": "abl_08_pattern_plan.json",
+      "method": "no_wave_pair",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.49309253692626953,
+      "events": 24,
+      "cell_count": 167
+    },
+    {
+      "case_id": "sem_32",
+      "source_plan": "abl_08_pattern_plan.json",
+      "method": "dense",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.17603373527526855,
+      "events": 0,
+      "cell_count": 131
+    },
+    {
+      "case_id": "sem_33",
+      "source_plan": "abl_01_pattern_plan.json",
+      "method": "full",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.7981102466583252,
+      "events": 36,
+      "cell_count": 436
+    },
+    {
+      "case_id": "sem_33",
+      "source_plan": "abl_01_pattern_plan.json",
+      "method": "no_repair",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.8028292655944824,
+      "events": 36,
+      "cell_count": 436
+    },
+    {
+      "case_id": "sem_33",
+      "source_plan": "abl_01_pattern_plan.json",
+      "method": "no_layer_clip",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.8055188655853271,
+      "events": 36,
+      "cell_count": 436
+    },
+    {
+      "case_id": "sem_33",
+      "source_plan": "abl_01_pattern_plan.json",
+      "method": "no_wave_pair",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.8415675163269043,
+      "events": 36,
+      "cell_count": 436
+    },
+    {
+      "case_id": "sem_33",
+      "source_plan": "abl_01_pattern_plan.json",
+      "method": "dense",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.27323484420776367,
+      "events": 0,
+      "cell_count": 436
+    },
+    {
+      "case_id": "sem_34",
+      "source_plan": "abl_02_pattern_plan.json",
+      "method": "full",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.6688477993011475,
+      "events": 108,
+      "cell_count": 352
+    },
+    {
+      "case_id": "sem_34",
+      "source_plan": "abl_02_pattern_plan.json",
+      "method": "no_repair",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.6104252338409424,
+      "events": 108,
+      "cell_count": 352
+    },
+    {
+      "case_id": "sem_34",
+      "source_plan": "abl_02_pattern_plan.json",
+      "method": "no_layer_clip",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.675234317779541,
+      "events": 108,
+      "cell_count": 352
+    },
+    {
+      "case_id": "sem_34",
+      "source_plan": "abl_02_pattern_plan.json",
+      "method": "no_wave_pair",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.7474081516265869,
+      "events": 108,
+      "cell_count": 352
+    },
+    {
+      "case_id": "sem_34",
+      "source_plan": "abl_02_pattern_plan.json",
+      "method": "dense",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.21808862686157227,
+      "events": 0,
+      "cell_count": 360
+    },
+    {
+      "case_id": "sem_35",
+      "source_plan": "abl_03_pattern_plan.json",
+      "method": "full",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.850163459777832,
+      "events": 69,
+      "cell_count": 475
+    },
+    {
+      "case_id": "sem_35",
+      "source_plan": "abl_03_pattern_plan.json",
+      "method": "no_repair",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.8109593391418457,
+      "events": 69,
+      "cell_count": 475
+    },
+    {
+      "case_id": "sem_35",
+      "source_plan": "abl_03_pattern_plan.json",
+      "method": "no_layer_clip",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.7851519584655762,
+      "events": 69,
+      "cell_count": 475
+    },
+    {
+      "case_id": "sem_35",
+      "source_plan": "abl_03_pattern_plan.json",
+      "method": "no_wave_pair",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.808351993560791,
+      "events": 69,
+      "cell_count": 475
+    },
+    {
+      "case_id": "sem_35",
+      "source_plan": "abl_03_pattern_plan.json",
+      "method": "dense",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.3263087272644043,
+      "events": 0,
+      "cell_count": 422
+    },
+    {
+      "case_id": "sem_36",
+      "source_plan": "abl_04_pattern_plan.json",
+      "method": "full",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.34670186042785645,
+      "events": 72,
+      "cell_count": 300
+    },
+    {
+      "case_id": "sem_36",
+      "source_plan": "abl_04_pattern_plan.json",
+      "method": "no_repair",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.33382105827331543,
+      "events": 72,
+      "cell_count": 300
+    },
+    {
+      "case_id": "sem_36",
+      "source_plan": "abl_04_pattern_plan.json",
+      "method": "no_layer_clip",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.3296968936920166,
+      "events": 72,
+      "cell_count": 300
+    },
+    {
+      "case_id": "sem_36",
+      "source_plan": "abl_04_pattern_plan.json",
+      "method": "no_wave_pair",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.3561699390411377,
+      "events": 72,
+      "cell_count": 300
+    },
+    {
+      "case_id": "sem_36",
+      "source_plan": "abl_04_pattern_plan.json",
+      "method": "dense",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.11559867858886719,
+      "events": 0,
+      "cell_count": 302
+    },
+    {
+      "case_id": "sem_37",
+      "source_plan": "abl_05_pattern_plan.json",
+      "method": "full",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.29082584381103516,
+      "events": 98,
+      "cell_count": 217
+    },
+    {
+      "case_id": "sem_37",
+      "source_plan": "abl_05_pattern_plan.json",
+      "method": "no_repair",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.24328398704528809,
+      "events": 98,
+      "cell_count": 217
+    },
+    {
+      "case_id": "sem_37",
+      "source_plan": "abl_05_pattern_plan.json",
+      "method": "no_layer_clip",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.2491626739501953,
+      "events": 98,
+      "cell_count": 217
+    },
+    {
+      "case_id": "sem_37",
+      "source_plan": "abl_05_pattern_plan.json",
+      "method": "no_wave_pair",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.23919272422790527,
+      "events": 98,
+      "cell_count": 217
+    },
+    {
+      "case_id": "sem_37",
+      "source_plan": "abl_05_pattern_plan.json",
+      "method": "dense",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.09085273742675781,
+      "events": 0,
+      "cell_count": 187
+    },
+    {
+      "case_id": "sem_38",
+      "source_plan": "abl_06_pattern_plan.json",
+      "method": "full",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.43126940727233887,
+      "events": 120,
+      "cell_count": 466
+    },
+    {
+      "case_id": "sem_38",
+      "source_plan": "abl_06_pattern_plan.json",
+      "method": "no_repair",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.3980095386505127,
+      "events": 120,
+      "cell_count": 466
+    },
+    {
+      "case_id": "sem_38",
+      "source_plan": "abl_06_pattern_plan.json",
+      "method": "no_layer_clip",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.38263440132141113,
+      "events": 120,
+      "cell_count": 466
+    },
+    {
+      "case_id": "sem_38",
+      "source_plan": "abl_06_pattern_plan.json",
+      "method": "no_wave_pair",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.3772413730621338,
+      "events": 120,
+      "cell_count": 466
+    },
+    {
+      "case_id": "sem_38",
+      "source_plan": "abl_06_pattern_plan.json",
+      "method": "dense",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.11303997039794922,
+      "events": 0,
+      "cell_count": 478
+    },
+    {
+      "case_id": "sem_39",
+      "source_plan": "abl_07_pattern_plan.json",
+      "method": "full",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.7634258270263672,
+      "events": 101,
+      "cell_count": 488
+    },
+    {
+      "case_id": "sem_39",
+      "source_plan": "abl_07_pattern_plan.json",
+      "method": "no_repair",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.6965310573577881,
+      "events": 101,
+      "cell_count": 488
+    },
+    {
+      "case_id": "sem_39",
+      "source_plan": "abl_07_pattern_plan.json",
+      "method": "no_layer_clip",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.7012686729431152,
+      "events": 101,
+      "cell_count": 488
+    },
+    {
+      "case_id": "sem_39",
+      "source_plan": "abl_07_pattern_plan.json",
+      "method": "no_wave_pair",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.7377336025238037,
+      "events": 101,
+      "cell_count": 488
+    },
+    {
+      "case_id": "sem_39",
+      "source_plan": "abl_07_pattern_plan.json",
+      "method": "dense",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.26749205589294434,
+      "events": 0,
+      "cell_count": 452
+    },
+    {
+      "case_id": "sem_40",
+      "source_plan": "abl_08_pattern_plan.json",
+      "method": "full",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.5686013698577881,
+      "events": 24,
+      "cell_count": 167
+    },
+    {
+      "case_id": "sem_40",
+      "source_plan": "abl_08_pattern_plan.json",
+      "method": "no_repair",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.5392265319824219,
+      "events": 24,
+      "cell_count": 167
+    },
+    {
+      "case_id": "sem_40",
+      "source_plan": "abl_08_pattern_plan.json",
+      "method": "no_layer_clip",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.5262165069580078,
+      "events": 24,
+      "cell_count": 167
+    },
+    {
+      "case_id": "sem_40",
+      "source_plan": "abl_08_pattern_plan.json",
+      "method": "no_wave_pair",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.5166580677032471,
+      "events": 24,
+      "cell_count": 167
+    },
+    {
+      "case_id": "sem_40",
+      "source_plan": "abl_08_pattern_plan.json",
+      "method": "dense",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.2635197639465332,
+      "events": 0,
+      "cell_count": 131
+    },
+    {
+      "case_id": "sem_41",
+      "source_plan": "abl_01_pattern_plan.json",
+      "method": "full",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.8218662738800049,
+      "events": 36,
+      "cell_count": 436
+    },
+    {
+      "case_id": "sem_41",
+      "source_plan": "abl_01_pattern_plan.json",
+      "method": "no_repair",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.8547332286834717,
+      "events": 36,
+      "cell_count": 436
+    },
+    {
+      "case_id": "sem_41",
+      "source_plan": "abl_01_pattern_plan.json",
+      "method": "no_layer_clip",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.7773027420043945,
+      "events": 36,
+      "cell_count": 436
+    },
+    {
+      "case_id": "sem_41",
+      "source_plan": "abl_01_pattern_plan.json",
+      "method": "no_wave_pair",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.8387205600738525,
+      "events": 36,
+      "cell_count": 436
+    },
+    {
+      "case_id": "sem_41",
+      "source_plan": "abl_01_pattern_plan.json",
+      "method": "dense",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.2799074649810791,
+      "events": 0,
+      "cell_count": 436
+    },
+    {
+      "case_id": "sem_42",
+      "source_plan": "abl_02_pattern_plan.json",
+      "method": "full",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.5799393653869629,
+      "events": 108,
+      "cell_count": 352
+    },
+    {
+      "case_id": "sem_42",
+      "source_plan": "abl_02_pattern_plan.json",
+      "method": "no_repair",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.620929479598999,
+      "events": 108,
+      "cell_count": 352
+    },
+    {
+      "case_id": "sem_42",
+      "source_plan": "abl_02_pattern_plan.json",
+      "method": "no_layer_clip",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.6778502464294434,
+      "events": 108,
+      "cell_count": 352
+    },
+    {
+      "case_id": "sem_42",
+      "source_plan": "abl_02_pattern_plan.json",
+      "method": "no_wave_pair",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.5980892181396484,
+      "events": 108,
+      "cell_count": 352
+    },
+    {
+      "case_id": "sem_42",
+      "source_plan": "abl_02_pattern_plan.json",
+      "method": "dense",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.20907187461853027,
+      "events": 0,
+      "cell_count": 360
+    },
+    {
+      "case_id": "sem_43",
+      "source_plan": "abl_03_pattern_plan.json",
+      "method": "full",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.8159222602844238,
+      "events": 69,
+      "cell_count": 475
+    },
+    {
+      "case_id": "sem_43",
+      "source_plan": "abl_03_pattern_plan.json",
+      "method": "no_repair",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.782315731048584,
+      "events": 69,
+      "cell_count": 475
+    },
+    {
+      "case_id": "sem_43",
+      "source_plan": "abl_03_pattern_plan.json",
+      "method": "no_layer_clip",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.8116698265075684,
+      "events": 69,
+      "cell_count": 475
+    },
+    {
+      "case_id": "sem_43",
+      "source_plan": "abl_03_pattern_plan.json",
+      "method": "no_wave_pair",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.8273944854736328,
+      "events": 69,
+      "cell_count": 475
+    },
+    {
+      "case_id": "sem_43",
+      "source_plan": "abl_03_pattern_plan.json",
+      "method": "dense",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.30724239349365234,
+      "events": 0,
+      "cell_count": 422
+    },
+    {
+      "case_id": "sem_44",
+      "source_plan": "abl_04_pattern_plan.json",
+      "method": "full",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.3392908573150635,
+      "events": 72,
+      "cell_count": 300
+    },
+    {
+      "case_id": "sem_44",
+      "source_plan": "abl_04_pattern_plan.json",
+      "method": "no_repair",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.35957789421081543,
+      "events": 72,
+      "cell_count": 300
+    },
+    {
+      "case_id": "sem_44",
+      "source_plan": "abl_04_pattern_plan.json",
+      "method": "no_layer_clip",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.34427475929260254,
+      "events": 72,
+      "cell_count": 300
+    },
+    {
+      "case_id": "sem_44",
+      "source_plan": "abl_04_pattern_plan.json",
+      "method": "no_wave_pair",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.32718420028686523,
+      "events": 72,
+      "cell_count": 300
+    },
+    {
+      "case_id": "sem_44",
+      "source_plan": "abl_04_pattern_plan.json",
+      "method": "dense",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.12204337120056152,
+      "events": 0,
+      "cell_count": 302
+    },
+    {
+      "case_id": "sem_45",
+      "source_plan": "abl_05_pattern_plan.json",
+      "method": "full",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.2550945281982422,
+      "events": 98,
+      "cell_count": 217
+    },
+    {
+      "case_id": "sem_45",
+      "source_plan": "abl_05_pattern_plan.json",
+      "method": "no_repair",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.2827906608581543,
+      "events": 98,
+      "cell_count": 217
+    },
+    {
+      "case_id": "sem_45",
+      "source_plan": "abl_05_pattern_plan.json",
+      "method": "no_layer_clip",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.2258775234222412,
+      "events": 98,
+      "cell_count": 217
+    },
+    {
+      "case_id": "sem_45",
+      "source_plan": "abl_05_pattern_plan.json",
+      "method": "no_wave_pair",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.2316877841949463,
+      "events": 98,
+      "cell_count": 217
+    },
+    {
+      "case_id": "sem_45",
+      "source_plan": "abl_05_pattern_plan.json",
+      "method": "dense",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.07700729370117188,
+      "events": 0,
+      "cell_count": 187
+    },
+    {
+      "case_id": "sem_46",
+      "source_plan": "abl_06_pattern_plan.json",
+      "method": "full",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.36159706115722656,
+      "events": 120,
+      "cell_count": 466
+    },
+    {
+      "case_id": "sem_46",
+      "source_plan": "abl_06_pattern_plan.json",
+      "method": "no_repair",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.3575770854949951,
+      "events": 120,
+      "cell_count": 466
+    },
+    {
+      "case_id": "sem_46",
+      "source_plan": "abl_06_pattern_plan.json",
+      "method": "no_layer_clip",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.3580801486968994,
+      "events": 120,
+      "cell_count": 466
+    },
+    {
+      "case_id": "sem_46",
+      "source_plan": "abl_06_pattern_plan.json",
+      "method": "no_wave_pair",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.35612916946411133,
+      "events": 120,
+      "cell_count": 466
+    },
+    {
+      "case_id": "sem_46",
+      "source_plan": "abl_06_pattern_plan.json",
+      "method": "dense",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.1280972957611084,
+      "events": 0,
+      "cell_count": 478
+    },
+    {
+      "case_id": "sem_47",
+      "source_plan": "abl_07_pattern_plan.json",
+      "method": "full",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.8012664318084717,
+      "events": 101,
+      "cell_count": 488
+    },
+    {
+      "case_id": "sem_47",
+      "source_plan": "abl_07_pattern_plan.json",
+      "method": "no_repair",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.8657763004302979,
+      "events": 101,
+      "cell_count": 488
+    },
+    {
+      "case_id": "sem_47",
+      "source_plan": "abl_07_pattern_plan.json",
+      "method": "no_layer_clip",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.7565281391143799,
+      "events": 101,
+      "cell_count": 488
+    },
+    {
+      "case_id": "sem_47",
+      "source_plan": "abl_07_pattern_plan.json",
+      "method": "no_wave_pair",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.9629812240600586,
+      "events": 101,
+      "cell_count": 488
+    },
+    {
+      "case_id": "sem_47",
+      "source_plan": "abl_07_pattern_plan.json",
+      "method": "dense",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.2392129898071289,
+      "events": 0,
+      "cell_count": 452
+    },
+    {
+      "case_id": "sem_48",
+      "source_plan": "abl_08_pattern_plan.json",
+      "method": "full",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.5246219635009766,
+      "events": 24,
+      "cell_count": 167
+    },
+    {
+      "case_id": "sem_48",
+      "source_plan": "abl_08_pattern_plan.json",
+      "method": "no_repair",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.519728422164917,
+      "events": 24,
+      "cell_count": 167
+    },
+    {
+      "case_id": "sem_48",
+      "source_plan": "abl_08_pattern_plan.json",
+      "method": "no_layer_clip",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.6287627220153809,
+      "events": 24,
+      "cell_count": 167
+    },
+    {
+      "case_id": "sem_48",
+      "source_plan": "abl_08_pattern_plan.json",
+      "method": "no_wave_pair",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.6227896213531494,
+      "events": 24,
+      "cell_count": 167
+    },
+    {
+      "case_id": "sem_48",
+      "source_plan": "abl_08_pattern_plan.json",
+      "method": "dense",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.21025848388671875,
+      "events": 0,
+      "cell_count": 131
+    },
+    {
+      "case_id": "sem_49",
+      "source_plan": "abl_01_pattern_plan.json",
+      "method": "full",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.8646700382232666,
+      "events": 36,
+      "cell_count": 436
+    },
+    {
+      "case_id": "sem_49",
+      "source_plan": "abl_01_pattern_plan.json",
+      "method": "no_repair",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.80224609375,
+      "events": 36,
+      "cell_count": 436
+    },
+    {
+      "case_id": "sem_49",
+      "source_plan": "abl_01_pattern_plan.json",
+      "method": "no_layer_clip",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.8328545093536377,
+      "events": 36,
+      "cell_count": 436
+    },
+    {
+      "case_id": "sem_49",
+      "source_plan": "abl_01_pattern_plan.json",
+      "method": "no_wave_pair",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.8001401424407959,
+      "events": 36,
+      "cell_count": 436
+    },
+    {
+      "case_id": "sem_49",
+      "source_plan": "abl_01_pattern_plan.json",
+      "method": "dense",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.2732203006744385,
+      "events": 0,
+      "cell_count": 436
+    },
+    {
+      "case_id": "sem_50",
+      "source_plan": "abl_02_pattern_plan.json",
+      "method": "full",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.5918817520141602,
+      "events": 108,
+      "cell_count": 352
+    },
+    {
+      "case_id": "sem_50",
+      "source_plan": "abl_02_pattern_plan.json",
+      "method": "no_repair",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.5781080722808838,
+      "events": 108,
+      "cell_count": 352
+    },
+    {
+      "case_id": "sem_50",
+      "source_plan": "abl_02_pattern_plan.json",
+      "method": "no_layer_clip",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.5734264850616455,
+      "events": 108,
+      "cell_count": 352
+    },
+    {
+      "case_id": "sem_50",
+      "source_plan": "abl_02_pattern_plan.json",
+      "method": "no_wave_pair",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.585503339767456,
+      "events": 108,
+      "cell_count": 352
+    },
+    {
+      "case_id": "sem_50",
+      "source_plan": "abl_02_pattern_plan.json",
+      "method": "dense",
+      "hard_violations": 0,
+      "craft_violations": 0,
+      "runtime_s": 0.19686388969421387,
+      "events": 0,
+      "cell_count": 360
+    }
+  ],
+  "summary": {
+    "full": {
+      "n": 50,
+      "zero_hard": 50,
+      "mean_hard": 0.0,
+      "mean_craft": 0.0,
+      "mean_runtime_s": 0.5650240898132324
+    },
+    "no_repair": {
+      "n": 50,
+      "zero_hard": 50,
+      "mean_hard": 0.0,
+      "mean_craft": 0.0,
+      "mean_runtime_s": 0.5555641269683838
+    },
+    "no_layer_clip": {
+      "n": 50,
+      "zero_hard": 50,
+      "mean_hard": 0.0,
+      "mean_craft": 0.0,
+      "mean_runtime_s": 0.554740104675293
+    },
+    "no_wave_pair": {
+      "n": 50,
+      "zero_hard": 50,
+      "mean_hard": 0.0,
+      "mean_craft": 0.0,
+      "mean_runtime_s": 0.5648325300216674
+    },
+    "dense": {
+      "n": 50,
+      "zero_hard": 50,
+      "mean_hard": 0.0,
+      "mean_craft": 0.0,
+      "mean_runtime_s": 0.19457289218902588
+    }
+  }
+}
