@@ -1,0 +1,632 @@
+{
+  "checker": "independent_frozen_h1_h8",
+  "checker_source": "generator_one/data/instruction_info.json",
+  "rows": [
+    {
+      "test_id": "test_01",
+      "method": "plan_grid",
+      "violations": 0,
+      "by_rule": {
+        "H1": 0,
+        "H2": 0,
+        "H3": 0,
+        "H4": 0,
+        "H5": 0,
+        "H6": 0,
+        "H7": 0,
+        "H8": 0
+      }
+    },
+    {
+      "test_id": "test_01",
+      "method": "plan_grid_repair",
+      "violations": 0,
+      "by_rule": {
+        "H1": 0,
+        "H2": 0,
+        "H3": 0,
+        "H4": 0,
+        "H5": 0,
+        "H6": 0,
+        "H7": 0,
+        "H8": 0
+      }
+    },
+    {
+      "test_id": "test_01",
+      "method": "plan_grid_csp",
+      "violations": 0,
+      "by_rule": {
+        "H1": 0,
+        "H2": 0,
+        "H3": 0,
+        "H4": 0,
+        "H5": 0,
+        "H6": 0,
+        "H7": 0,
+        "H8": 0
+      }
+    },
+    {
+      "test_id": "test_01",
+      "method": "independent_greedy",
+      "violations": 0,
+      "by_rule": {
+        "H1": 0,
+        "H2": 0,
+        "H3": 0,
+        "H4": 0,
+        "H5": 0,
+        "H6": 0,
+        "H7": 0,
+        "H8": 0
+      }
+    },
+    {
+      "test_id": "test_02",
+      "method": "plan_grid",
+      "violations": 0,
+      "by_rule": {
+        "H1": 0,
+        "H2": 0,
+        "H3": 0,
+        "H4": 0,
+        "H5": 0,
+        "H6": 0,
+        "H7": 0,
+        "H8": 0
+      }
+    },
+    {
+      "test_id": "test_02",
+      "method": "plan_grid_repair",
+      "violations": 0,
+      "by_rule": {
+        "H1": 0,
+        "H2": 0,
+        "H3": 0,
+        "H4": 0,
+        "H5": 0,
+        "H6": 0,
+        "H7": 0,
+        "H8": 0
+      }
+    },
+    {
+      "test_id": "test_02",
+      "method": "plan_grid_csp",
+      "violations": 0,
+      "by_rule": {
+        "H1": 0,
+        "H2": 0,
+        "H3": 0,
+        "H4": 0,
+        "H5": 0,
+        "H6": 0,
+        "H7": 0,
+        "H8": 0
+      }
+    },
+    {
+      "test_id": "test_02",
+      "method": "independent_greedy",
+      "violations": 0,
+      "by_rule": {
+        "H1": 0,
+        "H2": 0,
+        "H3": 0,
+        "H4": 0,
+        "H5": 0,
+        "H6": 0,
+        "H7": 0,
+        "H8": 0
+      }
+    },
+    {
+      "test_id": "test_03",
+      "method": "plan_grid",
+      "violations": 0,
+      "by_rule": {
+        "H1": 0,
+        "H2": 0,
+        "H3": 0,
+        "H4": 0,
+        "H5": 0,
+        "H6": 0,
+        "H7": 0,
+        "H8": 0
+      }
+    },
+    {
+      "test_id": "test_03",
+      "method": "plan_grid_repair",
+      "violations": 0,
+      "by_rule": {
+        "H1": 0,
+        "H2": 0,
+        "H3": 0,
+        "H4": 0,
+        "H5": 0,
+        "H6": 0,
+        "H7": 0,
+        "H8": 0
+      }
+    },
+    {
+      "test_id": "test_03",
+      "method": "plan_grid_csp",
+      "violations": 0,
+      "by_rule": {
+        "H1": 0,
+        "H2": 0,
+        "H3": 0,
+        "H4": 0,
+        "H5": 0,
+        "H6": 0,
+        "H7": 0,
+        "H8": 0
+      }
+    },
+    {
+      "test_id": "test_03",
+      "method": "independent_greedy",
+      "violations": 0,
+      "by_rule": {
+        "H1": 0,
+        "H2": 0,
+        "H3": 0,
+        "H4": 0,
+        "H5": 0,
+        "H6": 0,
+        "H7": 0,
+        "H8": 0
+      }
+    },
+    {
+      "test_id": "test_04",
+      "method": "plan_grid",
+      "violations": 0,
+      "by_rule": {
+        "H1": 0,
+        "H2": 0,
+        "H3": 0,
+        "H4": 0,
+        "H5": 0,
+        "H6": 0,
+        "H7": 0,
+        "H8": 0
+      }
+    },
+    {
+      "test_id": "test_04",
+      "method": "plan_grid_repair",
+      "violations": 0,
+      "by_rule": {
+        "H1": 0,
+        "H2": 0,
+        "H3": 0,
+        "H4": 0,
+        "H5": 0,
+        "H6": 0,
+        "H7": 0,
+        "H8": 0
+      }
+    },
+    {
+      "test_id": "test_04",
+      "method": "plan_grid_csp",
+      "violations": 0,
+      "by_rule": {
+        "H1": 0,
+        "H2": 0,
+        "H3": 0,
+        "H4": 0,
+        "H5": 0,
+        "H6": 0,
+        "H7": 0,
+        "H8": 0
+      }
+    },
+    {
+      "test_id": "test_04",
+      "method": "independent_greedy",
+      "violations": 0,
+      "by_rule": {
+        "H1": 0,
+        "H2": 0,
+        "H3": 0,
+        "H4": 0,
+        "H5": 0,
+        "H6": 0,
+        "H7": 0,
+        "H8": 0
+      }
+    },
+    {
+      "test_id": "test_05",
+      "method": "plan_grid",
+      "violations": 0,
+      "by_rule": {
+        "H1": 0,
+        "H2": 0,
+        "H3": 0,
+        "H4": 0,
+        "H5": 0,
+        "H6": 0,
+        "H7": 0,
+        "H8": 0
+      }
+    },
+    {
+      "test_id": "test_05",
+      "method": "plan_grid_repair",
+      "violations": 1,
+      "by_rule": {
+        "H1": 0,
+        "H2": 1,
+        "H3": 0,
+        "H4": 0,
+        "H5": 0,
+        "H6": 0,
+        "H7": 0,
+        "H8": 0
+      }
+    },
+    {
+      "test_id": "test_05",
+      "method": "plan_grid_csp",
+      "violations": 0,
+      "by_rule": {
+        "H1": 0,
+        "H2": 0,
+        "H3": 0,
+        "H4": 0,
+        "H5": 0,
+        "H6": 0,
+        "H7": 0,
+        "H8": 0
+      }
+    },
+    {
+      "test_id": "test_05",
+      "method": "independent_greedy",
+      "violations": 0,
+      "by_rule": {
+        "H1": 0,
+        "H2": 0,
+        "H3": 0,
+        "H4": 0,
+        "H5": 0,
+        "H6": 0,
+        "H7": 0,
+        "H8": 0
+      }
+    },
+    {
+      "test_id": "test_06",
+      "method": "plan_grid",
+      "violations": 0,
+      "by_rule": {
+        "H1": 0,
+        "H2": 0,
+        "H3": 0,
+        "H4": 0,
+        "H5": 0,
+        "H6": 0,
+        "H7": 0,
+        "H8": 0
+      }
+    },
+    {
+      "test_id": "test_06",
+      "method": "plan_grid_repair",
+      "violations": 0,
+      "by_rule": {
+        "H1": 0,
+        "H2": 0,
+        "H3": 0,
+        "H4": 0,
+        "H5": 0,
+        "H6": 0,
+        "H7": 0,
+        "H8": 0
+      }
+    },
+    {
+      "test_id": "test_06",
+      "method": "plan_grid_csp",
+      "violations": 0,
+      "by_rule": {
+        "H1": 0,
+        "H2": 0,
+        "H3": 0,
+        "H4": 0,
+        "H5": 0,
+        "H6": 0,
+        "H7": 0,
+        "H8": 0
+      }
+    },
+    {
+      "test_id": "test_06",
+      "method": "independent_greedy",
+      "violations": 0,
+      "by_rule": {
+        "H1": 0,
+        "H2": 0,
+        "H3": 0,
+        "H4": 0,
+        "H5": 0,
+        "H6": 0,
+        "H7": 0,
+        "H8": 0
+      }
+    },
+    {
+      "test_id": "test_07",
+      "method": "plan_grid",
+      "violations": 3,
+      "by_rule": {
+        "H1": 0,
+        "H2": 3,
+        "H3": 0,
+        "H4": 0,
+        "H5": 0,
+        "H6": 0,
+        "H7": 0,
+        "H8": 0
+      }
+    },
+    {
+      "test_id": "test_07",
+      "method": "plan_grid_repair",
+      "violations": 3,
+      "by_rule": {
+        "H1": 0,
+        "H2": 3,
+        "H3": 0,
+        "H4": 0,
+        "H5": 0,
+        "H6": 0,
+        "H7": 0,
+        "H8": 0
+      }
+    },
+    {
+      "test_id": "test_07",
+      "method": "plan_grid_csp",
+      "violations": 0,
+      "by_rule": {
+        "H1": 0,
+        "H2": 0,
+        "H3": 0,
+        "H4": 0,
+        "H5": 0,
+        "H6": 0,
+        "H7": 0,
+        "H8": 0
+      }
+    },
+    {
+      "test_id": "test_07",
+      "method": "independent_greedy",
+      "violations": 3,
+      "by_rule": {
+        "H1": 0,
+        "H2": 3,
+        "H3": 0,
+        "H4": 0,
+        "H5": 0,
+        "H6": 0,
+        "H7": 0,
+        "H8": 0
+      }
+    },
+    {
+      "test_id": "test_08",
+      "method": "plan_grid",
+      "violations": 0,
+      "by_rule": {
+        "H1": 0,
+        "H2": 0,
+        "H3": 0,
+        "H4": 0,
+        "H5": 0,
+        "H6": 0,
+        "H7": 0,
+        "H8": 0
+      }
+    },
+    {
+      "test_id": "test_08",
+      "method": "plan_grid_repair",
+      "violations": 0,
+      "by_rule": {
+        "H1": 0,
+        "H2": 0,
+        "H3": 0,
+        "H4": 0,
+        "H5": 0,
+        "H6": 0,
+        "H7": 0,
+        "H8": 0
+      }
+    },
+    {
+      "test_id": "test_08",
+      "method": "plan_grid_csp",
+      "violations": 0,
+      "by_rule": {
+        "H1": 0,
+        "H2": 0,
+        "H3": 0,
+        "H4": 0,
+        "H5": 0,
+        "H6": 0,
+        "H7": 0,
+        "H8": 0
+      }
+    },
+    {
+      "test_id": "test_08",
+      "method": "independent_greedy",
+      "violations": 0,
+      "by_rule": {
+        "H1": 0,
+        "H2": 0,
+        "H3": 0,
+        "H4": 0,
+        "H5": 0,
+        "H6": 0,
+        "H7": 0,
+        "H8": 0
+      }
+    },
+    {
+      "test_id": "test_09",
+      "method": "plan_grid",
+      "violations": 0,
+      "by_rule": {
+        "H1": 0,
+        "H2": 0,
+        "H3": 0,
+        "H4": 0,
+        "H5": 0,
+        "H6": 0,
+        "H7": 0,
+        "H8": 0
+      }
+    },
+    {
+      "test_id": "test_09",
+      "method": "plan_grid_repair",
+      "violations": 0,
+      "by_rule": {
+        "H1": 0,
+        "H2": 0,
+        "H3": 0,
+        "H4": 0,
+        "H5": 0,
+        "H6": 0,
+        "H7": 0,
+        "H8": 0
+      }
+    },
+    {
+      "test_id": "test_09",
+      "method": "plan_grid_csp",
+      "violations": 0,
+      "by_rule": {
+        "H1": 0,
+        "H2": 0,
+        "H3": 0,
+        "H4": 0,
+        "H5": 0,
+        "H6": 0,
+        "H7": 0,
+        "H8": 0
+      }
+    },
+    {
+      "test_id": "test_09",
+      "method": "independent_greedy",
+      "violations": 0,
+      "by_rule": {
+        "H1": 0,
+        "H2": 0,
+        "H3": 0,
+        "H4": 0,
+        "H5": 0,
+        "H6": 0,
+        "H7": 0,
+        "H8": 0
+      }
+    },
+    {
+      "test_id": "test_10",
+      "method": "plan_grid",
+      "violations": 0,
+      "by_rule": {
+        "H1": 0,
+        "H2": 0,
+        "H3": 0,
+        "H4": 0,
+        "H5": 0,
+        "H6": 0,
+        "H7": 0,
+        "H8": 0
+      }
+    },
+    {
+      "test_id": "test_10",
+      "method": "plan_grid_repair",
+      "violations": 0,
+      "by_rule": {
+        "H1": 0,
+        "H2": 0,
+        "H3": 0,
+        "H4": 0,
+        "H5": 0,
+        "H6": 0,
+        "H7": 0,
+        "H8": 0
+      }
+    },
+    {
+      "test_id": "test_10",
+      "method": "plan_grid_csp",
+      "violations": 0,
+      "by_rule": {
+        "H1": 0,
+        "H2": 0,
+        "H3": 0,
+        "H4": 0,
+        "H5": 0,
+        "H6": 0,
+        "H7": 0,
+        "H8": 0
+      }
+    },
+    {
+      "test_id": "test_10",
+      "method": "independent_greedy",
+      "violations": 0,
+      "by_rule": {
+        "H1": 0,
+        "H2": 0,
+        "H3": 0,
+        "H4": 0,
+        "H5": 0,
+        "H6": 0,
+        "H7": 0,
+        "H8": 0
+      }
+    }
+  ],
+  "summary": {
+    "plan_grid": {
+      "n": 10,
+      "zero_hard": 9,
+      "mean_hard": 0.3,
+      "total_hard": 3
+    },
+    "plan_grid_repair": {
+      "n": 10,
+      "zero_hard": 8,
+      "mean_hard": 0.4,
+      "total_hard": 4
+    },
+    "plan_grid_csp": {
+      "n": 10,
+      "zero_hard": 10,
+      "mean_hard": 0.0,
+      "total_hard": 0
+    },
+    "independent_greedy": {
+      "n": 10,
+      "zero_hard": 9,
+      "mean_hard": 0.3,
+      "total_hard": 3
+    }
+  }
+}
