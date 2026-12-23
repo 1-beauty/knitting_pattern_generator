@@ -1,0 +1,602 @@
+[
+  {
+    "id": "sem_01",
+    "prompt": "circle structure, internal wave_tuck texture, rectangular outer frame, background plain knit",
+    "shape": "circle",
+    "texture_family": "wave_tuck",
+    "expected_texture": [
+      "f_split",
+      "f_tuck"
+    ],
+    "background": "plain knit",
+    "annotation_version": "semantic_suite_v1"
+  },
+  {
+    "id": "sem_02",
+    "prompt": "circle structure, internal honeycomb texture, rectangular outer frame, background sparse mesh",
+    "shape": "circle",
+    "texture_family": "honeycomb",
+    "expected_texture": [
+      "f_tuck",
+      "b_tuck"
+    ],
+    "background": "sparse mesh",
+    "annotation_version": "semantic_suite_v1"
+  },
+  {
+    "id": "sem_03",
+    "prompt": "circle structure, internal lace texture, rectangular outer frame, background rib background",
+    "shape": "circle",
+    "texture_family": "lace",
+    "expected_texture": [
+      "f_tuck",
+      "b_tuck"
+    ],
+    "background": "rib background",
+    "annotation_version": "semantic_suite_v1"
+  },
+  {
+    "id": "sem_04",
+    "prompt": "circle structure, internal cable texture, rectangular outer frame, background honeycomb background",
+    "shape": "circle",
+    "texture_family": "cable",
+    "expected_texture": [
+      "xfer_l1",
+      "xfer_r1"
+    ],
+    "background": "honeycomb background",
+    "annotation_version": "semantic_suite_v1"
+  },
+  {
+    "id": "sem_05",
+    "prompt": "circle structure, internal rib texture, rectangular outer frame, background plain stitch",
+    "shape": "circle",
+    "texture_family": "rib",
+    "expected_texture": [
+      "f_knit",
+      "b_knit"
+    ],
+    "background": "plain stitch",
+    "annotation_version": "semantic_suite_v1"
+  },
+  {
+    "id": "sem_06",
+    "prompt": "diamond structure, internal wave_tuck texture, rectangular outer frame, background plain knit",
+    "shape": "diamond",
+    "texture_family": "wave_tuck",
+    "expected_texture": [
+      "f_split",
+      "f_tuck"
+    ],
+    "background": "plain knit",
+    "annotation_version": "semantic_suite_v1"
+  },
+  {
+    "id": "sem_07",
+    "prompt": "diamond structure, internal honeycomb texture, rectangular outer frame, background sparse mesh",
+    "shape": "diamond",
+    "texture_family": "honeycomb",
+    "expected_texture": [
+      "f_tuck",
+      "b_tuck"
+    ],
+    "background": "sparse mesh",
+    "annotation_version": "semantic_suite_v1"
+  },
+  {
+    "id": "sem_08",
+    "prompt": "diamond structure, internal lace texture, rectangular outer frame, background rib background",
+    "shape": "diamond",
+    "texture_family": "lace",
+    "expected_texture": [
+      "f_tuck",
+      "b_tuck"
+    ],
+    "background": "rib background",
+    "annotation_version": "semantic_suite_v1"
+  },
+  {
+    "id": "sem_09",
+    "prompt": "diamond structure, internal cable texture, rectangular outer frame, background honeycomb background",
+    "shape": "diamond",
+    "texture_family": "cable",
+    "expected_texture": [
+      "xfer_l1",
+      "xfer_r1"
+    ],
+    "background": "honeycomb background",
+    "annotation_version": "semantic_suite_v1"
+  },
+  {
+    "id": "sem_10",
+    "prompt": "diamond structure, internal rib texture, rectangular outer frame, background plain stitch",
+    "shape": "diamond",
+    "texture_family": "rib",
+    "expected_texture": [
+      "f_knit",
+      "b_knit"
+    ],
+    "background": "plain stitch",
+    "annotation_version": "semantic_suite_v1"
+  },
+  {
+    "id": "sem_11",
+    "prompt": "hexagon structure, internal wave_tuck texture, rectangular outer frame, background plain knit",
+    "shape": "hexagon",
+    "texture_family": "wave_tuck",
+    "expected_texture": [
+      "f_split",
+      "f_tuck"
+    ],
+    "background": "plain knit",
+    "annotation_version": "semantic_suite_v1"
+  },
+  {
+    "id": "sem_12",
+    "prompt": "hexagon structure, internal honeycomb texture, rectangular outer frame, background sparse mesh",
+    "shape": "hexagon",
+    "texture_family": "honeycomb",
+    "expected_texture": [
+      "f_tuck",
+      "b_tuck"
+    ],
+    "background": "sparse mesh",
+    "annotation_version": "semantic_suite_v1"
+  },
+  {
+    "id": "sem_13",
+    "prompt": "hexagon structure, internal lace texture, rectangular outer frame, background rib background",
+    "shape": "hexagon",
+    "texture_family": "lace",
+    "expected_texture": [
+      "f_tuck",
+      "b_tuck"
+    ],
+    "background": "rib background",
+    "annotation_version": "semantic_suite_v1"
+  },
+  {
+    "id": "sem_14",
+    "prompt": "hexagon structure, internal cable texture, rectangular outer frame, background honeycomb background",
+    "shape": "hexagon",
+    "texture_family": "cable",
+    "expected_texture": [
+      "xfer_l1",
+      "xfer_r1"
+    ],
+    "background": "honeycomb background",
+    "annotation_version": "semantic_suite_v1"
+  },
+  {
+    "id": "sem_15",
+    "prompt": "hexagon structure, internal rib texture, rectangular outer frame, background plain stitch",
+    "shape": "hexagon",
+    "texture_family": "rib",
+    "expected_texture": [
+      "f_knit",
+      "b_knit"
+    ],
+    "background": "plain stitch",
+    "annotation_version": "semantic_suite_v1"
+  },
+  {
+    "id": "sem_16",
+    "prompt": "triangle structure, internal wave_tuck texture, rectangular outer frame, background plain knit",
+    "shape": "triangle",
+    "texture_family": "wave_tuck",
+    "expected_texture": [
+      "f_split",
+      "f_tuck"
+    ],
+    "background": "plain knit",
+    "annotation_version": "semantic_suite_v1"
+  },
+  {
+    "id": "sem_17",
+    "prompt": "triangle structure, internal honeycomb texture, rectangular outer frame, background sparse mesh",
+    "shape": "triangle",
+    "texture_family": "honeycomb",
+    "expected_texture": [
+      "f_tuck",
+      "b_tuck"
+    ],
+    "background": "sparse mesh",
+    "annotation_version": "semantic_suite_v1"
+  },
+  {
+    "id": "sem_18",
+    "prompt": "triangle structure, internal lace texture, rectangular outer frame, background rib background",
+    "shape": "triangle",
+    "texture_family": "lace",
+    "expected_texture": [
+      "f_tuck",
+      "b_tuck"
+    ],
+    "background": "rib background",
+    "annotation_version": "semantic_suite_v1"
+  },
+  {
+    "id": "sem_19",
+    "prompt": "triangle structure, internal cable texture, rectangular outer frame, background honeycomb background",
+    "shape": "triangle",
+    "texture_family": "cable",
+    "expected_texture": [
+      "xfer_l1",
+      "xfer_r1"
+    ],
+    "background": "honeycomb background",
+    "annotation_version": "semantic_suite_v1"
+  },
+  {
+    "id": "sem_20",
+    "prompt": "triangle structure, internal rib texture, rectangular outer frame, background plain stitch",
+    "shape": "triangle",
+    "texture_family": "rib",
+    "expected_texture": [
+      "f_knit",
+      "b_knit"
+    ],
+    "background": "plain stitch",
+    "annotation_version": "semantic_suite_v1"
+  },
+  {
+    "id": "sem_21",
+    "prompt": "heart structure, internal wave_tuck texture, rectangular outer frame, background plain knit",
+    "shape": "heart",
+    "texture_family": "wave_tuck",
+    "expected_texture": [
+      "f_split",
+      "f_tuck"
+    ],
+    "background": "plain knit",
+    "annotation_version": "semantic_suite_v1"
+  },
+  {
+    "id": "sem_22",
+    "prompt": "heart structure, internal honeycomb texture, rectangular outer frame, background sparse mesh",
+    "shape": "heart",
+    "texture_family": "honeycomb",
+    "expected_texture": [
+      "f_tuck",
+      "b_tuck"
+    ],
+    "background": "sparse mesh",
+    "annotation_version": "semantic_suite_v1"
+  },
+  {
+    "id": "sem_23",
+    "prompt": "heart structure, internal lace texture, rectangular outer frame, background rib background",
+    "shape": "heart",
+    "texture_family": "lace",
+    "expected_texture": [
+      "f_tuck",
+      "b_tuck"
+    ],
+    "background": "rib background",
+    "annotation_version": "semantic_suite_v1"
+  },
+  {
+    "id": "sem_24",
+    "prompt": "heart structure, internal cable texture, rectangular outer frame, background honeycomb background",
+    "shape": "heart",
+    "texture_family": "cable",
+    "expected_texture": [
+      "xfer_l1",
+      "xfer_r1"
+    ],
+    "background": "honeycomb background",
+    "annotation_version": "semantic_suite_v1"
+  },
+  {
+    "id": "sem_25",
+    "prompt": "heart structure, internal rib texture, rectangular outer frame, background plain stitch",
+    "shape": "heart",
+    "texture_family": "rib",
+    "expected_texture": [
+      "f_knit",
+      "b_knit"
+    ],
+    "background": "plain stitch",
+    "annotation_version": "semantic_suite_v1"
+  },
+  {
+    "id": "sem_26",
+    "prompt": "rectangle structure, internal wave_tuck texture, rectangular outer frame, background plain knit",
+    "shape": "rectangle",
+    "texture_family": "wave_tuck",
+    "expected_texture": [
+      "f_split",
+      "f_tuck"
+    ],
+    "background": "plain knit",
+    "annotation_version": "semantic_suite_v1"
+  },
+  {
+    "id": "sem_27",
+    "prompt": "rectangle structure, internal honeycomb texture, rectangular outer frame, background sparse mesh",
+    "shape": "rectangle",
+    "texture_family": "honeycomb",
+    "expected_texture": [
+      "f_tuck",
+      "b_tuck"
+    ],
+    "background": "sparse mesh",
+    "annotation_version": "semantic_suite_v1"
+  },
+  {
+    "id": "sem_28",
+    "prompt": "rectangle structure, internal lace texture, rectangular outer frame, background rib background",
+    "shape": "rectangle",
+    "texture_family": "lace",
+    "expected_texture": [
+      "f_tuck",
+      "b_tuck"
+    ],
+    "background": "rib background",
+    "annotation_version": "semantic_suite_v1"
+  },
+  {
+    "id": "sem_29",
+    "prompt": "rectangle structure, internal cable texture, rectangular outer frame, background honeycomb background",
+    "shape": "rectangle",
+    "texture_family": "cable",
+    "expected_texture": [
+      "xfer_l1",
+      "xfer_r1"
+    ],
+    "background": "honeycomb background",
+    "annotation_version": "semantic_suite_v1"
+  },
+  {
+    "id": "sem_30",
+    "prompt": "rectangle structure, internal rib texture, rectangular outer frame, background plain stitch",
+    "shape": "rectangle",
+    "texture_family": "rib",
+    "expected_texture": [
+      "f_knit",
+      "b_knit"
+    ],
+    "background": "plain stitch",
+    "annotation_version": "semantic_suite_v1"
+  },
+  {
+    "id": "sem_31",
+    "prompt": "double_diamond structure, internal wave_tuck texture, rectangular outer frame, background plain knit",
+    "shape": "double_diamond",
+    "texture_family": "wave_tuck",
+    "expected_texture": [
+      "f_split",
+      "f_tuck"
+    ],
+    "background": "plain knit",
+    "annotation_version": "semantic_suite_v1"
+  },
+  {
+    "id": "sem_32",
+    "prompt": "double_diamond structure, internal honeycomb texture, rectangular outer frame, background sparse mesh",
+    "shape": "double_diamond",
+    "texture_family": "honeycomb",
+    "expected_texture": [
+      "f_tuck",
+      "b_tuck"
+    ],
+    "background": "sparse mesh",
+    "annotation_version": "semantic_suite_v1"
+  },
+  {
+    "id": "sem_33",
+    "prompt": "double_diamond structure, internal lace texture, rectangular outer frame, background rib background",
+    "shape": "double_diamond",
+    "texture_family": "lace",
+    "expected_texture": [
+      "f_tuck",
+      "b_tuck"
+    ],
+    "background": "rib background",
+    "annotation_version": "semantic_suite_v1"
+  },
+  {
+    "id": "sem_34",
+    "prompt": "double_diamond structure, internal cable texture, rectangular outer frame, background honeycomb background",
+    "shape": "double_diamond",
+    "texture_family": "cable",
+    "expected_texture": [
+      "xfer_l1",
+      "xfer_r1"
+    ],
+    "background": "honeycomb background",
+    "annotation_version": "semantic_suite_v1"
+  },
+  {
+    "id": "sem_35",
+    "prompt": "double_diamond structure, internal rib texture, rectangular outer frame, background plain stitch",
+    "shape": "double_diamond",
+    "texture_family": "rib",
+    "expected_texture": [
+      "f_knit",
+      "b_knit"
+    ],
+    "background": "plain stitch",
+    "annotation_version": "semantic_suite_v1"
+  },
+  {
+    "id": "sem_36",
+    "prompt": "ring structure, internal wave_tuck texture, rectangular outer frame, background plain knit",
+    "shape": "ring",
+    "texture_family": "wave_tuck",
+    "expected_texture": [
+      "f_split",
+      "f_tuck"
+    ],
+    "background": "plain knit",
+    "annotation_version": "semantic_suite_v1"
+  },
+  {
+    "id": "sem_37",
+    "prompt": "ring structure, internal honeycomb texture, rectangular outer frame, background sparse mesh",
+    "shape": "ring",
+    "texture_family": "honeycomb",
+    "expected_texture": [
+      "f_tuck",
+      "b_tuck"
+    ],
+    "background": "sparse mesh",
+    "annotation_version": "semantic_suite_v1"
+  },
+  {
+    "id": "sem_38",
+    "prompt": "ring structure, internal lace texture, rectangular outer frame, background rib background",
+    "shape": "ring",
+    "texture_family": "lace",
+    "expected_texture": [
+      "f_tuck",
+      "b_tuck"
+    ],
+    "background": "rib background",
+    "annotation_version": "semantic_suite_v1"
+  },
+  {
+    "id": "sem_39",
+    "prompt": "ring structure, internal cable texture, rectangular outer frame, background honeycomb background",
+    "shape": "ring",
+    "texture_family": "cable",
+    "expected_texture": [
+      "xfer_l1",
+      "xfer_r1"
+    ],
+    "background": "honeycomb background",
+    "annotation_version": "semantic_suite_v1"
+  },
+  {
+    "id": "sem_40",
+    "prompt": "ring structure, internal rib texture, rectangular outer frame, background plain stitch",
+    "shape": "ring",
+    "texture_family": "rib",
+    "expected_texture": [
+      "f_knit",
+      "b_knit"
+    ],
+    "background": "plain stitch",
+    "annotation_version": "semantic_suite_v1"
+  },
+  {
+    "id": "sem_41",
+    "prompt": "rounded_square structure, internal wave_tuck texture, rectangular outer frame, background plain knit",
+    "shape": "rounded_square",
+    "texture_family": "wave_tuck",
+    "expected_texture": [
+      "f_split",
+      "f_tuck"
+    ],
+    "background": "plain knit",
+    "annotation_version": "semantic_suite_v1"
+  },
+  {
+    "id": "sem_42",
+    "prompt": "rounded_square structure, internal honeycomb texture, rectangular outer frame, background sparse mesh",
+    "shape": "rounded_square",
+    "texture_family": "honeycomb",
+    "expected_texture": [
+      "f_tuck",
+      "b_tuck"
+    ],
+    "background": "sparse mesh",
+    "annotation_version": "semantic_suite_v1"
+  },
+  {
+    "id": "sem_43",
+    "prompt": "rounded_square structure, internal lace texture, rectangular outer frame, background rib background",
+    "shape": "rounded_square",
+    "texture_family": "lace",
+    "expected_texture": [
+      "f_tuck",
+      "b_tuck"
+    ],
+    "background": "rib background",
+    "annotation_version": "semantic_suite_v1"
+  },
+  {
+    "id": "sem_44",
+    "prompt": "rounded_square structure, internal cable texture, rectangular outer frame, background honeycomb background",
+    "shape": "rounded_square",
+    "texture_family": "cable",
+    "expected_texture": [
+      "xfer_l1",
+      "xfer_r1"
+    ],
+    "background": "honeycomb background",
+    "annotation_version": "semantic_suite_v1"
+  },
+  {
+    "id": "sem_45",
+    "prompt": "rounded_square structure, internal rib texture, rectangular outer frame, background plain stitch",
+    "shape": "rounded_square",
+    "texture_family": "rib",
+    "expected_texture": [
+      "f_knit",
+      "b_knit"
+    ],
+    "background": "plain stitch",
+    "annotation_version": "semantic_suite_v1"
+  },
+  {
+    "id": "sem_46",
+    "prompt": "star structure, internal wave_tuck texture, rectangular outer frame, background plain knit",
+    "shape": "star",
+    "texture_family": "wave_tuck",
+    "expected_texture": [
+      "f_split",
+      "f_tuck"
+    ],
+    "background": "plain knit",
+    "annotation_version": "semantic_suite_v1"
+  },
+  {
+    "id": "sem_47",
+    "prompt": "star structure, internal honeycomb texture, rectangular outer frame, background sparse mesh",
+    "shape": "star",
+    "texture_family": "honeycomb",
+    "expected_texture": [
+      "f_tuck",
+      "b_tuck"
+    ],
+    "background": "sparse mesh",
+    "annotation_version": "semantic_suite_v1"
+  },
+  {
+    "id": "sem_48",
+    "prompt": "star structure, internal lace texture, rectangular outer frame, background rib background",
+    "shape": "star",
+    "texture_family": "lace",
+    "expected_texture": [
+      "f_tuck",
+      "b_tuck"
+    ],
+    "background": "rib background",
+    "annotation_version": "semantic_suite_v1"
+  },
+  {
+    "id": "sem_49",
+    "prompt": "star structure, internal cable texture, rectangular outer frame, background honeycomb background",
+    "shape": "star",
+    "texture_family": "cable",
+    "expected_texture": [
+      "xfer_l1",
+      "xfer_r1"
+    ],
+    "background": "honeycomb background",
+    "annotation_version": "semantic_suite_v1"
+  },
+  {
+    "id": "sem_50",
+    "prompt": "star structure, internal rib texture, rectangular outer frame, background plain stitch",
+    "shape": "star",
+    "texture_family": "rib",
+    "expected_texture": [
+      "f_knit",
+      "b_knit"
+    ],
+    "background": "plain stitch",
+    "annotation_version": "semantic_suite_v1"
+  }
+]
