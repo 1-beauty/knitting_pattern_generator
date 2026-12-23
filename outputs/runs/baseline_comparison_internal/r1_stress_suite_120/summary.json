@@ -1,0 +1,2319 @@
+{
+  "suite": "R1 deterministic stress suite 120",
+  "case_count": 120,
+  "families": [
+    "tuck_stack",
+    "boundary_transfer",
+    "transfer_collision",
+    "drop_support",
+    "split_tuck",
+    "bed_conflict",
+    "nested_scopes",
+    "multi_transfer",
+    "mixed_defect",
+    "dense_texture"
+  ],
+  "generation": "10 fixed defect families x 12 parameterized variants",
+  "rows": [
+    {
+      "case_id": "tuck_stack_01",
+      "defect_class": "tuck_stack",
+      "variant": 1,
+      "method": "target",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 1.200009137392044e-06
+    },
+    {
+      "case_id": "tuck_stack_01",
+      "defect_class": "tuck_stack",
+      "variant": 1,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 0.29824529998586513
+    },
+    {
+      "case_id": "tuck_stack_02",
+      "defect_class": "tuck_stack",
+      "variant": 2,
+      "method": "target",
+      "hard_violations": 1,
+      "cell_churn": 0,
+      "runtime_s": 8.300004992634058e-06
+    },
+    {
+      "case_id": "tuck_stack_02",
+      "defect_class": "tuck_stack",
+      "variant": 2,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 1,
+      "runtime_s": 0.3224894999875687
+    },
+    {
+      "case_id": "tuck_stack_03",
+      "defect_class": "tuck_stack",
+      "variant": 3,
+      "method": "target",
+      "hard_violations": 1,
+      "cell_churn": 0,
+      "runtime_s": 8.600007276982069e-06
+    },
+    {
+      "case_id": "tuck_stack_03",
+      "defect_class": "tuck_stack",
+      "variant": 3,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 1,
+      "runtime_s": 0.30686149999382906
+    },
+    {
+      "case_id": "tuck_stack_04",
+      "defect_class": "tuck_stack",
+      "variant": 4,
+      "method": "target",
+      "hard_violations": 1,
+      "cell_churn": 0,
+      "runtime_s": 7.800001185387373e-06
+    },
+    {
+      "case_id": "tuck_stack_04",
+      "defect_class": "tuck_stack",
+      "variant": 4,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 1,
+      "runtime_s": 0.3140490000077989
+    },
+    {
+      "case_id": "tuck_stack_05",
+      "defect_class": "tuck_stack",
+      "variant": 5,
+      "method": "target",
+      "hard_violations": 1,
+      "cell_churn": 0,
+      "runtime_s": 9.600014891475439e-06
+    },
+    {
+      "case_id": "tuck_stack_05",
+      "defect_class": "tuck_stack",
+      "variant": 5,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 1,
+      "runtime_s": 0.3572742999822367
+    },
+    {
+      "case_id": "tuck_stack_06",
+      "defect_class": "tuck_stack",
+      "variant": 6,
+      "method": "target",
+      "hard_violations": 1,
+      "cell_churn": 0,
+      "runtime_s": 1.0399991879239678e-05
+    },
+    {
+      "case_id": "tuck_stack_06",
+      "defect_class": "tuck_stack",
+      "variant": 6,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 2,
+      "runtime_s": 0.3791884999955073
+    },
+    {
+      "case_id": "tuck_stack_07",
+      "defect_class": "tuck_stack",
+      "variant": 7,
+      "method": "target",
+      "hard_violations": 1,
+      "cell_churn": 0,
+      "runtime_s": 9.500014130026102e-06
+    },
+    {
+      "case_id": "tuck_stack_07",
+      "defect_class": "tuck_stack",
+      "variant": 7,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 2,
+      "runtime_s": 0.41138229999342
+    },
+    {
+      "case_id": "tuck_stack_08",
+      "defect_class": "tuck_stack",
+      "variant": 8,
+      "method": "target",
+      "hard_violations": 1,
+      "cell_churn": 0,
+      "runtime_s": 8.700008038431406e-06
+    },
+    {
+      "case_id": "tuck_stack_08",
+      "defect_class": "tuck_stack",
+      "variant": 8,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 2,
+      "runtime_s": 0.37868369999341667
+    },
+    {
+      "case_id": "tuck_stack_09",
+      "defect_class": "tuck_stack",
+      "variant": 9,
+      "method": "target",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 8.400005754083395e-06
+    },
+    {
+      "case_id": "tuck_stack_09",
+      "defect_class": "tuck_stack",
+      "variant": 9,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 0.3039596999878995
+    },
+    {
+      "case_id": "tuck_stack_10",
+      "defect_class": "tuck_stack",
+      "variant": 10,
+      "method": "target",
+      "hard_violations": 1,
+      "cell_churn": 0,
+      "runtime_s": 7.800001185387373e-06
+    },
+    {
+      "case_id": "tuck_stack_10",
+      "defect_class": "tuck_stack",
+      "variant": 10,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 1,
+      "runtime_s": 0.36346209998009726
+    },
+    {
+      "case_id": "tuck_stack_11",
+      "defect_class": "tuck_stack",
+      "variant": 11,
+      "method": "target",
+      "hard_violations": 1,
+      "cell_churn": 0,
+      "runtime_s": 8.799979696050286e-06
+    },
+    {
+      "case_id": "tuck_stack_11",
+      "defect_class": "tuck_stack",
+      "variant": 11,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 1,
+      "runtime_s": 0.4645868000225164
+    },
+    {
+      "case_id": "tuck_stack_12",
+      "defect_class": "tuck_stack",
+      "variant": 12,
+      "method": "target",
+      "hard_violations": 1,
+      "cell_churn": 0,
+      "runtime_s": 1.270000939257443e-05
+    },
+    {
+      "case_id": "tuck_stack_12",
+      "defect_class": "tuck_stack",
+      "variant": 12,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 1,
+      "runtime_s": 0.40773959999205545
+    },
+    {
+      "case_id": "boundary_transfer_01",
+      "defect_class": "boundary_transfer",
+      "variant": 1,
+      "method": "target",
+      "hard_violations": 2,
+      "cell_churn": 0,
+      "runtime_s": 2.5599991204217076e-05
+    },
+    {
+      "case_id": "boundary_transfer_01",
+      "defect_class": "boundary_transfer",
+      "variant": 1,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 2,
+      "runtime_s": 0.3183868999767583
+    },
+    {
+      "case_id": "boundary_transfer_02",
+      "defect_class": "boundary_transfer",
+      "variant": 2,
+      "method": "target",
+      "hard_violations": 2,
+      "cell_churn": 0,
+      "runtime_s": 1.09999964479357e-05
+    },
+    {
+      "case_id": "boundary_transfer_02",
+      "defect_class": "boundary_transfer",
+      "variant": 2,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 2,
+      "runtime_s": 0.3421049000171479
+    },
+    {
+      "case_id": "boundary_transfer_03",
+      "defect_class": "boundary_transfer",
+      "variant": 3,
+      "method": "target",
+      "hard_violations": 2,
+      "cell_churn": 0,
+      "runtime_s": 1.09999964479357e-05
+    },
+    {
+      "case_id": "boundary_transfer_03",
+      "defect_class": "boundary_transfer",
+      "variant": 3,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 2,
+      "runtime_s": 0.3421582999872044
+    },
+    {
+      "case_id": "boundary_transfer_04",
+      "defect_class": "boundary_transfer",
+      "variant": 4,
+      "method": "target",
+      "hard_violations": 2,
+      "cell_churn": 0,
+      "runtime_s": 5.0000089686363935e-06
+    },
+    {
+      "case_id": "boundary_transfer_04",
+      "defect_class": "boundary_transfer",
+      "variant": 4,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 2,
+      "runtime_s": 0.2978117000020575
+    },
+    {
+      "case_id": "boundary_transfer_05",
+      "defect_class": "boundary_transfer",
+      "variant": 5,
+      "method": "target",
+      "hard_violations": 2,
+      "cell_churn": 0,
+      "runtime_s": 6.199989002197981e-06
+    },
+    {
+      "case_id": "boundary_transfer_05",
+      "defect_class": "boundary_transfer",
+      "variant": 5,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 2,
+      "runtime_s": 0.2953966000059154
+    },
+    {
+      "case_id": "boundary_transfer_06",
+      "defect_class": "boundary_transfer",
+      "variant": 6,
+      "method": "target",
+      "hard_violations": 2,
+      "cell_churn": 0,
+      "runtime_s": 4.8000074457377195e-06
+    },
+    {
+      "case_id": "boundary_transfer_06",
+      "defect_class": "boundary_transfer",
+      "variant": 6,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 2,
+      "runtime_s": 0.33326640000450425
+    },
+    {
+      "case_id": "boundary_transfer_07",
+      "defect_class": "boundary_transfer",
+      "variant": 7,
+      "method": "target",
+      "hard_violations": 2,
+      "cell_churn": 0,
+      "runtime_s": 7.700000423938036e-06
+    },
+    {
+      "case_id": "boundary_transfer_07",
+      "defect_class": "boundary_transfer",
+      "variant": 7,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 2,
+      "runtime_s": 0.3840710000076797
+    },
+    {
+      "case_id": "boundary_transfer_08",
+      "defect_class": "boundary_transfer",
+      "variant": 8,
+      "method": "target",
+      "hard_violations": 2,
+      "cell_churn": 0,
+      "runtime_s": 3.4999975468963385e-06
+    },
+    {
+      "case_id": "boundary_transfer_08",
+      "defect_class": "boundary_transfer",
+      "variant": 8,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 2,
+      "runtime_s": 0.37266779999481514
+    },
+    {
+      "case_id": "boundary_transfer_09",
+      "defect_class": "boundary_transfer",
+      "variant": 9,
+      "method": "target",
+      "hard_violations": 2,
+      "cell_churn": 0,
+      "runtime_s": 9.799987310543656e-06
+    },
+    {
+      "case_id": "boundary_transfer_09",
+      "defect_class": "boundary_transfer",
+      "variant": 9,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 2,
+      "runtime_s": 0.332961800013436
+    },
+    {
+      "case_id": "boundary_transfer_10",
+      "defect_class": "boundary_transfer",
+      "variant": 10,
+      "method": "target",
+      "hard_violations": 2,
+      "cell_churn": 0,
+      "runtime_s": 5.600013537332416e-06
+    },
+    {
+      "case_id": "boundary_transfer_10",
+      "defect_class": "boundary_transfer",
+      "variant": 10,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 2,
+      "runtime_s": 0.46302100000320934
+    },
+    {
+      "case_id": "boundary_transfer_11",
+      "defect_class": "boundary_transfer",
+      "variant": 11,
+      "method": "target",
+      "hard_violations": 2,
+      "cell_churn": 0,
+      "runtime_s": 4.299974534660578e-06
+    },
+    {
+      "case_id": "boundary_transfer_11",
+      "defect_class": "boundary_transfer",
+      "variant": 11,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 2,
+      "runtime_s": 0.3541296000184957
+    },
+    {
+      "case_id": "boundary_transfer_12",
+      "defect_class": "boundary_transfer",
+      "variant": 12,
+      "method": "target",
+      "hard_violations": 2,
+      "cell_churn": 0,
+      "runtime_s": 5.89998671784997e-06
+    },
+    {
+      "case_id": "boundary_transfer_12",
+      "defect_class": "boundary_transfer",
+      "variant": 12,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 2,
+      "runtime_s": 0.31429719997686334
+    },
+    {
+      "case_id": "transfer_collision_01",
+      "defect_class": "transfer_collision",
+      "variant": 1,
+      "method": "target",
+      "hard_violations": 1,
+      "cell_churn": 0,
+      "runtime_s": 6.999995093792677e-06
+    },
+    {
+      "case_id": "transfer_collision_01",
+      "defect_class": "transfer_collision",
+      "variant": 1,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 1,
+      "runtime_s": 0.3690164999861736
+    },
+    {
+      "case_id": "transfer_collision_02",
+      "defect_class": "transfer_collision",
+      "variant": 2,
+      "method": "target",
+      "hard_violations": 1,
+      "cell_churn": 0,
+      "runtime_s": 8.200004231184721e-06
+    },
+    {
+      "case_id": "transfer_collision_02",
+      "defect_class": "transfer_collision",
+      "variant": 2,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 1,
+      "runtime_s": 0.3142907000146806
+    },
+    {
+      "case_id": "transfer_collision_03",
+      "defect_class": "transfer_collision",
+      "variant": 3,
+      "method": "target",
+      "hard_violations": 1,
+      "cell_churn": 0,
+      "runtime_s": 4.8000074457377195e-06
+    },
+    {
+      "case_id": "transfer_collision_03",
+      "defect_class": "transfer_collision",
+      "variant": 3,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 1,
+      "runtime_s": 0.2900450000015553
+    },
+    {
+      "case_id": "transfer_collision_04",
+      "defect_class": "transfer_collision",
+      "variant": 4,
+      "method": "target",
+      "hard_violations": 1,
+      "cell_churn": 0,
+      "runtime_s": 4.4000043999403715e-06
+    },
+    {
+      "case_id": "transfer_collision_04",
+      "defect_class": "transfer_collision",
+      "variant": 4,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 1,
+      "runtime_s": 0.3023277999891434
+    },
+    {
+      "case_id": "transfer_collision_05",
+      "defect_class": "transfer_collision",
+      "variant": 5,
+      "method": "target",
+      "hard_violations": 1,
+      "cell_churn": 0,
+      "runtime_s": 6.099988240748644e-06
+    },
+    {
+      "case_id": "transfer_collision_05",
+      "defect_class": "transfer_collision",
+      "variant": 5,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 1,
+      "runtime_s": 0.3144264000002295
+    },
+    {
+      "case_id": "transfer_collision_06",
+      "defect_class": "transfer_collision",
+      "variant": 6,
+      "method": "target",
+      "hard_violations": 1,
+      "cell_churn": 0,
+      "runtime_s": 5.699985194951296e-06
+    },
+    {
+      "case_id": "transfer_collision_06",
+      "defect_class": "transfer_collision",
+      "variant": 6,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 1,
+      "runtime_s": 0.3769921999773942
+    },
+    {
+      "case_id": "transfer_collision_07",
+      "defect_class": "transfer_collision",
+      "variant": 7,
+      "method": "target",
+      "hard_violations": 1,
+      "cell_churn": 0,
+      "runtime_s": 5.900015821680427e-06
+    },
+    {
+      "case_id": "transfer_collision_07",
+      "defect_class": "transfer_collision",
+      "variant": 7,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 1,
+      "runtime_s": 0.3167183000186924
+    },
+    {
+      "case_id": "transfer_collision_08",
+      "defect_class": "transfer_collision",
+      "variant": 8,
+      "method": "target",
+      "hard_violations": 1,
+      "cell_churn": 0,
+      "runtime_s": 5.5000127758830786e-06
+    },
+    {
+      "case_id": "transfer_collision_08",
+      "defect_class": "transfer_collision",
+      "variant": 8,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 1,
+      "runtime_s": 0.28806620000978
+    },
+    {
+      "case_id": "transfer_collision_09",
+      "defect_class": "transfer_collision",
+      "variant": 9,
+      "method": "target",
+      "hard_violations": 1,
+      "cell_churn": 0,
+      "runtime_s": 3.7999998312443495e-06
+    },
+    {
+      "case_id": "transfer_collision_09",
+      "defect_class": "transfer_collision",
+      "variant": 9,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 1,
+      "runtime_s": 0.2849461999721825
+    },
+    {
+      "case_id": "transfer_collision_10",
+      "defect_class": "transfer_collision",
+      "variant": 10,
+      "method": "target",
+      "hard_violations": 1,
+      "cell_churn": 0,
+      "runtime_s": 2.8999929782003164e-06
+    },
+    {
+      "case_id": "transfer_collision_10",
+      "defect_class": "transfer_collision",
+      "variant": 10,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 1,
+      "runtime_s": 0.3282609999878332
+    },
+    {
+      "case_id": "transfer_collision_11",
+      "defect_class": "transfer_collision",
+      "variant": 11,
+      "method": "target",
+      "hard_violations": 1,
+      "cell_churn": 0,
+      "runtime_s": 1.0499992640689015e-05
+    },
+    {
+      "case_id": "transfer_collision_11",
+      "defect_class": "transfer_collision",
+      "variant": 11,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 1,
+      "runtime_s": 0.31229059997713193
+    },
+    {
+      "case_id": "transfer_collision_12",
+      "defect_class": "transfer_collision",
+      "variant": 12,
+      "method": "target",
+      "hard_violations": 1,
+      "cell_churn": 0,
+      "runtime_s": 4.6000059228390455e-06
+    },
+    {
+      "case_id": "transfer_collision_12",
+      "defect_class": "transfer_collision",
+      "variant": 12,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 1,
+      "runtime_s": 0.3000078999903053
+    },
+    {
+      "case_id": "drop_support_01",
+      "defect_class": "drop_support",
+      "variant": 1,
+      "method": "target",
+      "hard_violations": 2,
+      "cell_churn": 0,
+      "runtime_s": 2.3999891709536314e-06
+    },
+    {
+      "case_id": "drop_support_01",
+      "defect_class": "drop_support",
+      "variant": 1,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 1,
+      "runtime_s": 0.29186350002419204
+    },
+    {
+      "case_id": "drop_support_02",
+      "defect_class": "drop_support",
+      "variant": 2,
+      "method": "target",
+      "hard_violations": 2,
+      "cell_churn": 0,
+      "runtime_s": 4.599976819008589e-06
+    },
+    {
+      "case_id": "drop_support_02",
+      "defect_class": "drop_support",
+      "variant": 2,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 1,
+      "runtime_s": 0.2722753999987617
+    },
+    {
+      "case_id": "drop_support_03",
+      "defect_class": "drop_support",
+      "variant": 3,
+      "method": "target",
+      "hard_violations": 2,
+      "cell_churn": 0,
+      "runtime_s": 1.3199984095990658e-05
+    },
+    {
+      "case_id": "drop_support_03",
+      "defect_class": "drop_support",
+      "variant": 3,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 1,
+      "runtime_s": 0.2870087999908719
+    },
+    {
+      "case_id": "drop_support_04",
+      "defect_class": "drop_support",
+      "variant": 4,
+      "method": "target",
+      "hard_violations": 2,
+      "cell_churn": 0,
+      "runtime_s": 3.1999952625483274e-06
+    },
+    {
+      "case_id": "drop_support_04",
+      "defect_class": "drop_support",
+      "variant": 4,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 1,
+      "runtime_s": 0.276469200005522
+    },
+    {
+      "case_id": "drop_support_05",
+      "defect_class": "drop_support",
+      "variant": 5,
+      "method": "target",
+      "hard_violations": 2,
+      "cell_churn": 0,
+      "runtime_s": 5.80001506023109e-06
+    },
+    {
+      "case_id": "drop_support_05",
+      "defect_class": "drop_support",
+      "variant": 5,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 1,
+      "runtime_s": 0.3079534000135027
+    },
+    {
+      "case_id": "drop_support_06",
+      "defect_class": "drop_support",
+      "variant": 6,
+      "method": "target",
+      "hard_violations": 2,
+      "cell_churn": 0,
+      "runtime_s": 7.700000423938036e-06
+    },
+    {
+      "case_id": "drop_support_06",
+      "defect_class": "drop_support",
+      "variant": 6,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 1,
+      "runtime_s": 0.27351300002192147
+    },
+    {
+      "case_id": "drop_support_07",
+      "defect_class": "drop_support",
+      "variant": 7,
+      "method": "target",
+      "hard_violations": 2,
+      "cell_churn": 0,
+      "runtime_s": 4.3000036384910345e-06
+    },
+    {
+      "case_id": "drop_support_07",
+      "defect_class": "drop_support",
+      "variant": 7,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 1,
+      "runtime_s": 0.2732185000204481
+    },
+    {
+      "case_id": "drop_support_08",
+      "defect_class": "drop_support",
+      "variant": 8,
+      "method": "target",
+      "hard_violations": 2,
+      "cell_churn": 0,
+      "runtime_s": 4.9000082071870565e-06
+    },
+    {
+      "case_id": "drop_support_08",
+      "defect_class": "drop_support",
+      "variant": 8,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 1,
+      "runtime_s": 0.2794861000147648
+    },
+    {
+      "case_id": "drop_support_09",
+      "defect_class": "drop_support",
+      "variant": 9,
+      "method": "target",
+      "hard_violations": 2,
+      "cell_churn": 0,
+      "runtime_s": 4.799978341907263e-06
+    },
+    {
+      "case_id": "drop_support_09",
+      "defect_class": "drop_support",
+      "variant": 9,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 1,
+      "runtime_s": 0.29111039999406785
+    },
+    {
+      "case_id": "drop_support_10",
+      "defect_class": "drop_support",
+      "variant": 10,
+      "method": "target",
+      "hard_violations": 2,
+      "cell_churn": 0,
+      "runtime_s": 4.1000021155923605e-06
+    },
+    {
+      "case_id": "drop_support_10",
+      "defect_class": "drop_support",
+      "variant": 10,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 1,
+      "runtime_s": 0.3441898999735713
+    },
+    {
+      "case_id": "drop_support_11",
+      "defect_class": "drop_support",
+      "variant": 11,
+      "method": "target",
+      "hard_violations": 2,
+      "cell_churn": 0,
+      "runtime_s": 4.8000074457377195e-06
+    },
+    {
+      "case_id": "drop_support_11",
+      "defect_class": "drop_support",
+      "variant": 11,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 1,
+      "runtime_s": 0.26888610000605695
+    },
+    {
+      "case_id": "drop_support_12",
+      "defect_class": "drop_support",
+      "variant": 12,
+      "method": "target",
+      "hard_violations": 2,
+      "cell_churn": 0,
+      "runtime_s": 2.7999922167509794e-06
+    },
+    {
+      "case_id": "drop_support_12",
+      "defect_class": "drop_support",
+      "variant": 12,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 1,
+      "runtime_s": 0.2894713999994565
+    },
+    {
+      "case_id": "split_tuck_01",
+      "defect_class": "split_tuck",
+      "variant": 1,
+      "method": "target",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 3.7999998312443495e-06
+    },
+    {
+      "case_id": "split_tuck_01",
+      "defect_class": "split_tuck",
+      "variant": 1,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 0.3094558999873698
+    },
+    {
+      "case_id": "split_tuck_02",
+      "defect_class": "split_tuck",
+      "variant": 2,
+      "method": "target",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 3.9000005926936865e-06
+    },
+    {
+      "case_id": "split_tuck_02",
+      "defect_class": "split_tuck",
+      "variant": 2,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 0.3223027999920305
+    },
+    {
+      "case_id": "split_tuck_03",
+      "defect_class": "split_tuck",
+      "variant": 3,
+      "method": "target",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 4.3000036384910345e-06
+    },
+    {
+      "case_id": "split_tuck_03",
+      "defect_class": "split_tuck",
+      "variant": 3,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 0.30959670001175255
+    },
+    {
+      "case_id": "split_tuck_04",
+      "defect_class": "split_tuck",
+      "variant": 4,
+      "method": "target",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 4.4000043999403715e-06
+    },
+    {
+      "case_id": "split_tuck_04",
+      "defect_class": "split_tuck",
+      "variant": 4,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 0.32052500001736917
+    },
+    {
+      "case_id": "split_tuck_05",
+      "defect_class": "split_tuck",
+      "variant": 5,
+      "method": "target",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 5.3000112529844046e-06
+    },
+    {
+      "case_id": "split_tuck_05",
+      "defect_class": "split_tuck",
+      "variant": 5,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 0.2853424999921117
+    },
+    {
+      "case_id": "split_tuck_06",
+      "defect_class": "split_tuck",
+      "variant": 6,
+      "method": "target",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 4.6000059228390455e-06
+    },
+    {
+      "case_id": "split_tuck_06",
+      "defect_class": "split_tuck",
+      "variant": 6,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 0.2932682999817189
+    },
+    {
+      "case_id": "split_tuck_07",
+      "defect_class": "split_tuck",
+      "variant": 7,
+      "method": "target",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 7.700000423938036e-06
+    },
+    {
+      "case_id": "split_tuck_07",
+      "defect_class": "split_tuck",
+      "variant": 7,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 0.3100713000167161
+    },
+    {
+      "case_id": "split_tuck_08",
+      "defect_class": "split_tuck",
+      "variant": 8,
+      "method": "target",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 3.6999990697950125e-06
+    },
+    {
+      "case_id": "split_tuck_08",
+      "defect_class": "split_tuck",
+      "variant": 8,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 0.3160811999987345
+    },
+    {
+      "case_id": "split_tuck_09",
+      "defect_class": "split_tuck",
+      "variant": 9,
+      "method": "target",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 3.1999952625483274e-06
+    },
+    {
+      "case_id": "split_tuck_09",
+      "defect_class": "split_tuck",
+      "variant": 9,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 0.29592699999921024
+    },
+    {
+      "case_id": "split_tuck_10",
+      "defect_class": "split_tuck",
+      "variant": 10,
+      "method": "target",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 4.0000013541430235e-06
+    },
+    {
+      "case_id": "split_tuck_10",
+      "defect_class": "split_tuck",
+      "variant": 10,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 0.3026761000219267
+    },
+    {
+      "case_id": "split_tuck_11",
+      "defect_class": "split_tuck",
+      "variant": 11,
+      "method": "target",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 4.6000059228390455e-06
+    },
+    {
+      "case_id": "split_tuck_11",
+      "defect_class": "split_tuck",
+      "variant": 11,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 0.3163673000235576
+    },
+    {
+      "case_id": "split_tuck_12",
+      "defect_class": "split_tuck",
+      "variant": 12,
+      "method": "target",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 2.3999891709536314e-06
+    },
+    {
+      "case_id": "split_tuck_12",
+      "defect_class": "split_tuck",
+      "variant": 12,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 0.28074749998631887
+    },
+    {
+      "case_id": "bed_conflict_01",
+      "defect_class": "bed_conflict",
+      "variant": 1,
+      "method": "target",
+      "hard_violations": 1,
+      "cell_churn": 0,
+      "runtime_s": 3.3999967854470015e-06
+    },
+    {
+      "case_id": "bed_conflict_01",
+      "defect_class": "bed_conflict",
+      "variant": 1,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 1,
+      "runtime_s": 0.2750087999738753
+    },
+    {
+      "case_id": "bed_conflict_02",
+      "defect_class": "bed_conflict",
+      "variant": 2,
+      "method": "target",
+      "hard_violations": 1,
+      "cell_churn": 0,
+      "runtime_s": 5.599984433501959e-06
+    },
+    {
+      "case_id": "bed_conflict_02",
+      "defect_class": "bed_conflict",
+      "variant": 2,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 1,
+      "runtime_s": 0.30942860001232475
+    },
+    {
+      "case_id": "bed_conflict_03",
+      "defect_class": "bed_conflict",
+      "variant": 3,
+      "method": "target",
+      "hard_violations": 1,
+      "cell_churn": 0,
+      "runtime_s": 4.8000074457377195e-06
+    },
+    {
+      "case_id": "bed_conflict_03",
+      "defect_class": "bed_conflict",
+      "variant": 3,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 1,
+      "runtime_s": 0.26917840001988225
+    },
+    {
+      "case_id": "bed_conflict_04",
+      "defect_class": "bed_conflict",
+      "variant": 4,
+      "method": "target",
+      "hard_violations": 1,
+      "cell_churn": 0,
+      "runtime_s": 2.9999937396496534e-06
+    },
+    {
+      "case_id": "bed_conflict_04",
+      "defect_class": "bed_conflict",
+      "variant": 4,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 1,
+      "runtime_s": 0.2717817999946419
+    },
+    {
+      "case_id": "bed_conflict_05",
+      "defect_class": "bed_conflict",
+      "variant": 5,
+      "method": "target",
+      "hard_violations": 1,
+      "cell_churn": 0,
+      "runtime_s": 3.0999945010989904e-06
+    },
+    {
+      "case_id": "bed_conflict_05",
+      "defect_class": "bed_conflict",
+      "variant": 5,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 1,
+      "runtime_s": 0.27013290001195855
+    },
+    {
+      "case_id": "bed_conflict_06",
+      "defect_class": "bed_conflict",
+      "variant": 6,
+      "method": "target",
+      "hard_violations": 1,
+      "cell_churn": 0,
+      "runtime_s": 4.6000059228390455e-06
+    },
+    {
+      "case_id": "bed_conflict_06",
+      "defect_class": "bed_conflict",
+      "variant": 6,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 1,
+      "runtime_s": 0.26217909998376854
+    },
+    {
+      "case_id": "bed_conflict_07",
+      "defect_class": "bed_conflict",
+      "variant": 7,
+      "method": "target",
+      "hard_violations": 1,
+      "cell_churn": 0,
+      "runtime_s": 4.2000028770416975e-06
+    },
+    {
+      "case_id": "bed_conflict_07",
+      "defect_class": "bed_conflict",
+      "variant": 7,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 1,
+      "runtime_s": 0.26820600000792183
+    },
+    {
+      "case_id": "bed_conflict_08",
+      "defect_class": "bed_conflict",
+      "variant": 8,
+      "method": "target",
+      "hard_violations": 1,
+      "cell_churn": 0,
+      "runtime_s": 4.0000013541430235e-06
+    },
+    {
+      "case_id": "bed_conflict_08",
+      "defect_class": "bed_conflict",
+      "variant": 8,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 1,
+      "runtime_s": 0.262867700017523
+    },
+    {
+      "case_id": "bed_conflict_09",
+      "defect_class": "bed_conflict",
+      "variant": 9,
+      "method": "target",
+      "hard_violations": 1,
+      "cell_churn": 0,
+      "runtime_s": 2.9999937396496534e-06
+    },
+    {
+      "case_id": "bed_conflict_09",
+      "defect_class": "bed_conflict",
+      "variant": 9,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 1,
+      "runtime_s": 0.27214939999976195
+    },
+    {
+      "case_id": "bed_conflict_10",
+      "defect_class": "bed_conflict",
+      "variant": 10,
+      "method": "target",
+      "hard_violations": 1,
+      "cell_churn": 0,
+      "runtime_s": 5.80001506023109e-06
+    },
+    {
+      "case_id": "bed_conflict_10",
+      "defect_class": "bed_conflict",
+      "variant": 10,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 1,
+      "runtime_s": 0.26924910000525415
+    },
+    {
+      "case_id": "bed_conflict_11",
+      "defect_class": "bed_conflict",
+      "variant": 11,
+      "method": "target",
+      "hard_violations": 1,
+      "cell_churn": 0,
+      "runtime_s": 3.4999975468963385e-06
+    },
+    {
+      "case_id": "bed_conflict_11",
+      "defect_class": "bed_conflict",
+      "variant": 11,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 1,
+      "runtime_s": 0.2622136000136379
+    },
+    {
+      "case_id": "bed_conflict_12",
+      "defect_class": "bed_conflict",
+      "variant": 12,
+      "method": "target",
+      "hard_violations": 1,
+      "cell_churn": 0,
+      "runtime_s": 6.299989763647318e-06
+    },
+    {
+      "case_id": "bed_conflict_12",
+      "defect_class": "bed_conflict",
+      "variant": 12,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 1,
+      "runtime_s": 0.26077429999713786
+    },
+    {
+      "case_id": "nested_scopes_01",
+      "defect_class": "nested_scopes",
+      "variant": 1,
+      "method": "target",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 4.1000021155923605e-06
+    },
+    {
+      "case_id": "nested_scopes_01",
+      "defect_class": "nested_scopes",
+      "variant": 1,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 0.2894040000101086
+    },
+    {
+      "case_id": "nested_scopes_02",
+      "defect_class": "nested_scopes",
+      "variant": 2,
+      "method": "target",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 4.999979864805937e-06
+    },
+    {
+      "case_id": "nested_scopes_02",
+      "defect_class": "nested_scopes",
+      "variant": 2,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 0.30299460000242107
+    },
+    {
+      "case_id": "nested_scopes_03",
+      "defect_class": "nested_scopes",
+      "variant": 3,
+      "method": "target",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 2.6999914553016424e-06
+    },
+    {
+      "case_id": "nested_scopes_03",
+      "defect_class": "nested_scopes",
+      "variant": 3,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 0.3150020000175573
+    },
+    {
+      "case_id": "nested_scopes_04",
+      "defect_class": "nested_scopes",
+      "variant": 4,
+      "method": "target",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 8.000002708286047e-06
+    },
+    {
+      "case_id": "nested_scopes_04",
+      "defect_class": "nested_scopes",
+      "variant": 4,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 0.2870091999939177
+    },
+    {
+      "case_id": "nested_scopes_05",
+      "defect_class": "nested_scopes",
+      "variant": 5,
+      "method": "target",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 2.500019036233425e-06
+    },
+    {
+      "case_id": "nested_scopes_05",
+      "defect_class": "nested_scopes",
+      "variant": 5,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 0.2866222999873571
+    },
+    {
+      "case_id": "nested_scopes_06",
+      "defect_class": "nested_scopes",
+      "variant": 6,
+      "method": "target",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 5.2000104915350676e-06
+    },
+    {
+      "case_id": "nested_scopes_06",
+      "defect_class": "nested_scopes",
+      "variant": 6,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 0.29829040000913665
+    },
+    {
+      "case_id": "nested_scopes_07",
+      "defect_class": "nested_scopes",
+      "variant": 7,
+      "method": "target",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 3.7999998312443495e-06
+    },
+    {
+      "case_id": "nested_scopes_07",
+      "defect_class": "nested_scopes",
+      "variant": 7,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 0.30378489999566227
+    },
+    {
+      "case_id": "nested_scopes_08",
+      "defect_class": "nested_scopes",
+      "variant": 8,
+      "method": "target",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 3.9000005926936865e-06
+    },
+    {
+      "case_id": "nested_scopes_08",
+      "defect_class": "nested_scopes",
+      "variant": 8,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 0.2919947999762371
+    },
+    {
+      "case_id": "nested_scopes_09",
+      "defect_class": "nested_scopes",
+      "variant": 9,
+      "method": "target",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 3.5999983083456755e-06
+    },
+    {
+      "case_id": "nested_scopes_09",
+      "defect_class": "nested_scopes",
+      "variant": 9,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 0.29420989999198355
+    },
+    {
+      "case_id": "nested_scopes_10",
+      "defect_class": "nested_scopes",
+      "variant": 10,
+      "method": "target",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 5.1000097300857306e-06
+    },
+    {
+      "case_id": "nested_scopes_10",
+      "defect_class": "nested_scopes",
+      "variant": 10,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 0.2886459000001196
+    },
+    {
+      "case_id": "nested_scopes_11",
+      "defect_class": "nested_scopes",
+      "variant": 11,
+      "method": "target",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 2.400018274784088e-06
+    },
+    {
+      "case_id": "nested_scopes_11",
+      "defect_class": "nested_scopes",
+      "variant": 11,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 0.29964929999550804
+    },
+    {
+      "case_id": "nested_scopes_12",
+      "defect_class": "nested_scopes",
+      "variant": 12,
+      "method": "target",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 6.099988240748644e-06
+    },
+    {
+      "case_id": "nested_scopes_12",
+      "defect_class": "nested_scopes",
+      "variant": 12,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 0.29253989999415353
+    },
+    {
+      "case_id": "multi_transfer_01",
+      "defect_class": "multi_transfer",
+      "variant": 1,
+      "method": "target",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 4.5000051613897085e-06
+    },
+    {
+      "case_id": "multi_transfer_01",
+      "defect_class": "multi_transfer",
+      "variant": 1,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 0.27590280000003986
+    },
+    {
+      "case_id": "multi_transfer_02",
+      "defect_class": "multi_transfer",
+      "variant": 2,
+      "method": "target",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 4.2000028770416975e-06
+    },
+    {
+      "case_id": "multi_transfer_02",
+      "defect_class": "multi_transfer",
+      "variant": 2,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 0.28126799999154173
+    },
+    {
+      "case_id": "multi_transfer_03",
+      "defect_class": "multi_transfer",
+      "variant": 3,
+      "method": "target",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 2.8999929782003164e-06
+    },
+    {
+      "case_id": "multi_transfer_03",
+      "defect_class": "multi_transfer",
+      "variant": 3,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 0.29487760001211427
+    },
+    {
+      "case_id": "multi_transfer_04",
+      "defect_class": "multi_transfer",
+      "variant": 4,
+      "method": "target",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 3.4999975468963385e-06
+    },
+    {
+      "case_id": "multi_transfer_04",
+      "defect_class": "multi_transfer",
+      "variant": 4,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 0.27491450001252815
+    },
+    {
+      "case_id": "multi_transfer_05",
+      "defect_class": "multi_transfer",
+      "variant": 5,
+      "method": "target",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 3.5999983083456755e-06
+    },
+    {
+      "case_id": "multi_transfer_05",
+      "defect_class": "multi_transfer",
+      "variant": 5,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 0.276064999983646
+    },
+    {
+      "case_id": "multi_transfer_06",
+      "defect_class": "multi_transfer",
+      "variant": 6,
+      "method": "target",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 3.1999952625483274e-06
+    },
+    {
+      "case_id": "multi_transfer_06",
+      "defect_class": "multi_transfer",
+      "variant": 6,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 0.2634834999917075
+    },
+    {
+      "case_id": "multi_transfer_07",
+      "defect_class": "multi_transfer",
+      "variant": 7,
+      "method": "target",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 3.9000005926936865e-06
+    },
+    {
+      "case_id": "multi_transfer_07",
+      "defect_class": "multi_transfer",
+      "variant": 7,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 0.2794210000138264
+    },
+    {
+      "case_id": "multi_transfer_08",
+      "defect_class": "multi_transfer",
+      "variant": 8,
+      "method": "target",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 3.0999945010989904e-06
+    },
+    {
+      "case_id": "multi_transfer_08",
+      "defect_class": "multi_transfer",
+      "variant": 8,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 0.2644272999896202
+    },
+    {
+      "case_id": "multi_transfer_09",
+      "defect_class": "multi_transfer",
+      "variant": 9,
+      "method": "target",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 4.3000036384910345e-06
+    },
+    {
+      "case_id": "multi_transfer_09",
+      "defect_class": "multi_transfer",
+      "variant": 9,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 0.2672885999782011
+    },
+    {
+      "case_id": "multi_transfer_10",
+      "defect_class": "multi_transfer",
+      "variant": 10,
+      "method": "target",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 3.7999998312443495e-06
+    },
+    {
+      "case_id": "multi_transfer_10",
+      "defect_class": "multi_transfer",
+      "variant": 10,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 0.2650347999879159
+    },
+    {
+      "case_id": "multi_transfer_11",
+      "defect_class": "multi_transfer",
+      "variant": 11,
+      "method": "target",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 3.6999990697950125e-06
+    },
+    {
+      "case_id": "multi_transfer_11",
+      "defect_class": "multi_transfer",
+      "variant": 11,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 0.2767771999933757
+    },
+    {
+      "case_id": "multi_transfer_12",
+      "defect_class": "multi_transfer",
+      "variant": 12,
+      "method": "target",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 3.1999952625483274e-06
+    },
+    {
+      "case_id": "multi_transfer_12",
+      "defect_class": "multi_transfer",
+      "variant": 12,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 0.29624229998444207
+    },
+    {
+      "case_id": "mixed_defect_01",
+      "defect_class": "mixed_defect",
+      "variant": 1,
+      "method": "target",
+      "hard_violations": 4,
+      "cell_churn": 0,
+      "runtime_s": 4.1000021155923605e-06
+    },
+    {
+      "case_id": "mixed_defect_01",
+      "defect_class": "mixed_defect",
+      "variant": 1,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 3,
+      "runtime_s": 0.26775220001582056
+    },
+    {
+      "case_id": "mixed_defect_02",
+      "defect_class": "mixed_defect",
+      "variant": 2,
+      "method": "target",
+      "hard_violations": 4,
+      "cell_churn": 0,
+      "runtime_s": 4.5000051613897085e-06
+    },
+    {
+      "case_id": "mixed_defect_02",
+      "defect_class": "mixed_defect",
+      "variant": 2,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 3,
+      "runtime_s": 0.2713660000008531
+    },
+    {
+      "case_id": "mixed_defect_03",
+      "defect_class": "mixed_defect",
+      "variant": 3,
+      "method": "target",
+      "hard_violations": 4,
+      "cell_churn": 0,
+      "runtime_s": 4.3000036384910345e-06
+    },
+    {
+      "case_id": "mixed_defect_03",
+      "defect_class": "mixed_defect",
+      "variant": 3,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 3,
+      "runtime_s": 0.2692000000097323
+    },
+    {
+      "case_id": "mixed_defect_04",
+      "defect_class": "mixed_defect",
+      "variant": 4,
+      "method": "target",
+      "hard_violations": 4,
+      "cell_churn": 0,
+      "runtime_s": 3.9000005926936865e-06
+    },
+    {
+      "case_id": "mixed_defect_04",
+      "defect_class": "mixed_defect",
+      "variant": 4,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 3,
+      "runtime_s": 0.27324419998330995
+    },
+    {
+      "case_id": "mixed_defect_05",
+      "defect_class": "mixed_defect",
+      "variant": 5,
+      "method": "target",
+      "hard_violations": 4,
+      "cell_churn": 0,
+      "runtime_s": 3.2999960239976645e-06
+    },
+    {
+      "case_id": "mixed_defect_05",
+      "defect_class": "mixed_defect",
+      "variant": 5,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 3,
+      "runtime_s": 0.3106782000104431
+    },
+    {
+      "case_id": "mixed_defect_06",
+      "defect_class": "mixed_defect",
+      "variant": 6,
+      "method": "target",
+      "hard_violations": 4,
+      "cell_churn": 0,
+      "runtime_s": 3.6999990697950125e-06
+    },
+    {
+      "case_id": "mixed_defect_06",
+      "defect_class": "mixed_defect",
+      "variant": 6,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 3,
+      "runtime_s": 0.27897220000158995
+    },
+    {
+      "case_id": "mixed_defect_07",
+      "defect_class": "mixed_defect",
+      "variant": 7,
+      "method": "target",
+      "hard_violations": 4,
+      "cell_churn": 0,
+      "runtime_s": 5.1000097300857306e-06
+    },
+    {
+      "case_id": "mixed_defect_07",
+      "defect_class": "mixed_defect",
+      "variant": 7,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 3,
+      "runtime_s": 0.2884595000068657
+    },
+    {
+      "case_id": "mixed_defect_08",
+      "defect_class": "mixed_defect",
+      "variant": 8,
+      "method": "target",
+      "hard_violations": 4,
+      "cell_churn": 0,
+      "runtime_s": 4.7000066842883825e-06
+    },
+    {
+      "case_id": "mixed_defect_08",
+      "defect_class": "mixed_defect",
+      "variant": 8,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 3,
+      "runtime_s": 0.2745479999866802
+    },
+    {
+      "case_id": "mixed_defect_09",
+      "defect_class": "mixed_defect",
+      "variant": 9,
+      "method": "target",
+      "hard_violations": 4,
+      "cell_churn": 0,
+      "runtime_s": 2.9999937396496534e-06
+    },
+    {
+      "case_id": "mixed_defect_09",
+      "defect_class": "mixed_defect",
+      "variant": 9,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 3,
+      "runtime_s": 0.26946749998023733
+    },
+    {
+      "case_id": "mixed_defect_10",
+      "defect_class": "mixed_defect",
+      "variant": 10,
+      "method": "target",
+      "hard_violations": 4,
+      "cell_churn": 0,
+      "runtime_s": 3.0999945010989904e-06
+    },
+    {
+      "case_id": "mixed_defect_10",
+      "defect_class": "mixed_defect",
+      "variant": 10,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 3,
+      "runtime_s": 0.27001779997954145
+    },
+    {
+      "case_id": "mixed_defect_11",
+      "defect_class": "mixed_defect",
+      "variant": 11,
+      "method": "target",
+      "hard_violations": 4,
+      "cell_churn": 0,
+      "runtime_s": 3.6999990697950125e-06
+    },
+    {
+      "case_id": "mixed_defect_11",
+      "defect_class": "mixed_defect",
+      "variant": 11,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 3,
+      "runtime_s": 0.2788620999781415
+    },
+    {
+      "case_id": "mixed_defect_12",
+      "defect_class": "mixed_defect",
+      "variant": 12,
+      "method": "target",
+      "hard_violations": 4,
+      "cell_churn": 0,
+      "runtime_s": 3.1999952625483274e-06
+    },
+    {
+      "case_id": "mixed_defect_12",
+      "defect_class": "mixed_defect",
+      "variant": 12,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 3,
+      "runtime_s": 0.27004350000061095
+    },
+    {
+      "case_id": "dense_texture_01",
+      "defect_class": "dense_texture",
+      "variant": 1,
+      "method": "target",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 4.5000051613897085e-06
+    },
+    {
+      "case_id": "dense_texture_01",
+      "defect_class": "dense_texture",
+      "variant": 1,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 0.33304659998975694
+    },
+    {
+      "case_id": "dense_texture_02",
+      "defect_class": "dense_texture",
+      "variant": 2,
+      "method": "target",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 4.5000051613897085e-06
+    },
+    {
+      "case_id": "dense_texture_02",
+      "defect_class": "dense_texture",
+      "variant": 2,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 0.336202400008915
+    },
+    {
+      "case_id": "dense_texture_03",
+      "defect_class": "dense_texture",
+      "variant": 3,
+      "method": "target",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 1.300001167692244e-05
+    },
+    {
+      "case_id": "dense_texture_03",
+      "defect_class": "dense_texture",
+      "variant": 3,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 0.3354566000052728
+    },
+    {
+      "case_id": "dense_texture_04",
+      "defect_class": "dense_texture",
+      "variant": 4,
+      "method": "target",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 3.2999960239976645e-06
+    },
+    {
+      "case_id": "dense_texture_04",
+      "defect_class": "dense_texture",
+      "variant": 4,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 0.31590739998500794
+    },
+    {
+      "case_id": "dense_texture_05",
+      "defect_class": "dense_texture",
+      "variant": 5,
+      "method": "target",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 5.600013537332416e-06
+    },
+    {
+      "case_id": "dense_texture_05",
+      "defect_class": "dense_texture",
+      "variant": 5,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 0.36811190002481453
+    },
+    {
+      "case_id": "dense_texture_06",
+      "defect_class": "dense_texture",
+      "variant": 6,
+      "method": "target",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 4.199973773211241e-06
+    },
+    {
+      "case_id": "dense_texture_06",
+      "defect_class": "dense_texture",
+      "variant": 6,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 0.33437970001250505
+    },
+    {
+      "case_id": "dense_texture_07",
+      "defect_class": "dense_texture",
+      "variant": 7,
+      "method": "target",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 4.8999791033566e-06
+    },
+    {
+      "case_id": "dense_texture_07",
+      "defect_class": "dense_texture",
+      "variant": 7,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 0.31715609997627325
+    },
+    {
+      "case_id": "dense_texture_08",
+      "defect_class": "dense_texture",
+      "variant": 8,
+      "method": "target",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 2.6999914553016424e-06
+    },
+    {
+      "case_id": "dense_texture_08",
+      "defect_class": "dense_texture",
+      "variant": 8,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 0.37681240000529215
+    },
+    {
+      "case_id": "dense_texture_09",
+      "defect_class": "dense_texture",
+      "variant": 9,
+      "method": "target",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 3.4999975468963385e-06
+    },
+    {
+      "case_id": "dense_texture_09",
+      "defect_class": "dense_texture",
+      "variant": 9,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 0.34556509999674745
+    },
+    {
+      "case_id": "dense_texture_10",
+      "defect_class": "dense_texture",
+      "variant": 10,
+      "method": "target",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 3.6999990697950125e-06
+    },
+    {
+      "case_id": "dense_texture_10",
+      "defect_class": "dense_texture",
+      "variant": 10,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 0.31707509999978356
+    },
+    {
+      "case_id": "dense_texture_11",
+      "defect_class": "dense_texture",
+      "variant": 11,
+      "method": "target",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 4.5000051613897085e-06
+    },
+    {
+      "case_id": "dense_texture_11",
+      "defect_class": "dense_texture",
+      "variant": 11,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 0.332851799990749
+    },
+    {
+      "case_id": "dense_texture_12",
+      "defect_class": "dense_texture",
+      "variant": 12,
+      "method": "target",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 4.6000059228390455e-06
+    },
+    {
+      "case_id": "dense_texture_12",
+      "defect_class": "dense_texture",
+      "variant": 12,
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 0.3204836999939289
+    }
+  ],
+  "summary": {
+    "target": {
+      "n": 120,
+      "zero_hard": 50,
+      "mean_hard": 1.0833333333333333,
+      "total_hard": 130,
+      "mean_cell_churn": 0.0,
+      "mean_runtime_s": 5.327499578318869e-06
+    },
+    "csp": {
+      "n": 120,
+      "zero_hard": 120,
+      "mean_hard": 0.0,
+      "total_hard": 0,
+      "mean_cell_churn": 0.9083333333333333,
+      "mean_runtime_s": 0.30706725916534194
+    }
+  },
+  "by_defect_class": {
+    "tuck_stack": {
+      "target": {
+        "n": 12,
+        "zero_hard": 2,
+        "mean_hard": 0.8333333333333334
+      },
+      "csp": {
+        "n": 12,
+        "zero_hard": 12,
+        "mean_hard": 0.0
+      }
+    },
+    "boundary_transfer": {
+      "target": {
+        "n": 12,
+        "zero_hard": 0,
+        "mean_hard": 2.0
+      },
+      "csp": {
+        "n": 12,
+        "zero_hard": 12,
+        "mean_hard": 0.0
+      }
+    },
+    "transfer_collision": {
+      "target": {
+        "n": 12,
+        "zero_hard": 0,
+        "mean_hard": 1.0
+      },
+      "csp": {
+        "n": 12,
+        "zero_hard": 12,
+        "mean_hard": 0.0
+      }
+    },
+    "drop_support": {
+      "target": {
+        "n": 12,
+        "zero_hard": 0,
+        "mean_hard": 2.0
+      },
+      "csp": {
+        "n": 12,
+        "zero_hard": 12,
+        "mean_hard": 0.0
+      }
+    },
+    "split_tuck": {
+      "target": {
+        "n": 12,
+        "zero_hard": 12,
+        "mean_hard": 0.0
+      },
+      "csp": {
+        "n": 12,
+        "zero_hard": 12,
+        "mean_hard": 0.0
+      }
+    },
+    "bed_conflict": {
+      "target": {
+        "n": 12,
+        "zero_hard": 0,
+        "mean_hard": 1.0
+      },
+      "csp": {
+        "n": 12,
+        "zero_hard": 12,
+        "mean_hard": 0.0
+      }
+    },
+    "nested_scopes": {
+      "target": {
+        "n": 12,
+        "zero_hard": 12,
+        "mean_hard": 0.0
+      },
+      "csp": {
+        "n": 12,
+        "zero_hard": 12,
+        "mean_hard": 0.0
+      }
+    },
+    "multi_transfer": {
+      "target": {
+        "n": 12,
+        "zero_hard": 12,
+        "mean_hard": 0.0
+      },
+      "csp": {
+        "n": 12,
+        "zero_hard": 12,
+        "mean_hard": 0.0
+      }
+    },
+    "mixed_defect": {
+      "target": {
+        "n": 12,
+        "zero_hard": 0,
+        "mean_hard": 4.0
+      },
+      "csp": {
+        "n": 12,
+        "zero_hard": 12,
+        "mean_hard": 0.0
+      }
+    },
+    "dense_texture": {
+      "target": {
+        "n": 12,
+        "zero_hard": 12,
+        "mean_hard": 0.0
+      },
+      "csp": {
+        "n": 12,
+        "zero_hard": 12,
+        "mean_hard": 0.0
+      }
+    }
+  }
+}
