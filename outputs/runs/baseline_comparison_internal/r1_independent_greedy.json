@@ -1,0 +1,143 @@
+{
+  "protocol": "A",
+  "independence": "standalone frozen instruction_info checks; no project checker/model/repair imports",
+  "rows": [
+    {
+      "test_id": "test_01",
+      "method": "independent_greedy",
+      "method_name": "Independent Greedy Projection",
+      "hard_violations": 0,
+      "craft_violations": null,
+      "execution_time": 0.001502800005255267,
+      "cell_churn": 0,
+      "cell_churn_fraction": 0.0,
+      "repair_passes": 0,
+      "human_edit_count": null,
+      "human_edit_count_status": "not_measured_no_human_edit_protocol"
+    },
+    {
+      "test_id": "test_02",
+      "method": "independent_greedy",
+      "method_name": "Independent Greedy Projection",
+      "hard_violations": 0,
+      "craft_violations": null,
+      "execution_time": 0.001508000015746802,
+      "cell_churn": 0,
+      "cell_churn_fraction": 0.0,
+      "repair_passes": 0,
+      "human_edit_count": null,
+      "human_edit_count_status": "not_measured_no_human_edit_protocol"
+    },
+    {
+      "test_id": "test_03",
+      "method": "independent_greedy",
+      "method_name": "Independent Greedy Projection",
+      "hard_violations": 0,
+      "craft_violations": null,
+      "execution_time": 0.0015281999949365854,
+      "cell_churn": 0,
+      "cell_churn_fraction": 0.0,
+      "repair_passes": 0,
+      "human_edit_count": null,
+      "human_edit_count_status": "not_measured_no_human_edit_protocol"
+    },
+    {
+      "test_id": "test_04",
+      "method": "independent_greedy",
+      "method_name": "Independent Greedy Projection",
+      "hard_violations": 0,
+      "craft_violations": null,
+      "execution_time": 0.0015878000122029334,
+      "cell_churn": 0,
+      "cell_churn_fraction": 0.0,
+      "repair_passes": 0,
+      "human_edit_count": null,
+      "human_edit_count_status": "not_measured_no_human_edit_protocol"
+    },
+    {
+      "test_id": "test_05",
+      "method": "independent_greedy",
+      "method_name": "Independent Greedy Projection",
+      "hard_violations": 0,
+      "craft_violations": null,
+      "execution_time": 0.0015946000057738274,
+      "cell_churn": 0,
+      "cell_churn_fraction": 0.0,
+      "repair_passes": 0,
+      "human_edit_count": null,
+      "human_edit_count_status": "not_measured_no_human_edit_protocol"
+    },
+    {
+      "test_id": "test_06",
+      "method": "independent_greedy",
+      "method_name": "Independent Greedy Projection",
+      "hard_violations": 0,
+      "craft_violations": null,
+      "execution_time": 0.0014818999916315079,
+      "cell_churn": 0,
+      "cell_churn_fraction": 0.0,
+      "repair_passes": 0,
+      "human_edit_count": null,
+      "human_edit_count_status": "not_measured_no_human_edit_protocol"
+    },
+    {
+      "test_id": "test_07",
+      "method": "independent_greedy",
+      "method_name": "Independent Greedy Projection",
+      "hard_violations": 0,
+      "craft_violations": null,
+      "execution_time": 0.00155570000060834,
+      "cell_churn": 0,
+      "cell_churn_fraction": 0.0,
+      "repair_passes": 0,
+      "human_edit_count": null,
+      "human_edit_count_status": "not_measured_no_human_edit_protocol"
+    },
+    {
+      "test_id": "test_08",
+      "method": "independent_greedy",
+      "method_name": "Independent Greedy Projection",
+      "hard_violations": 0,
+      "craft_violations": null,
+      "execution_time": 0.0015457999834325165,
+      "cell_churn": 0,
+      "cell_churn_fraction": 0.0,
+      "repair_passes": 0,
+      "human_edit_count": null,
+      "human_edit_count_status": "not_measured_no_human_edit_protocol"
+    },
+    {
+      "test_id": "test_09",
+      "method": "independent_greedy",
+      "method_name": "Independent Greedy Projection",
+      "hard_violations": 0,
+      "craft_violations": null,
+      "execution_time": 0.0015832000062800944,
+      "cell_churn": 0,
+      "cell_churn_fraction": 0.0,
+      "repair_passes": 0,
+      "human_edit_count": null,
+      "human_edit_count_status": "not_measured_no_human_edit_protocol"
+    },
+    {
+      "test_id": "test_10",
+      "method": "independent_greedy",
+      "method_name": "Independent Greedy Projection",
+      "hard_violations": 0,
+      "craft_violations": null,
+      "execution_time": 0.0015802000125404447,
+      "cell_churn": 0,
+      "cell_churn_fraction": 0.0,
+      "repair_passes": 0,
+      "human_edit_count": null,
+      "human_edit_count_status": "not_measured_no_human_edit_protocol"
+    }
+  ],
+  "summary": {
+    "n": 10,
+    "zero_hard": 10,
+    "mean_hard": 0.0,
+    "mean_runtime_s": 0.001546820002840832,
+    "mean_cell_churn": 0.0
+  }
+}

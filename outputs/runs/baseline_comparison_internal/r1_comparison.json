@@ -1,7 +1,7 @@
 {
   "protocol": "A",
   "same_target": true,
-  "target_method": "plan_grid",
+  "independent_baseline": "independent_greedy",
   "rows": [
     {
       "hard_violations": 0,
@@ -25,7 +25,6 @@
       "success": true,
       "cell_churn": 0,
       "cell_churn_fraction": 0.0,
-      "repair_passes": null,
       "human_edit_count": null,
       "human_edit_count_status": "not_measured_no_human_edit_protocol"
     },
@@ -51,7 +50,6 @@
       "success": true,
       "cell_churn": 0,
       "cell_churn_fraction": 0.0,
-      "repair_passes": null,
       "human_edit_count": null,
       "human_edit_count_status": "not_measured_no_human_edit_protocol"
     },
@@ -104,6 +102,21 @@
       "cell_churn": 0
     },
     {
+      "test_id": "test_01",
+      "method": "independent_greedy",
+      "method_name": "Independent Greedy Projection",
+      "hard_violations": 0,
+      "craft_violations": null,
+      "execution_time": 0.001502800005255267,
+      "cell_churn": 0,
+      "cell_churn_fraction": 0.0,
+      "repair_passes": 0,
+      "human_edit_count": null,
+      "human_edit_count_status": "not_measured_no_human_edit_protocol",
+      "prompt": "圆形结构，内部波浪吊目，外部矩形边框，背景稀疏网眼",
+      "success": true
+    },
+    {
       "hard_violations": 0,
       "craft_violations": 0,
       "tension_score": 0.0462,
@@ -122,7 +135,6 @@
       "success": true,
       "cell_churn": 0,
       "cell_churn_fraction": 0.0,
-      "repair_passes": null,
       "human_edit_count": null,
       "human_edit_count_status": "not_measured_no_human_edit_protocol"
     },
@@ -145,7 +157,6 @@
       "success": true,
       "cell_churn": 0,
       "cell_churn_fraction": 0.0,
-      "repair_passes": null,
       "human_edit_count": null,
       "human_edit_count_status": "not_measured_no_human_edit_protocol"
     },
@@ -195,6 +206,21 @@
       "cell_churn": 0
     },
     {
+      "test_id": "test_02",
+      "method": "independent_greedy",
+      "method_name": "Independent Greedy Projection",
+      "hard_violations": 0,
+      "craft_violations": null,
+      "execution_time": 0.001508000015746802,
+      "cell_churn": 0,
+      "cell_churn_fraction": 0.0,
+      "repair_passes": 0,
+      "human_edit_count": null,
+      "human_edit_count_status": "not_measured_no_human_edit_protocol",
+      "prompt": "矩形边框包裹圆形，圆形内部为稀疏蜂巢吊目",
+      "success": true
+    },
+    {
       "hard_violations": 0,
       "craft_violations": 0,
       "tension_score": 0.0808,
@@ -214,7 +240,6 @@
       "success": true,
       "cell_churn": 0,
       "cell_churn_fraction": 0.0,
-      "repair_passes": null,
       "human_edit_count": null,
       "human_edit_count_status": "not_measured_no_human_edit_protocol"
     },
@@ -238,7 +263,6 @@
       "success": true,
       "cell_churn": 46,
       "cell_churn_fraction": 0.02875,
-      "repair_passes": null,
       "human_edit_count": null,
       "human_edit_count_status": "not_measured_no_human_edit_protocol"
     },
@@ -289,6 +313,21 @@
       "cell_churn": 0
     },
     {
+      "test_id": "test_03",
+      "method": "independent_greedy",
+      "method_name": "Independent Greedy Projection",
+      "hard_violations": 0,
+      "craft_violations": null,
+      "execution_time": 0.0015281999949365854,
+      "cell_churn": 0,
+      "cell_churn_fraction": 0.0,
+      "repair_passes": 0,
+      "human_edit_count": null,
+      "human_edit_count_status": "not_measured_no_human_edit_protocol",
+      "prompt": "矩形边框包裹中心圆形，圆形内部为波浪吊目，背景为平针",
+      "success": true
+    },
+    {
       "hard_violations": 0,
       "craft_violations": 0,
       "tension_score": 0.1538,
@@ -307,7 +346,6 @@
       "success": true,
       "cell_churn": 0,
       "cell_churn_fraction": 0.0,
-      "repair_passes": null,
       "human_edit_count": null,
       "human_edit_count_status": "not_measured_no_human_edit_protocol"
     },
@@ -330,7 +368,6 @@
       "success": true,
       "cell_churn": 0,
       "cell_churn_fraction": 0.0,
-      "repair_passes": null,
       "human_edit_count": null,
       "human_edit_count_status": "not_measured_no_human_edit_protocol"
     },
@@ -380,6 +417,21 @@
       "cell_churn": 0
     },
     {
+      "test_id": "test_04",
+      "method": "independent_greedy",
+      "method_name": "Independent Greedy Projection",
+      "hard_violations": 0,
+      "craft_violations": null,
+      "execution_time": 0.0015878000122029334,
+      "cell_churn": 0,
+      "cell_churn_fraction": 0.0,
+      "repair_passes": 0,
+      "human_edit_count": null,
+      "human_edit_count_status": "not_measured_no_human_edit_protocol",
+      "prompt": "菱形主体，内部蜂巢纹理，背景平针",
+      "success": true
+    },
+    {
       "hard_violations": 0,
       "craft_violations": 0,
       "tension_score": 0.1487,
@@ -402,7 +454,6 @@
       "success": true,
       "cell_churn": 0,
       "cell_churn_fraction": 0.0,
-      "repair_passes": null,
       "human_edit_count": null,
       "human_edit_count_status": "not_measured_no_human_edit_protocol"
     },
@@ -429,7 +480,6 @@
       "success": true,
       "cell_churn": 30,
       "cell_churn_fraction": 0.01875,
-      "repair_passes": null,
       "human_edit_count": null,
       "human_edit_count_status": "not_measured_no_human_edit_protocol"
     },
@@ -483,6 +533,21 @@
       "cell_churn": 0
     },
     {
+      "test_id": "test_05",
+      "method": "independent_greedy",
+      "method_name": "Independent Greedy Projection",
+      "hard_violations": 0,
+      "craft_violations": null,
+      "execution_time": 0.0015946000057738274,
+      "cell_churn": 0,
+      "cell_churn_fraction": 0.0,
+      "repair_passes": 0,
+      "human_edit_count": null,
+      "human_edit_count_status": "not_measured_no_human_edit_protocol",
+      "prompt": "六边形结构，内部波浪吊目，背景稀疏网眼",
+      "success": true
+    },
+    {
       "hard_violations": 0,
       "craft_violations": 0,
       "tension_score": 0.0,
@@ -502,7 +567,6 @@
       "success": true,
       "cell_churn": 0,
       "cell_churn_fraction": 0.0,
-      "repair_passes": null,
       "human_edit_count": null,
       "human_edit_count_status": "not_measured_no_human_edit_protocol"
     },
@@ -526,7 +590,6 @@
       "success": true,
       "cell_churn": 0,
       "cell_churn_fraction": 0.0,
-      "repair_passes": null,
       "human_edit_count": null,
       "human_edit_count_status": "not_measured_no_human_edit_protocol"
     },
@@ -577,6 +640,21 @@
       "cell_churn": 0
     },
     {
+      "test_id": "test_06",
+      "method": "independent_greedy",
+      "method_name": "Independent Greedy Projection",
+      "hard_violations": 0,
+      "craft_violations": null,
+      "execution_time": 0.0014818999916315079,
+      "cell_churn": 0,
+      "cell_churn_fraction": 0.0,
+      "repair_passes": 0,
+      "human_edit_count": null,
+      "human_edit_count_status": "not_measured_no_human_edit_protocol",
+      "prompt": "三角形区域，内部镂空蕾丝，背景平针",
+      "success": true
+    },
+    {
       "hard_violations": 3,
       "craft_violations": 0,
       "tension_score": 0.1218,
@@ -598,7 +676,6 @@
       "success": true,
       "cell_churn": 0,
       "cell_churn_fraction": 0.0,
-      "repair_passes": null,
       "human_edit_count": null,
       "human_edit_count_status": "not_measured_no_human_edit_protocol"
     },
@@ -624,7 +701,6 @@
       "success": true,
       "cell_churn": 10,
       "cell_churn_fraction": 0.00625,
-      "repair_passes": null,
       "human_edit_count": null,
       "human_edit_count_status": "not_measured_no_human_edit_protocol"
     },
@@ -677,6 +753,21 @@
       "cell_churn": 6
     },
     {
+      "test_id": "test_07",
+      "method": "independent_greedy",
+      "method_name": "Independent Greedy Projection",
+      "hard_violations": 0,
+      "craft_violations": null,
+      "execution_time": 0.00155570000060834,
+      "cell_churn": 0,
+      "cell_churn_fraction": 0.0,
+      "repair_passes": 0,
+      "human_edit_count": null,
+      "human_edit_count_status": "not_measured_no_human_edit_protocol",
+      "prompt": "心形图案居中，内部浮雕凸起，背景稀疏网眼",
+      "success": true
+    },
+    {
       "hard_violations": 0,
       "craft_violations": 0,
       "tension_score": 0.1038,
@@ -695,7 +786,6 @@
       "success": true,
       "cell_churn": 0,
       "cell_churn_fraction": 0.0,
-      "repair_passes": null,
       "human_edit_count": null,
       "human_edit_count_status": "not_measured_no_human_edit_protocol"
     },
@@ -718,7 +808,6 @@
       "success": true,
       "cell_churn": 0,
       "cell_churn_fraction": 0.0,
-      "repair_passes": null,
       "human_edit_count": null,
       "human_edit_count_status": "not_measured_no_human_edit_protocol"
     },
@@ -768,6 +857,21 @@
       "cell_churn": 0
     },
     {
+      "test_id": "test_08",
+      "method": "independent_greedy",
+      "method_name": "Independent Greedy Projection",
+      "hard_violations": 0,
+      "craft_violations": null,
+      "execution_time": 0.0015457999834325165,
+      "cell_churn": 0,
+      "cell_churn_fraction": 0.0,
+      "repair_passes": 0,
+      "human_edit_count": null,
+      "human_edit_count_status": "not_measured_no_human_edit_protocol",
+      "prompt": "菱形内部绞花麻花，背景蜂巢纹理",
+      "success": true
+    },
+    {
       "hard_violations": 0,
       "craft_violations": 0,
       "tension_score": 0.0,
@@ -785,7 +889,6 @@
       "success": true,
       "cell_churn": 0,
       "cell_churn_fraction": 0.0,
-      "repair_passes": null,
       "human_edit_count": null,
       "human_edit_count_status": "not_measured_no_human_edit_protocol"
     },
@@ -807,7 +910,6 @@
       "success": true,
       "cell_churn": 362,
       "cell_churn_fraction": 0.22625,
-      "repair_passes": null,
       "human_edit_count": null,
       "human_edit_count_status": "not_measured_no_human_edit_protocol"
     },
@@ -856,6 +958,21 @@
       "cell_churn": 0
     },
     {
+      "test_id": "test_09",
+      "method": "independent_greedy",
+      "method_name": "Independent Greedy Projection",
+      "hard_violations": 0,
+      "craft_violations": null,
+      "execution_time": 0.0015832000062800944,
+      "cell_churn": 0,
+      "cell_churn_fraction": 0.0,
+      "repair_passes": 0,
+      "human_edit_count": null,
+      "human_edit_count_status": "not_measured_no_human_edit_protocol",
+      "prompt": "矩形框架，内部竖条纹填充，边框罗纹",
+      "success": true
+    },
+    {
       "hard_violations": 0,
       "craft_violations": 0,
       "tension_score": 0.1269,
@@ -875,7 +992,6 @@
       "success": true,
       "cell_churn": 0,
       "cell_churn_fraction": 0.0,
-      "repair_passes": null,
       "human_edit_count": null,
       "human_edit_count_status": "not_measured_no_human_edit_protocol"
     },
@@ -899,7 +1015,6 @@
       "success": true,
       "cell_churn": 132,
       "cell_churn_fraction": 0.0825,
-      "repair_passes": null,
       "human_edit_count": null,
       "human_edit_count_status": "not_measured_no_human_edit_protocol"
     },
@@ -948,6 +1063,21 @@
         "changed_cells": 0
       },
       "cell_churn": 0
+    },
+    {
+      "test_id": "test_10",
+      "method": "independent_greedy",
+      "method_name": "Independent Greedy Projection",
+      "hard_violations": 0,
+      "craft_violations": null,
+      "execution_time": 0.0015802000125404447,
+      "cell_churn": 0,
+      "cell_churn_fraction": 0.0,
+      "repair_passes": 0,
+      "human_edit_count": null,
+      "human_edit_count_status": "not_measured_no_human_edit_protocol",
+      "prompt": "双菱形并排，左菱形内蜂巢，右菱形内波浪，背景平针",
+      "success": true
     }
   ],
   "summary": {
@@ -957,8 +1087,7 @@
       "mean_hard": 0.3,
       "mean_runtime_s": 1.9579999999999997,
       "mean_cell_churn": 0.0,
-      "mean_cell_churn_fraction": 0.0,
-      "mean_craft_violations": 0.0
+      "mean_cell_churn_fraction": 0.0
     },
     "plan_grid_repair": {
       "n": 10,
@@ -966,8 +1095,7 @@
       "mean_hard": 0.4,
       "mean_runtime_s": 2.267,
       "mean_cell_churn": 58.0,
-      "mean_cell_churn_fraction": 0.036250000000000004,
-      "mean_craft_violations": 0.0
+      "mean_cell_churn_fraction": 0.036250000000000004
     },
     "plan_grid_csp": {
       "n": 10,
@@ -975,8 +1103,15 @@
       "mean_hard": 0.0,
       "mean_runtime_s": 0.1442897,
       "mean_cell_churn": 0.6,
-      "mean_cell_churn_fraction": 0.000375,
-      "mean_craft_violations": 0.2
+      "mean_cell_churn_fraction": 0.000375
+    },
+    "independent_greedy": {
+      "n": 10,
+      "zero_hard": 10,
+      "mean_hard": 0.0,
+      "mean_runtime_s": 0.001546820002840832,
+      "mean_cell_churn": 0.0,
+      "mean_cell_churn_fraction": 0.0
     }
   },
   "human_edit_count": "not measured"
