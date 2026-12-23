@@ -1,0 +1,26 @@
+{
+  "event_raw": {
+    "motif_rows": 56,
+    "mean_region_iou": 0.2352857142857143,
+    "mean_global_leakage": 0.054928571428571424,
+    "mean_wave_pair_rate": 1.0
+  },
+  "full_event": {
+    "motif_rows": 56,
+    "mean_region_iou": 0.233375,
+    "mean_global_leakage": 0.05335714285714286,
+    "mean_wave_pair_rate": 1.0
+  },
+  "plan_grid": {
+    "motif_rows": 56,
+    "mean_region_iou": 0.249125,
+    "mean_global_leakage": 0.03353571428571429,
+    "mean_wave_pair_rate": 0.94925
+  },
+  "plan_grid_repair": {
+    "motif_rows": 56,
+    "mean_region_iou": 0.22430357142857144,
+    "mean_global_leakage": 0.03353571428571429,
+    "mean_wave_pair_rate": 0.96821875
+  }
+}

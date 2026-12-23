@@ -1,0 +1,63 @@
+{
+  "schema_version": "pattern_plan/v1",
+  "canvas": {
+    "width": 40,
+    "height": 40
+  },
+  "layout_type": "centered",
+  "motifs": [
+    {
+      "motif_id": "border_v42",
+      "motif_type": "circle",
+      "effect": "plain",
+      "region": {
+        "center": [
+          17,
+          17
+        ],
+        "size": 15
+      },
+      "params": {
+        "border_thickness": 1
+      },
+      "role": "border",
+      "symmetry": "none",
+      "allow_refinement": true,
+      "parent_id": null
+    },
+    {
+      "motif_id": "inner_wave_v42",
+      "motif_type": "circle",
+      "effect": "wave_tuck",
+      "region": {
+        "center": [
+          17,
+          17
+        ],
+        "size": 11,
+        "shape": "circle"
+      },
+      "params": {
+        "period_x": 5,
+        "period_y": 6,
+        "split_col_offset": 2,
+        "tuck_col_offset": 3,
+        "thickness": 1
+      },
+      "role": "center",
+      "symmetry": "none",
+      "allow_refinement": true,
+      "parent_id": null
+    }
+  ],
+  "history": [
+    {
+      "input": "小圆形，内部密集波浪吊目，边框很窄",
+      "source": "llm"
+    },
+    {
+      "input": "参数化语义回放案例 42",
+      "source": "frozen_template_replay"
+    }
+  ]
+}

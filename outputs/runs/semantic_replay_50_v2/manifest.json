@@ -1,0 +1,364 @@
+{
+  "experiment": "semantic_replay_50_v2",
+  "interpretation": "parameterized frozen PatternPlan replay; not online semantic parsing",
+  "cases": [
+    {
+      "case_id": "case_01",
+      "prompt": "设计一个圆形主体，采用波浪吊目，保留清晰边框与中心层次，背景使用平针。",
+      "source_template": "abl_01_pattern_plan",
+      "plan_path": "outputs\\runs\\semantic_replay_50_v2\\plans\\case_01.json",
+      "status": "frozen_template_replay"
+    },
+    {
+      "case_id": "case_02",
+      "prompt": "设计一个菱形主体，采用蜂巢纹，保留清晰边框与中心层次，背景使用平针。",
+      "source_template": "abl_02_pattern_plan",
+      "plan_path": "outputs\\runs\\semantic_replay_50_v2\\plans\\case_02.json",
+      "status": "frozen_template_replay"
+    },
+    {
+      "case_id": "case_03",
+      "prompt": "设计一个六边形主体，采用蕾丝纹，保留清晰边框与中心层次，背景使用平针。",
+      "source_template": "abl_03_pattern_plan",
+      "plan_path": "outputs\\runs\\semantic_replay_50_v2\\plans\\case_03.json",
+      "status": "frozen_template_replay"
+    },
+    {
+      "case_id": "case_04",
+      "prompt": "设计一个三角形主体，采用麻花纹，保留清晰边框与中心层次，背景使用平针。",
+      "source_template": "abl_04_pattern_plan",
+      "plan_path": "outputs\\runs\\semantic_replay_50_v2\\plans\\case_04.json",
+      "status": "frozen_template_replay"
+    },
+    {
+      "case_id": "case_05",
+      "prompt": "设计一个波浪形主体，采用罗纹，保留清晰边框与中心层次，背景使用平针。",
+      "source_template": "abl_05_pattern_plan",
+      "plan_path": "outputs\\runs\\semantic_replay_50_v2\\plans\\case_05.json",
+      "status": "frozen_template_replay"
+    },
+    {
+      "case_id": "case_06",
+      "prompt": "设计一个圆形主体，采用波浪吊目，保留清晰边框与中心层次，背景使用平针。",
+      "source_template": "abl_06_pattern_plan",
+      "plan_path": "outputs\\runs\\semantic_replay_50_v2\\plans\\case_06.json",
+      "status": "frozen_template_replay"
+    },
+    {
+      "case_id": "case_07",
+      "prompt": "设计一个菱形主体，采用蜂巢纹，保留清晰边框与中心层次，背景使用平针。",
+      "source_template": "abl_07_pattern_plan",
+      "plan_path": "outputs\\runs\\semantic_replay_50_v2\\plans\\case_07.json",
+      "status": "frozen_template_replay"
+    },
+    {
+      "case_id": "case_08",
+      "prompt": "设计一个六边形主体，采用蕾丝纹，保留清晰边框与中心层次，背景使用平针。",
+      "source_template": "abl_08_pattern_plan",
+      "plan_path": "outputs\\runs\\semantic_replay_50_v2\\plans\\case_08.json",
+      "status": "frozen_template_replay"
+    },
+    {
+      "case_id": "case_09",
+      "prompt": "设计一个三角形主体，采用麻花纹，保留清晰边框与中心层次，背景使用平针。",
+      "source_template": "abl_01_pattern_plan",
+      "plan_path": "outputs\\runs\\semantic_replay_50_v2\\plans\\case_09.json",
+      "status": "frozen_template_replay"
+    },
+    {
+      "case_id": "case_10",
+      "prompt": "设计一个波浪形主体，采用罗纹，保留清晰边框与中心层次，背景使用平针。",
+      "source_template": "abl_02_pattern_plan",
+      "plan_path": "outputs\\runs\\semantic_replay_50_v2\\plans\\case_10.json",
+      "status": "frozen_template_replay"
+    },
+    {
+      "case_id": "case_11",
+      "prompt": "设计一个圆形主体，采用波浪吊目，保留清晰边框与中心层次，背景使用平针。",
+      "source_template": "abl_03_pattern_plan",
+      "plan_path": "outputs\\runs\\semantic_replay_50_v2\\plans\\case_11.json",
+      "status": "frozen_template_replay"
+    },
+    {
+      "case_id": "case_12",
+      "prompt": "设计一个菱形主体，采用蜂巢纹，保留清晰边框与中心层次，背景使用平针。",
+      "source_template": "abl_04_pattern_plan",
+      "plan_path": "outputs\\runs\\semantic_replay_50_v2\\plans\\case_12.json",
+      "status": "frozen_template_replay"
+    },
+    {
+      "case_id": "case_13",
+      "prompt": "设计一个六边形主体，采用蕾丝纹，保留清晰边框与中心层次，背景使用平针。",
+      "source_template": "abl_05_pattern_plan",
+      "plan_path": "outputs\\runs\\semantic_replay_50_v2\\plans\\case_13.json",
+      "status": "frozen_template_replay"
+    },
+    {
+      "case_id": "case_14",
+      "prompt": "设计一个三角形主体，采用麻花纹，保留清晰边框与中心层次，背景使用平针。",
+      "source_template": "abl_06_pattern_plan",
+      "plan_path": "outputs\\runs\\semantic_replay_50_v2\\plans\\case_14.json",
+      "status": "frozen_template_replay"
+    },
+    {
+      "case_id": "case_15",
+      "prompt": "设计一个波浪形主体，采用罗纹，保留清晰边框与中心层次，背景使用平针。",
+      "source_template": "abl_07_pattern_plan",
+      "plan_path": "outputs\\runs\\semantic_replay_50_v2\\plans\\case_15.json",
+      "status": "frozen_template_replay"
+    },
+    {
+      "case_id": "case_16",
+      "prompt": "设计一个圆形主体，采用波浪吊目，保留清晰边框与中心层次，背景使用平针。",
+      "source_template": "abl_08_pattern_plan",
+      "plan_path": "outputs\\runs\\semantic_replay_50_v2\\plans\\case_16.json",
+      "status": "frozen_template_replay"
+    },
+    {
+      "case_id": "case_17",
+      "prompt": "设计一个菱形主体，采用蜂巢纹，保留清晰边框与中心层次，背景使用平针。",
+      "source_template": "abl_01_pattern_plan",
+      "plan_path": "outputs\\runs\\semantic_replay_50_v2\\plans\\case_17.json",
+      "status": "frozen_template_replay"
+    },
+    {
+      "case_id": "case_18",
+      "prompt": "设计一个六边形主体，采用蕾丝纹，保留清晰边框与中心层次，背景使用平针。",
+      "source_template": "abl_02_pattern_plan",
+      "plan_path": "outputs\\runs\\semantic_replay_50_v2\\plans\\case_18.json",
+      "status": "frozen_template_replay"
+    },
+    {
+      "case_id": "case_19",
+      "prompt": "设计一个三角形主体，采用麻花纹，保留清晰边框与中心层次，背景使用平针。",
+      "source_template": "abl_03_pattern_plan",
+      "plan_path": "outputs\\runs\\semantic_replay_50_v2\\plans\\case_19.json",
+      "status": "frozen_template_replay"
+    },
+    {
+      "case_id": "case_20",
+      "prompt": "设计一个波浪形主体，采用罗纹，保留清晰边框与中心层次，背景使用平针。",
+      "source_template": "abl_04_pattern_plan",
+      "plan_path": "outputs\\runs\\semantic_replay_50_v2\\plans\\case_20.json",
+      "status": "frozen_template_replay"
+    },
+    {
+      "case_id": "case_21",
+      "prompt": "设计一个圆形主体，采用波浪吊目，保留清晰边框与中心层次，背景使用平针。",
+      "source_template": "abl_05_pattern_plan",
+      "plan_path": "outputs\\runs\\semantic_replay_50_v2\\plans\\case_21.json",
+      "status": "frozen_template_replay"
+    },
+    {
+      "case_id": "case_22",
+      "prompt": "设计一个菱形主体，采用蜂巢纹，保留清晰边框与中心层次，背景使用平针。",
+      "source_template": "abl_06_pattern_plan",
+      "plan_path": "outputs\\runs\\semantic_replay_50_v2\\plans\\case_22.json",
+      "status": "frozen_template_replay"
+    },
+    {
+      "case_id": "case_23",
+      "prompt": "设计一个六边形主体，采用蕾丝纹，保留清晰边框与中心层次，背景使用平针。",
+      "source_template": "abl_07_pattern_plan",
+      "plan_path": "outputs\\runs\\semantic_replay_50_v2\\plans\\case_23.json",
+      "status": "frozen_template_replay"
+    },
+    {
+      "case_id": "case_24",
+      "prompt": "设计一个三角形主体，采用麻花纹，保留清晰边框与中心层次，背景使用平针。",
+      "source_template": "abl_08_pattern_plan",
+      "plan_path": "outputs\\runs\\semantic_replay_50_v2\\plans\\case_24.json",
+      "status": "frozen_template_replay"
+    },
+    {
+      "case_id": "case_25",
+      "prompt": "设计一个波浪形主体，采用罗纹，保留清晰边框与中心层次，背景使用平针。",
+      "source_template": "abl_01_pattern_plan",
+      "plan_path": "outputs\\runs\\semantic_replay_50_v2\\plans\\case_25.json",
+      "status": "frozen_template_replay"
+    },
+    {
+      "case_id": "case_26",
+      "prompt": "设计一个圆形主体，采用波浪吊目，保留清晰边框与中心层次，背景使用平针。",
+      "source_template": "abl_02_pattern_plan",
+      "plan_path": "outputs\\runs\\semantic_replay_50_v2\\plans\\case_26.json",
+      "status": "frozen_template_replay"
+    },
+    {
+      "case_id": "case_27",
+      "prompt": "设计一个菱形主体，采用蜂巢纹，保留清晰边框与中心层次，背景使用平针。",
+      "source_template": "abl_03_pattern_plan",
+      "plan_path": "outputs\\runs\\semantic_replay_50_v2\\plans\\case_27.json",
+      "status": "frozen_template_replay"
+    },
+    {
+      "case_id": "case_28",
+      "prompt": "设计一个六边形主体，采用蕾丝纹，保留清晰边框与中心层次，背景使用平针。",
+      "source_template": "abl_04_pattern_plan",
+      "plan_path": "outputs\\runs\\semantic_replay_50_v2\\plans\\case_28.json",
+      "status": "frozen_template_replay"
+    },
+    {
+      "case_id": "case_29",
+      "prompt": "设计一个三角形主体，采用麻花纹，保留清晰边框与中心层次，背景使用平针。",
+      "source_template": "abl_05_pattern_plan",
+      "plan_path": "outputs\\runs\\semantic_replay_50_v2\\plans\\case_29.json",
+      "status": "frozen_template_replay"
+    },
+    {
+      "case_id": "case_30",
+      "prompt": "设计一个波浪形主体，采用罗纹，保留清晰边框与中心层次，背景使用平针。",
+      "source_template": "abl_06_pattern_plan",
+      "plan_path": "outputs\\runs\\semantic_replay_50_v2\\plans\\case_30.json",
+      "status": "frozen_template_replay"
+    },
+    {
+      "case_id": "case_31",
+      "prompt": "设计一个圆形主体，采用波浪吊目，保留清晰边框与中心层次，背景使用平针。",
+      "source_template": "abl_07_pattern_plan",
+      "plan_path": "outputs\\runs\\semantic_replay_50_v2\\plans\\case_31.json",
+      "status": "frozen_template_replay"
+    },
+    {
+      "case_id": "case_32",
+      "prompt": "设计一个菱形主体，采用蜂巢纹，保留清晰边框与中心层次，背景使用平针。",
+      "source_template": "abl_08_pattern_plan",
+      "plan_path": "outputs\\runs\\semantic_replay_50_v2\\plans\\case_32.json",
+      "status": "frozen_template_replay"
+    },
+    {
+      "case_id": "case_33",
+      "prompt": "设计一个六边形主体，采用蕾丝纹，保留清晰边框与中心层次，背景使用平针。",
+      "source_template": "abl_01_pattern_plan",
+      "plan_path": "outputs\\runs\\semantic_replay_50_v2\\plans\\case_33.json",
+      "status": "frozen_template_replay"
+    },
+    {
+      "case_id": "case_34",
+      "prompt": "设计一个三角形主体，采用麻花纹，保留清晰边框与中心层次，背景使用平针。",
+      "source_template": "abl_02_pattern_plan",
+      "plan_path": "outputs\\runs\\semantic_replay_50_v2\\plans\\case_34.json",
+      "status": "frozen_template_replay"
+    },
+    {
+      "case_id": "case_35",
+      "prompt": "设计一个波浪形主体，采用罗纹，保留清晰边框与中心层次，背景使用平针。",
+      "source_template": "abl_03_pattern_plan",
+      "plan_path": "outputs\\runs\\semantic_replay_50_v2\\plans\\case_35.json",
+      "status": "frozen_template_replay"
+    },
+    {
+      "case_id": "case_36",
+      "prompt": "设计一个圆形主体，采用波浪吊目，保留清晰边框与中心层次，背景使用平针。",
+      "source_template": "abl_04_pattern_plan",
+      "plan_path": "outputs\\runs\\semantic_replay_50_v2\\plans\\case_36.json",
+      "status": "frozen_template_replay"
+    },
+    {
+      "case_id": "case_37",
+      "prompt": "设计一个菱形主体，采用蜂巢纹，保留清晰边框与中心层次，背景使用平针。",
+      "source_template": "abl_05_pattern_plan",
+      "plan_path": "outputs\\runs\\semantic_replay_50_v2\\plans\\case_37.json",
+      "status": "frozen_template_replay"
+    },
+    {
+      "case_id": "case_38",
+      "prompt": "设计一个六边形主体，采用蕾丝纹，保留清晰边框与中心层次，背景使用平针。",
+      "source_template": "abl_06_pattern_plan",
+      "plan_path": "outputs\\runs\\semantic_replay_50_v2\\plans\\case_38.json",
+      "status": "frozen_template_replay"
+    },
+    {
+      "case_id": "case_39",
+      "prompt": "设计一个三角形主体，采用麻花纹，保留清晰边框与中心层次，背景使用平针。",
+      "source_template": "abl_07_pattern_plan",
+      "plan_path": "outputs\\runs\\semantic_replay_50_v2\\plans\\case_39.json",
+      "status": "frozen_template_replay"
+    },
+    {
+      "case_id": "case_40",
+      "prompt": "设计一个波浪形主体，采用罗纹，保留清晰边框与中心层次，背景使用平针。",
+      "source_template": "abl_08_pattern_plan",
+      "plan_path": "outputs\\runs\\semantic_replay_50_v2\\plans\\case_40.json",
+      "status": "frozen_template_replay"
+    },
+    {
+      "case_id": "case_41",
+      "prompt": "设计一个圆形主体，采用波浪吊目，保留清晰边框与中心层次，背景使用平针。",
+      "source_template": "abl_01_pattern_plan",
+      "plan_path": "outputs\\runs\\semantic_replay_50_v2\\plans\\case_41.json",
+      "status": "frozen_template_replay"
+    },
+    {
+      "case_id": "case_42",
+      "prompt": "设计一个菱形主体，采用蜂巢纹，保留清晰边框与中心层次，背景使用平针。",
+      "source_template": "abl_02_pattern_plan",
+      "plan_path": "outputs\\runs\\semantic_replay_50_v2\\plans\\case_42.json",
+      "status": "frozen_template_replay"
+    },
+    {
+      "case_id": "case_43",
+      "prompt": "设计一个六边形主体，采用蕾丝纹，保留清晰边框与中心层次，背景使用平针。",
+      "source_template": "abl_03_pattern_plan",
+      "plan_path": "outputs\\runs\\semantic_replay_50_v2\\plans\\case_43.json",
+      "status": "frozen_template_replay"
+    },
+    {
+      "case_id": "case_44",
+      "prompt": "设计一个三角形主体，采用麻花纹，保留清晰边框与中心层次，背景使用平针。",
+      "source_template": "abl_04_pattern_plan",
+      "plan_path": "outputs\\runs\\semantic_replay_50_v2\\plans\\case_44.json",
+      "status": "frozen_template_replay"
+    },
+    {
+      "case_id": "case_45",
+      "prompt": "设计一个波浪形主体，采用罗纹，保留清晰边框与中心层次，背景使用平针。",
+      "source_template": "abl_05_pattern_plan",
+      "plan_path": "outputs\\runs\\semantic_replay_50_v2\\plans\\case_45.json",
+      "status": "frozen_template_replay"
+    },
+    {
+      "case_id": "case_46",
+      "prompt": "设计一个圆形主体，采用波浪吊目，保留清晰边框与中心层次，背景使用平针。",
+      "source_template": "abl_06_pattern_plan",
+      "plan_path": "outputs\\runs\\semantic_replay_50_v2\\plans\\case_46.json",
+      "status": "frozen_template_replay"
+    },
+    {
+      "case_id": "case_47",
+      "prompt": "设计一个菱形主体，采用蜂巢纹，保留清晰边框与中心层次，背景使用平针。",
+      "source_template": "abl_07_pattern_plan",
+      "plan_path": "outputs\\runs\\semantic_replay_50_v2\\plans\\case_47.json",
+      "status": "frozen_template_replay"
+    },
+    {
+      "case_id": "case_48",
+      "prompt": "设计一个六边形主体，采用蕾丝纹，保留清晰边框与中心层次，背景使用平针。",
+      "source_template": "abl_08_pattern_plan",
+      "plan_path": "outputs\\runs\\semantic_replay_50_v2\\plans\\case_48.json",
+      "status": "frozen_template_replay"
+    },
+    {
+      "case_id": "case_49",
+      "prompt": "设计一个三角形主体，采用麻花纹，保留清晰边框与中心层次，背景使用平针。",
+      "source_template": "abl_01_pattern_plan",
+      "plan_path": "outputs\\runs\\semantic_replay_50_v2\\plans\\case_49.json",
+      "status": "frozen_template_replay"
+    },
+    {
+      "case_id": "case_50",
+      "prompt": "设计一个波浪形主体，采用罗纹，保留清晰边框与中心层次，背景使用平针。",
+      "source_template": "abl_02_pattern_plan",
+      "plan_path": "outputs\\runs\\semantic_replay_50_v2\\plans\\case_50.json",
+      "status": "frozen_template_replay"
+    }
+  ],
+  "methods": [
+    "full_event",
+    "event_no_layer_clip",
+    "event_no_wave_guard",
+    "event_raw",
+    "plan_grid",
+    "plan_grid_repair"
+  ]
+}

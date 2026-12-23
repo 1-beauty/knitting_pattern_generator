@@ -1,0 +1,63 @@
+{
+  "schema_version": "pattern_plan/v1",
+  "canvas": {
+    "width": 40,
+    "height": 40
+  },
+  "layout_type": "centered",
+  "motifs": [
+    {
+      "motif_id": "border_v36",
+      "motif_type": "hexagon",
+      "effect": "plain",
+      "region": {
+        "center": [
+          20,
+          22
+        ],
+        "size": 15
+      },
+      "params": {
+        "border_thickness": 2
+      },
+      "role": "border",
+      "symmetry": "none",
+      "allow_refinement": true,
+      "parent_id": null
+    },
+    {
+      "motif_id": "inner_v36",
+      "motif_type": "wave",
+      "effect": "wave_tuck",
+      "region": {
+        "center": [
+          20,
+          22
+        ],
+        "size": 11,
+        "shape": "hexagon"
+      },
+      "params": {
+        "period_x": 3,
+        "period_y": 4,
+        "split_col_offset": 2,
+        "tuck_col_offset": 3,
+        "thickness": 2
+      },
+      "role": "center",
+      "symmetry": "none",
+      "allow_refinement": true,
+      "parent_id": "border"
+    }
+  ],
+  "history": [
+    {
+      "input": "六边形居中，内部波浪吊目，边框加粗",
+      "source": "llm"
+    },
+    {
+      "input": "参数化语义回放案例 36",
+      "source": "frozen_template_replay"
+    }
+  ]
+}

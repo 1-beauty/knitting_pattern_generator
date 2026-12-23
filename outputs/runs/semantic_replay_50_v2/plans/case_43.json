@@ -1,0 +1,112 @@
+{
+  "schema_version": "pattern_plan/v1",
+  "canvas": {
+    "width": 40,
+    "height": 40
+  },
+  "layout_type": "framed",
+  "motifs": [
+    {
+      "motif_id": "circle_center_v43",
+      "motif_type": "circle",
+      "effect": "honeycomb",
+      "region": {
+        "center": [
+          20,
+          22
+        ],
+        "size": 16,
+        "shape": "circle"
+      },
+      "params": {
+        "period_x": 6,
+        "period_y": 3,
+        "stagger": true
+      },
+      "role": "center",
+      "symmetry": "none",
+      "allow_refinement": true,
+      "parent_id": null
+    },
+    {
+      "motif_id": "frame_outer_v43",
+      "motif_type": "frame",
+      "effect": "plain",
+      "region": {
+        "top_left": [
+          0,
+          0
+        ],
+        "bottom_right": [
+          39,
+          39
+        ],
+        "center": [
+          20,
+          22
+        ],
+        "size": 14,
+        "thickness": 2
+      },
+      "params": {
+        "border_thickness": 2
+      },
+      "role": "border",
+      "symmetry": "none",
+      "allow_refinement": true,
+      "parent_id": null
+    },
+    {
+      "motif_id": "fill_mesh_v43",
+      "motif_type": "circle",
+      "effect": "lace",
+      "region": {
+        "type": "ring",
+        "outer": {
+          "top_left": [
+            2,
+            2
+          ],
+          "bottom_right": [
+            37,
+            37
+          ]
+        },
+        "inner": {
+          "center": [
+            20,
+            20
+          ],
+          "size": 18
+        },
+        "outer_size": 4,
+        "shape": "circle",
+        "center": [
+          20,
+          22
+        ],
+        "size": 14,
+        "_ring_fixed": true
+      },
+      "params": {
+        "period_x": 6,
+        "period_y": 3,
+        "stagger": true
+      },
+      "role": "center",
+      "symmetry": "none",
+      "allow_refinement": true,
+      "parent_id": "frame_outer"
+    }
+  ],
+  "history": [
+    {
+      "input": "大圆居中内蜂巢，外层矩形边框，边框与圆形之间网眼填充",
+      "source": "llm"
+    },
+    {
+      "input": "参数化语义回放案例 43",
+      "source": "frozen_template_replay"
+    }
+  ]
+}

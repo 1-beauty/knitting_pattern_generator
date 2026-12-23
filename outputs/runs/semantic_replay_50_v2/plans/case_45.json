@@ -1,0 +1,59 @@
+{
+  "schema_version": "pattern_plan/v1",
+  "canvas": {
+    "width": 40,
+    "height": 40
+  },
+  "layout_type": "centered",
+  "motifs": [
+    {
+      "motif_id": "diamond_main_v45",
+      "motif_type": "diamond",
+      "effect": "cable",
+      "region": {
+        "center": [
+          19,
+          18
+        ],
+        "size": 16
+      },
+      "params": {
+        "cable_period": 5,
+        "cable_pairs": 2,
+        "side_ratio": 0.3,
+        "thickness": 2
+      },
+      "role": "center",
+      "symmetry": "mirror",
+      "allow_refinement": true,
+      "parent_id": null
+    },
+    {
+      "motif_id": "bg_honeycomb_v45",
+      "motif_type": "panel",
+      "effect": "honeycomb",
+      "region": {
+        "type": "full"
+      },
+      "params": {
+        "period_x": 4,
+        "period_y": 5,
+        "stagger": true
+      },
+      "role": "allover",
+      "symmetry": "none",
+      "allow_refinement": true,
+      "parent_id": null
+    }
+  ],
+  "history": [
+    {
+      "input": "菱形内部绞花麻花，背景蜂巢纹理",
+      "source": "llm"
+    },
+    {
+      "input": "参数化语义回放案例 45",
+      "source": "frozen_template_replay"
+    }
+  ]
+}
