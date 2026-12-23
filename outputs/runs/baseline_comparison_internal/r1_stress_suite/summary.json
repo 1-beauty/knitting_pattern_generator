@@ -1,0 +1,710 @@
+{
+  "suite": "R1 deterministic stress suite",
+  "seed": 0,
+  "generation": "fixed handcrafted defect families, 24 cases",
+  "rows": [
+    {
+      "case_id": "tuck_stack_1",
+      "defect_class": "tuck_stack",
+      "method": "target",
+      "hard_violations": 1,
+      "cell_churn": 0,
+      "runtime_s": 0.01020670001162216
+    },
+    {
+      "case_id": "tuck_stack_1",
+      "defect_class": "tuck_stack",
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 1,
+      "runtime_s": 0.32229300000471994
+    },
+    {
+      "case_id": "tuck_stack_1",
+      "defect_class": "tuck_stack",
+      "method": "greedy",
+      "hard_violations": 0,
+      "cell_churn": 1,
+      "runtime_s": 0.5964710999978706
+    },
+    {
+      "case_id": "tuck_stack_2",
+      "defect_class": "tuck_stack",
+      "method": "target",
+      "hard_violations": 1,
+      "cell_churn": 0,
+      "runtime_s": 0.002864499983843416
+    },
+    {
+      "case_id": "tuck_stack_2",
+      "defect_class": "tuck_stack",
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 1,
+      "runtime_s": 0.370620500005316
+    },
+    {
+      "case_id": "tuck_stack_2",
+      "defect_class": "tuck_stack",
+      "method": "greedy",
+      "hard_violations": 0,
+      "cell_churn": 2,
+      "runtime_s": 0.8052580000075977
+    },
+    {
+      "case_id": "tuck_stack_3",
+      "defect_class": "tuck_stack",
+      "method": "target",
+      "hard_violations": 1,
+      "cell_churn": 0,
+      "runtime_s": 0.0029627000039909035
+    },
+    {
+      "case_id": "tuck_stack_3",
+      "defect_class": "tuck_stack",
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 1,
+      "runtime_s": 0.3389418000006117
+    },
+    {
+      "case_id": "tuck_stack_3",
+      "defect_class": "tuck_stack",
+      "method": "greedy",
+      "hard_violations": 0,
+      "cell_churn": 3,
+      "runtime_s": 0.8797023000079207
+    },
+    {
+      "case_id": "tuck_stack_4",
+      "defect_class": "tuck_stack",
+      "method": "target",
+      "hard_violations": 1,
+      "cell_churn": 0,
+      "runtime_s": 0.0029349999967962503
+    },
+    {
+      "case_id": "tuck_stack_4",
+      "defect_class": "tuck_stack",
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 1,
+      "runtime_s": 0.3167849000019487
+    },
+    {
+      "case_id": "tuck_stack_4",
+      "defect_class": "tuck_stack",
+      "method": "greedy",
+      "hard_violations": 0,
+      "cell_churn": 4,
+      "runtime_s": 0.9302661000110675
+    },
+    {
+      "case_id": "boundary_transfer_1",
+      "defect_class": "boundary_transfer",
+      "method": "target",
+      "hard_violations": 1,
+      "cell_churn": 0,
+      "runtime_s": 0.002481499977875501
+    },
+    {
+      "case_id": "boundary_transfer_1",
+      "defect_class": "boundary_transfer",
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 1,
+      "runtime_s": 0.3061079999897629
+    },
+    {
+      "case_id": "boundary_transfer_1",
+      "defect_class": "boundary_transfer",
+      "method": "greedy",
+      "hard_violations": 0,
+      "cell_churn": 2,
+      "runtime_s": 1.24623600000632
+    },
+    {
+      "case_id": "boundary_transfer_2",
+      "defect_class": "boundary_transfer",
+      "method": "target",
+      "hard_violations": 1,
+      "cell_churn": 0,
+      "runtime_s": 0.0026397999899927527
+    },
+    {
+      "case_id": "boundary_transfer_2",
+      "defect_class": "boundary_transfer",
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 1,
+      "runtime_s": 0.2895200999919325
+    },
+    {
+      "case_id": "boundary_transfer_2",
+      "defect_class": "boundary_transfer",
+      "method": "greedy",
+      "hard_violations": 0,
+      "cell_churn": 2,
+      "runtime_s": 1.214881600026274
+    },
+    {
+      "case_id": "boundary_transfer_3",
+      "defect_class": "boundary_transfer",
+      "method": "target",
+      "hard_violations": 1,
+      "cell_churn": 0,
+      "runtime_s": 0.0025062999920919538
+    },
+    {
+      "case_id": "boundary_transfer_3",
+      "defect_class": "boundary_transfer",
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 1,
+      "runtime_s": 0.2829149999888614
+    },
+    {
+      "case_id": "boundary_transfer_3",
+      "defect_class": "boundary_transfer",
+      "method": "greedy",
+      "hard_violations": 0,
+      "cell_churn": 2,
+      "runtime_s": 1.2030883000115864
+    },
+    {
+      "case_id": "boundary_transfer_4",
+      "defect_class": "boundary_transfer",
+      "method": "target",
+      "hard_violations": 1,
+      "cell_churn": 0,
+      "runtime_s": 0.002945300017017871
+    },
+    {
+      "case_id": "boundary_transfer_4",
+      "defect_class": "boundary_transfer",
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 1,
+      "runtime_s": 0.3111651999934111
+    },
+    {
+      "case_id": "boundary_transfer_4",
+      "defect_class": "boundary_transfer",
+      "method": "greedy",
+      "hard_violations": 0,
+      "cell_churn": 2,
+      "runtime_s": 1.2584706999768969
+    },
+    {
+      "case_id": "transfer_collision_1",
+      "defect_class": "transfer_collision",
+      "method": "target",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 0.0026066999998874962
+    },
+    {
+      "case_id": "transfer_collision_1",
+      "defect_class": "transfer_collision",
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 0.27554100000998005
+    },
+    {
+      "case_id": "transfer_collision_1",
+      "defect_class": "transfer_collision",
+      "method": "greedy",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 0.007439000008162111
+    },
+    {
+      "case_id": "transfer_collision_2",
+      "defect_class": "transfer_collision",
+      "method": "target",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 0.0025208000151906163
+    },
+    {
+      "case_id": "transfer_collision_2",
+      "defect_class": "transfer_collision",
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 0.2964284000045154
+    },
+    {
+      "case_id": "transfer_collision_2",
+      "defect_class": "transfer_collision",
+      "method": "greedy",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 0.007561799982795492
+    },
+    {
+      "case_id": "transfer_collision_3",
+      "defect_class": "transfer_collision",
+      "method": "target",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 0.002555299986852333
+    },
+    {
+      "case_id": "transfer_collision_3",
+      "defect_class": "transfer_collision",
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 0.27268210001057014
+    },
+    {
+      "case_id": "transfer_collision_3",
+      "defect_class": "transfer_collision",
+      "method": "greedy",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 0.007506499998271465
+    },
+    {
+      "case_id": "transfer_collision_4",
+      "defect_class": "transfer_collision",
+      "method": "target",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 0.002520400012144819
+    },
+    {
+      "case_id": "transfer_collision_4",
+      "defect_class": "transfer_collision",
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 0.26820210000732914
+    },
+    {
+      "case_id": "transfer_collision_4",
+      "defect_class": "transfer_collision",
+      "method": "greedy",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 0.00800649999291636
+    },
+    {
+      "case_id": "drop_support_1",
+      "defect_class": "drop_support",
+      "method": "target",
+      "hard_violations": 2,
+      "cell_churn": 0,
+      "runtime_s": 0.0023843999952077866
+    },
+    {
+      "case_id": "drop_support_1",
+      "defect_class": "drop_support",
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 1,
+      "runtime_s": 0.2589383999875281
+    },
+    {
+      "case_id": "drop_support_1",
+      "defect_class": "drop_support",
+      "method": "greedy",
+      "hard_violations": 0,
+      "cell_churn": 1,
+      "runtime_s": 2.129816700005904
+    },
+    {
+      "case_id": "drop_support_2",
+      "defect_class": "drop_support",
+      "method": "target",
+      "hard_violations": 2,
+      "cell_churn": 0,
+      "runtime_s": 0.002682200021808967
+    },
+    {
+      "case_id": "drop_support_2",
+      "defect_class": "drop_support",
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 1,
+      "runtime_s": 0.27882510001654737
+    },
+    {
+      "case_id": "drop_support_2",
+      "defect_class": "drop_support",
+      "method": "greedy",
+      "hard_violations": 0,
+      "cell_churn": 1,
+      "runtime_s": 2.2329330000211485
+    },
+    {
+      "case_id": "drop_support_3",
+      "defect_class": "drop_support",
+      "method": "target",
+      "hard_violations": 2,
+      "cell_churn": 0,
+      "runtime_s": 0.002672299975529313
+    },
+    {
+      "case_id": "drop_support_3",
+      "defect_class": "drop_support",
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 1,
+      "runtime_s": 0.2815880000125617
+    },
+    {
+      "case_id": "drop_support_3",
+      "defect_class": "drop_support",
+      "method": "greedy",
+      "hard_violations": 0,
+      "cell_churn": 1,
+      "runtime_s": 2.1797612000082154
+    },
+    {
+      "case_id": "drop_support_4",
+      "defect_class": "drop_support",
+      "method": "target",
+      "hard_violations": 2,
+      "cell_churn": 0,
+      "runtime_s": 0.002572800003690645
+    },
+    {
+      "case_id": "drop_support_4",
+      "defect_class": "drop_support",
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 1,
+      "runtime_s": 0.2689106999896467
+    },
+    {
+      "case_id": "drop_support_4",
+      "defect_class": "drop_support",
+      "method": "greedy",
+      "hard_violations": 0,
+      "cell_churn": 1,
+      "runtime_s": 2.170938399998704
+    },
+    {
+      "case_id": "nested_split_tuck_1",
+      "defect_class": "nested_split_tuck",
+      "method": "target",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 0.00260169999091886
+    },
+    {
+      "case_id": "nested_split_tuck_1",
+      "defect_class": "nested_split_tuck",
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 0.2816086999955587
+    },
+    {
+      "case_id": "nested_split_tuck_1",
+      "defect_class": "nested_split_tuck",
+      "method": "greedy",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 0.007383900025160983
+    },
+    {
+      "case_id": "nested_split_tuck_2",
+      "defect_class": "nested_split_tuck",
+      "method": "target",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 0.002482699987012893
+    },
+    {
+      "case_id": "nested_split_tuck_2",
+      "defect_class": "nested_split_tuck",
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 0.2875271000084467
+    },
+    {
+      "case_id": "nested_split_tuck_2",
+      "defect_class": "nested_split_tuck",
+      "method": "greedy",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 0.007359699986409396
+    },
+    {
+      "case_id": "nested_split_tuck_3",
+      "defect_class": "nested_split_tuck",
+      "method": "target",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 0.0025539000052958727
+    },
+    {
+      "case_id": "nested_split_tuck_3",
+      "defect_class": "nested_split_tuck",
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 0.2956938999996055
+    },
+    {
+      "case_id": "nested_split_tuck_3",
+      "defect_class": "nested_split_tuck",
+      "method": "greedy",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 0.007657900016056374
+    },
+    {
+      "case_id": "nested_split_tuck_4",
+      "defect_class": "nested_split_tuck",
+      "method": "target",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 0.0025693000061437488
+    },
+    {
+      "case_id": "nested_split_tuck_4",
+      "defect_class": "nested_split_tuck",
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 0.2882281999918632
+    },
+    {
+      "case_id": "nested_split_tuck_4",
+      "defect_class": "nested_split_tuck",
+      "method": "greedy",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 0.007826399989426136
+    },
+    {
+      "case_id": "multi_defect_1",
+      "defect_class": "multi_defect",
+      "method": "target",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 0.002605799993034452
+    },
+    {
+      "case_id": "multi_defect_1",
+      "defect_class": "multi_defect",
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 0.2939460999914445
+    },
+    {
+      "case_id": "multi_defect_1",
+      "defect_class": "multi_defect",
+      "method": "greedy",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 0.007590699999127537
+    },
+    {
+      "case_id": "multi_defect_2",
+      "defect_class": "multi_defect",
+      "method": "target",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 0.0025630999880377203
+    },
+    {
+      "case_id": "multi_defect_2",
+      "defect_class": "multi_defect",
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 0.30212020000908524
+    },
+    {
+      "case_id": "multi_defect_2",
+      "defect_class": "multi_defect",
+      "method": "greedy",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 0.00759759999345988
+    },
+    {
+      "case_id": "multi_defect_3",
+      "defect_class": "multi_defect",
+      "method": "target",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 0.002575299993623048
+    },
+    {
+      "case_id": "multi_defect_3",
+      "defect_class": "multi_defect",
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 0.32901570000103675
+    },
+    {
+      "case_id": "multi_defect_3",
+      "defect_class": "multi_defect",
+      "method": "greedy",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 0.007721700007095933
+    },
+    {
+      "case_id": "multi_defect_4",
+      "defect_class": "multi_defect",
+      "method": "target",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 0.002599800005555153
+    },
+    {
+      "case_id": "multi_defect_4",
+      "defect_class": "multi_defect",
+      "method": "csp",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 0.3030408000049647
+    },
+    {
+      "case_id": "multi_defect_4",
+      "defect_class": "multi_defect",
+      "method": "greedy",
+      "hard_violations": 0,
+      "cell_churn": 0,
+      "runtime_s": 0.0077492000127676874
+    }
+  ],
+  "summary": {
+    "target": {
+      "n": 24,
+      "zero_hard": 12,
+      "mean_hard": 0.6666666666666666,
+      "mean_churn": 0.0,
+      "mean_runtime_s": 0.002942012498048522
+    },
+    "csp": {
+      "n": 24,
+      "zero_hard": 24,
+      "mean_hard": 0.0,
+      "mean_churn": 0.5,
+      "mean_runtime_s": 0.2966935416673853
+    },
+    "greedy": {
+      "n": 24,
+      "zero_hard": 24,
+      "mean_hard": 0.0,
+      "mean_churn": 0.9166666666666666,
+      "mean_runtime_s": 0.7058010125037981
+    }
+  },
+  "by_defect_class": {
+    "boundary_transfer": {
+      "target": {
+        "n": 4,
+        "zero_hard": 0,
+        "mean_hard": 1.0
+      },
+      "csp": {
+        "n": 4,
+        "zero_hard": 4,
+        "mean_hard": 0.0
+      },
+      "greedy": {
+        "n": 4,
+        "zero_hard": 4,
+        "mean_hard": 0.0
+      }
+    },
+    "drop_support": {
+      "target": {
+        "n": 4,
+        "zero_hard": 0,
+        "mean_hard": 2.0
+      },
+      "csp": {
+        "n": 4,
+        "zero_hard": 4,
+        "mean_hard": 0.0
+      },
+      "greedy": {
+        "n": 4,
+        "zero_hard": 4,
+        "mean_hard": 0.0
+      }
+    },
+    "multi_defect": {
+      "target": {
+        "n": 4,
+        "zero_hard": 4,
+        "mean_hard": 0.0
+      },
+      "csp": {
+        "n": 4,
+        "zero_hard": 4,
+        "mean_hard": 0.0
+      },
+      "greedy": {
+        "n": 4,
+        "zero_hard": 4,
+        "mean_hard": 0.0
+      }
+    },
+    "nested_split_tuck": {
+      "target": {
+        "n": 4,
+        "zero_hard": 4,
+        "mean_hard": 0.0
+      },
+      "csp": {
+        "n": 4,
+        "zero_hard": 4,
+        "mean_hard": 0.0
+      },
+      "greedy": {
+        "n": 4,
+        "zero_hard": 4,
+        "mean_hard": 0.0
+      }
+    },
+    "transfer_collision": {
+      "target": {
+        "n": 4,
+        "zero_hard": 4,
+        "mean_hard": 0.0
+      },
+      "csp": {
+        "n": 4,
+        "zero_hard": 4,
+        "mean_hard": 0.0
+      },
+      "greedy": {
+        "n": 4,
+        "zero_hard": 4,
+        "mean_hard": 0.0
+      }
+    },
+    "tuck_stack": {
+      "target": {
+        "n": 4,
+        "zero_hard": 0,
+        "mean_hard": 1.0
+      },
+      "csp": {
+        "n": 4,
+        "zero_hard": 4,
+        "mean_hard": 0.0
+      },
+      "greedy": {
+        "n": 4,
+        "zero_hard": 4,
+        "mean_hard": 0.0
+      }
+    }
+  }
+}
