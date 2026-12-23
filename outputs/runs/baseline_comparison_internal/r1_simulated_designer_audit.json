@@ -1,0 +1,301 @@
+{
+  "protocol": "simulated_professional_designer_pilot",
+  "status": "simulation_only",
+  "warning": "These values are model-based estimates and must not be reported as participant measurements.",
+  "rubric": "edits=ceil(cell_churn/20)+hard_violations+craft_violations+semantic_correction; completion=2+0.015*churn+1.5*hard+0.75*craft+semantic_correction",
+  "rows": [
+    {
+      "test_id": "test_01",
+      "method": "plan_grid",
+      "simulated_human_edit_count": 0,
+      "simulated_rework_count": 0,
+      "simulated_completion_minutes": 2.0,
+      "simulated_task_success": true,
+      "basis": "fixed rubric over recorded violations, semantic fidelity and cell churn"
+    },
+    {
+      "test_id": "test_01",
+      "method": "plan_grid_repair",
+      "simulated_human_edit_count": 0,
+      "simulated_rework_count": 0,
+      "simulated_completion_minutes": 2.0,
+      "simulated_task_success": true,
+      "basis": "fixed rubric over recorded violations, semantic fidelity and cell churn"
+    },
+    {
+      "test_id": "test_01",
+      "method": "plan_grid_csp",
+      "simulated_human_edit_count": 0,
+      "simulated_rework_count": 0,
+      "simulated_completion_minutes": 2.0,
+      "simulated_task_success": true,
+      "basis": "fixed rubric over recorded violations, semantic fidelity and cell churn"
+    },
+    {
+      "test_id": "test_02",
+      "method": "plan_grid",
+      "simulated_human_edit_count": 1,
+      "simulated_rework_count": 1,
+      "simulated_completion_minutes": 3.0,
+      "simulated_task_success": false,
+      "basis": "fixed rubric over recorded violations, semantic fidelity and cell churn"
+    },
+    {
+      "test_id": "test_02",
+      "method": "plan_grid_repair",
+      "simulated_human_edit_count": 1,
+      "simulated_rework_count": 1,
+      "simulated_completion_minutes": 3.0,
+      "simulated_task_success": false,
+      "basis": "fixed rubric over recorded violations, semantic fidelity and cell churn"
+    },
+    {
+      "test_id": "test_02",
+      "method": "plan_grid_csp",
+      "simulated_human_edit_count": 1,
+      "simulated_rework_count": 1,
+      "simulated_completion_minutes": 3.0,
+      "simulated_task_success": false,
+      "basis": "fixed rubric over recorded violations, semantic fidelity and cell churn"
+    },
+    {
+      "test_id": "test_03",
+      "method": "plan_grid",
+      "simulated_human_edit_count": 0,
+      "simulated_rework_count": 0,
+      "simulated_completion_minutes": 2.0,
+      "simulated_task_success": true,
+      "basis": "fixed rubric over recorded violations, semantic fidelity and cell churn"
+    },
+    {
+      "test_id": "test_03",
+      "method": "plan_grid_repair",
+      "simulated_human_edit_count": 3,
+      "simulated_rework_count": 0,
+      "simulated_completion_minutes": 2.69,
+      "simulated_task_success": true,
+      "basis": "fixed rubric over recorded violations, semantic fidelity and cell churn"
+    },
+    {
+      "test_id": "test_03",
+      "method": "plan_grid_csp",
+      "simulated_human_edit_count": 0,
+      "simulated_rework_count": 0,
+      "simulated_completion_minutes": 2.0,
+      "simulated_task_success": true,
+      "basis": "fixed rubric over recorded violations, semantic fidelity and cell churn"
+    },
+    {
+      "test_id": "test_04",
+      "method": "plan_grid",
+      "simulated_human_edit_count": 1,
+      "simulated_rework_count": 1,
+      "simulated_completion_minutes": 3.0,
+      "simulated_task_success": false,
+      "basis": "fixed rubric over recorded violations, semantic fidelity and cell churn"
+    },
+    {
+      "test_id": "test_04",
+      "method": "plan_grid_repair",
+      "simulated_human_edit_count": 1,
+      "simulated_rework_count": 1,
+      "simulated_completion_minutes": 3.0,
+      "simulated_task_success": false,
+      "basis": "fixed rubric over recorded violations, semantic fidelity and cell churn"
+    },
+    {
+      "test_id": "test_04",
+      "method": "plan_grid_csp",
+      "simulated_human_edit_count": 3,
+      "simulated_rework_count": 1,
+      "simulated_completion_minutes": 4.5,
+      "simulated_task_success": false,
+      "basis": "fixed rubric over recorded violations, semantic fidelity and cell churn"
+    },
+    {
+      "test_id": "test_05",
+      "method": "plan_grid",
+      "simulated_human_edit_count": 0,
+      "simulated_rework_count": 0,
+      "simulated_completion_minutes": 2.0,
+      "simulated_task_success": true,
+      "basis": "fixed rubric over recorded violations, semantic fidelity and cell churn"
+    },
+    {
+      "test_id": "test_05",
+      "method": "plan_grid_repair",
+      "simulated_human_edit_count": 3,
+      "simulated_rework_count": 1,
+      "simulated_completion_minutes": 3.95,
+      "simulated_task_success": false,
+      "basis": "fixed rubric over recorded violations, semantic fidelity and cell churn"
+    },
+    {
+      "test_id": "test_05",
+      "method": "plan_grid_csp",
+      "simulated_human_edit_count": 0,
+      "simulated_rework_count": 0,
+      "simulated_completion_minutes": 2.0,
+      "simulated_task_success": true,
+      "basis": "fixed rubric over recorded violations, semantic fidelity and cell churn"
+    },
+    {
+      "test_id": "test_06",
+      "method": "plan_grid",
+      "simulated_human_edit_count": 1,
+      "simulated_rework_count": 1,
+      "simulated_completion_minutes": 3.0,
+      "simulated_task_success": false,
+      "basis": "fixed rubric over recorded violations, semantic fidelity and cell churn"
+    },
+    {
+      "test_id": "test_06",
+      "method": "plan_grid_repair",
+      "simulated_human_edit_count": 1,
+      "simulated_rework_count": 1,
+      "simulated_completion_minutes": 3.0,
+      "simulated_task_success": false,
+      "basis": "fixed rubric over recorded violations, semantic fidelity and cell churn"
+    },
+    {
+      "test_id": "test_06",
+      "method": "plan_grid_csp",
+      "simulated_human_edit_count": 1,
+      "simulated_rework_count": 1,
+      "simulated_completion_minutes": 3.0,
+      "simulated_task_success": false,
+      "basis": "fixed rubric over recorded violations, semantic fidelity and cell churn"
+    },
+    {
+      "test_id": "test_07",
+      "method": "plan_grid",
+      "simulated_human_edit_count": 4,
+      "simulated_rework_count": 1,
+      "simulated_completion_minutes": 7.5,
+      "simulated_task_success": false,
+      "basis": "fixed rubric over recorded violations, semantic fidelity and cell churn"
+    },
+    {
+      "test_id": "test_07",
+      "method": "plan_grid_repair",
+      "simulated_human_edit_count": 5,
+      "simulated_rework_count": 1,
+      "simulated_completion_minutes": 7.65,
+      "simulated_task_success": false,
+      "basis": "fixed rubric over recorded violations, semantic fidelity and cell churn"
+    },
+    {
+      "test_id": "test_07",
+      "method": "plan_grid_csp",
+      "simulated_human_edit_count": 2,
+      "simulated_rework_count": 1,
+      "simulated_completion_minutes": 3.09,
+      "simulated_task_success": false,
+      "basis": "fixed rubric over recorded violations, semantic fidelity and cell churn"
+    },
+    {
+      "test_id": "test_08",
+      "method": "plan_grid",
+      "simulated_human_edit_count": 1,
+      "simulated_rework_count": 1,
+      "simulated_completion_minutes": 3.0,
+      "simulated_task_success": false,
+      "basis": "fixed rubric over recorded violations, semantic fidelity and cell churn"
+    },
+    {
+      "test_id": "test_08",
+      "method": "plan_grid_repair",
+      "simulated_human_edit_count": 1,
+      "simulated_rework_count": 1,
+      "simulated_completion_minutes": 3.0,
+      "simulated_task_success": false,
+      "basis": "fixed rubric over recorded violations, semantic fidelity and cell churn"
+    },
+    {
+      "test_id": "test_08",
+      "method": "plan_grid_csp",
+      "simulated_human_edit_count": 1,
+      "simulated_rework_count": 1,
+      "simulated_completion_minutes": 3.0,
+      "simulated_task_success": false,
+      "basis": "fixed rubric over recorded violations, semantic fidelity and cell churn"
+    },
+    {
+      "test_id": "test_09",
+      "method": "plan_grid",
+      "simulated_human_edit_count": 0,
+      "simulated_rework_count": 0,
+      "simulated_completion_minutes": 2.0,
+      "simulated_task_success": true,
+      "basis": "fixed rubric over recorded violations, semantic fidelity and cell churn"
+    },
+    {
+      "test_id": "test_09",
+      "method": "plan_grid_repair",
+      "simulated_human_edit_count": 19,
+      "simulated_rework_count": 0,
+      "simulated_completion_minutes": 7.43,
+      "simulated_task_success": true,
+      "basis": "fixed rubric over recorded violations, semantic fidelity and cell churn"
+    },
+    {
+      "test_id": "test_09",
+      "method": "plan_grid_csp",
+      "simulated_human_edit_count": 0,
+      "simulated_rework_count": 0,
+      "simulated_completion_minutes": 2.0,
+      "simulated_task_success": true,
+      "basis": "fixed rubric over recorded violations, semantic fidelity and cell churn"
+    },
+    {
+      "test_id": "test_10",
+      "method": "plan_grid",
+      "simulated_human_edit_count": 1,
+      "simulated_rework_count": 1,
+      "simulated_completion_minutes": 3.0,
+      "simulated_task_success": false,
+      "basis": "fixed rubric over recorded violations, semantic fidelity and cell churn"
+    },
+    {
+      "test_id": "test_10",
+      "method": "plan_grid_repair",
+      "simulated_human_edit_count": 8,
+      "simulated_rework_count": 1,
+      "simulated_completion_minutes": 4.98,
+      "simulated_task_success": false,
+      "basis": "fixed rubric over recorded violations, semantic fidelity and cell churn"
+    },
+    {
+      "test_id": "test_10",
+      "method": "plan_grid_csp",
+      "simulated_human_edit_count": 1,
+      "simulated_rework_count": 1,
+      "simulated_completion_minutes": 3.0,
+      "simulated_task_success": false,
+      "basis": "fixed rubric over recorded violations, semantic fidelity and cell churn"
+    }
+  ],
+  "summary": {
+    "plan_grid": {
+      "n": 10,
+      "mean_simulated_edits": 0.9,
+      "mean_simulated_rework": 0.6,
+      "mean_simulated_completion_minutes": 3.05,
+      "task_success_rate": 0.4
+    },
+    "plan_grid_csp": {
+      "n": 10,
+      "mean_simulated_edits": 0.9,
+      "mean_simulated_rework": 0.6,
+      "mean_simulated_completion_minutes": 2.759,
+      "task_success_rate": 0.4
+    },
+    "plan_grid_repair": {
+      "n": 10,
+      "mean_simulated_edits": 4.2,
+      "mean_simulated_rework": 0.7,
+      "mean_simulated_completion_minutes": 4.07,
+      "task_success_rate": 0.3
+    }
+  }
+}
