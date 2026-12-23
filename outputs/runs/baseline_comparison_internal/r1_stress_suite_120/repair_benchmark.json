@@ -1,0 +1,4856 @@
+{
+  "protocol": "R1 controlled 120-case grid repair",
+  "scope": "repair subtask only",
+  "warning": "Full-system label uses available deterministic repair stages and does not represent the natural-language generation pipeline.",
+  "methods": [
+    "full_system_available_repair_stack",
+    "plan_grid",
+    "plan_grid_repair",
+    "plan_grid_csp",
+    "independent_greedy"
+  ],
+  "rows": [
+    {
+      "case_id": "bed_conflict_01",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 0,
+      "cell_churn": 2,
+      "repair_passes": 1,
+      "runtime_s": 0.009271999995689839
+    },
+    {
+      "case_id": "bed_conflict_01",
+      "method": "plan_grid",
+      "independent_hard_violations": 1,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 3.4999975468963385e-06
+    },
+    {
+      "case_id": "bed_conflict_01",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 0,
+      "cell_churn": 2,
+      "repair_passes": 1,
+      "runtime_s": 0.008530299994163215
+    },
+    {
+      "case_id": "bed_conflict_01",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 1,
+      "repair_passes": 1,
+      "runtime_s": 0.2755599000083748
+    },
+    {
+      "case_id": "bed_conflict_01",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 2,
+      "repair_passes": 1,
+      "runtime_s": 0.006791399995563552
+    },
+    {
+      "case_id": "bed_conflict_02",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 0,
+      "cell_churn": 2,
+      "repair_passes": 1,
+      "runtime_s": 0.008968600013758987
+    },
+    {
+      "case_id": "bed_conflict_02",
+      "method": "plan_grid",
+      "independent_hard_violations": 1,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 3.6999990697950125e-06
+    },
+    {
+      "case_id": "bed_conflict_02",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 0,
+      "cell_churn": 2,
+      "repair_passes": 1,
+      "runtime_s": 0.008539800008293241
+    },
+    {
+      "case_id": "bed_conflict_02",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 1,
+      "repair_passes": 1,
+      "runtime_s": 0.26648130000103265
+    },
+    {
+      "case_id": "bed_conflict_02",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 2,
+      "repair_passes": 1,
+      "runtime_s": 0.006901200016727671
+    },
+    {
+      "case_id": "bed_conflict_03",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 0,
+      "cell_churn": 2,
+      "repair_passes": 1,
+      "runtime_s": 0.008992099988972768
+    },
+    {
+      "case_id": "bed_conflict_03",
+      "method": "plan_grid",
+      "independent_hard_violations": 1,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 4.6000059228390455e-06
+    },
+    {
+      "case_id": "bed_conflict_03",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 0,
+      "cell_churn": 2,
+      "repair_passes": 1,
+      "runtime_s": 0.00853990000905469
+    },
+    {
+      "case_id": "bed_conflict_03",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 1,
+      "repair_passes": 1,
+      "runtime_s": 0.26981130000785924
+    },
+    {
+      "case_id": "bed_conflict_03",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 2,
+      "repair_passes": 1,
+      "runtime_s": 0.007136699976399541
+    },
+    {
+      "case_id": "bed_conflict_04",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 0,
+      "cell_churn": 2,
+      "repair_passes": 1,
+      "runtime_s": 0.008510600018780679
+    },
+    {
+      "case_id": "bed_conflict_04",
+      "method": "plan_grid",
+      "independent_hard_violations": 1,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 5.699985194951296e-06
+    },
+    {
+      "case_id": "bed_conflict_04",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 0,
+      "cell_churn": 2,
+      "repair_passes": 1,
+      "runtime_s": 0.008454700000584126
+    },
+    {
+      "case_id": "bed_conflict_04",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 1,
+      "repair_passes": 1,
+      "runtime_s": 0.26141870001447387
+    },
+    {
+      "case_id": "bed_conflict_04",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 2,
+      "repair_passes": 1,
+      "runtime_s": 0.0064014000236056745
+    },
+    {
+      "case_id": "bed_conflict_05",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 0,
+      "cell_churn": 2,
+      "repair_passes": 1,
+      "runtime_s": 0.00892810002551414
+    },
+    {
+      "case_id": "bed_conflict_05",
+      "method": "plan_grid",
+      "independent_hard_violations": 1,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 2.8999929782003164e-06
+    },
+    {
+      "case_id": "bed_conflict_05",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 0,
+      "cell_churn": 2,
+      "repair_passes": 1,
+      "runtime_s": 0.008299200009787455
+    },
+    {
+      "case_id": "bed_conflict_05",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 1,
+      "repair_passes": 1,
+      "runtime_s": 0.26786039999569766
+    },
+    {
+      "case_id": "bed_conflict_05",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 2,
+      "repair_passes": 1,
+      "runtime_s": 0.006782899989048019
+    },
+    {
+      "case_id": "bed_conflict_06",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 0,
+      "cell_churn": 2,
+      "repair_passes": 1,
+      "runtime_s": 0.00867619999917224
+    },
+    {
+      "case_id": "bed_conflict_06",
+      "method": "plan_grid",
+      "independent_hard_violations": 1,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 2.200016751885414e-06
+    },
+    {
+      "case_id": "bed_conflict_06",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 0,
+      "cell_churn": 2,
+      "repair_passes": 1,
+      "runtime_s": 0.008497300004819408
+    },
+    {
+      "case_id": "bed_conflict_06",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 1,
+      "repair_passes": 1,
+      "runtime_s": 0.2708715999906417
+    },
+    {
+      "case_id": "bed_conflict_06",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 2,
+      "repair_passes": 1,
+      "runtime_s": 0.006913499993970618
+    },
+    {
+      "case_id": "bed_conflict_07",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 0,
+      "cell_churn": 2,
+      "repair_passes": 1,
+      "runtime_s": 0.008986100001493469
+    },
+    {
+      "case_id": "bed_conflict_07",
+      "method": "plan_grid",
+      "independent_hard_violations": 1,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 3.9000005926936865e-06
+    },
+    {
+      "case_id": "bed_conflict_07",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 0,
+      "cell_churn": 2,
+      "repair_passes": 1,
+      "runtime_s": 0.008172100002411753
+    },
+    {
+      "case_id": "bed_conflict_07",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 1,
+      "repair_passes": 1,
+      "runtime_s": 0.26827569998567924
+    },
+    {
+      "case_id": "bed_conflict_07",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 2,
+      "repair_passes": 1,
+      "runtime_s": 0.006699599995044991
+    },
+    {
+      "case_id": "bed_conflict_08",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 0,
+      "cell_churn": 2,
+      "repair_passes": 1,
+      "runtime_s": 0.008712699986062944
+    },
+    {
+      "case_id": "bed_conflict_08",
+      "method": "plan_grid",
+      "independent_hard_violations": 1,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 2.6999914553016424e-06
+    },
+    {
+      "case_id": "bed_conflict_08",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 0,
+      "cell_churn": 2,
+      "repair_passes": 1,
+      "runtime_s": 0.008486000006087124
+    },
+    {
+      "case_id": "bed_conflict_08",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 1,
+      "repair_passes": 1,
+      "runtime_s": 0.26576209999620914
+    },
+    {
+      "case_id": "bed_conflict_08",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 2,
+      "repair_passes": 1,
+      "runtime_s": 0.006735800008755177
+    },
+    {
+      "case_id": "bed_conflict_09",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 0,
+      "cell_churn": 2,
+      "repair_passes": 1,
+      "runtime_s": 0.008208299987018108
+    },
+    {
+      "case_id": "bed_conflict_09",
+      "method": "plan_grid",
+      "independent_hard_violations": 1,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 3.7999998312443495e-06
+    },
+    {
+      "case_id": "bed_conflict_09",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 0,
+      "cell_churn": 2,
+      "repair_passes": 1,
+      "runtime_s": 0.009737699991092086
+    },
+    {
+      "case_id": "bed_conflict_09",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 1,
+      "repair_passes": 1,
+      "runtime_s": 0.27871070001856424
+    },
+    {
+      "case_id": "bed_conflict_09",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 2,
+      "repair_passes": 1,
+      "runtime_s": 0.006830400001490489
+    },
+    {
+      "case_id": "bed_conflict_10",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 0,
+      "cell_churn": 2,
+      "repair_passes": 1,
+      "runtime_s": 0.008245999983046204
+    },
+    {
+      "case_id": "bed_conflict_10",
+      "method": "plan_grid",
+      "independent_hard_violations": 1,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 2.9999937396496534e-06
+    },
+    {
+      "case_id": "bed_conflict_10",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 0,
+      "cell_churn": 2,
+      "repair_passes": 1,
+      "runtime_s": 0.008815999986836687
+    },
+    {
+      "case_id": "bed_conflict_10",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 1,
+      "repair_passes": 1,
+      "runtime_s": 0.3054462999862153
+    },
+    {
+      "case_id": "bed_conflict_10",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 2,
+      "repair_passes": 1,
+      "runtime_s": 0.0070995000132825226
+    },
+    {
+      "case_id": "bed_conflict_11",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 0,
+      "cell_churn": 2,
+      "repair_passes": 1,
+      "runtime_s": 0.008374800003366545
+    },
+    {
+      "case_id": "bed_conflict_11",
+      "method": "plan_grid",
+      "independent_hard_violations": 1,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 3.4999975468963385e-06
+    },
+    {
+      "case_id": "bed_conflict_11",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 0,
+      "cell_churn": 2,
+      "repair_passes": 1,
+      "runtime_s": 0.008845399977872148
+    },
+    {
+      "case_id": "bed_conflict_11",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 1,
+      "repair_passes": 1,
+      "runtime_s": 0.2817940999811981
+    },
+    {
+      "case_id": "bed_conflict_11",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 2,
+      "repair_passes": 1,
+      "runtime_s": 0.007040800002869219
+    },
+    {
+      "case_id": "bed_conflict_12",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 0,
+      "cell_churn": 2,
+      "repair_passes": 1,
+      "runtime_s": 0.008609300013631582
+    },
+    {
+      "case_id": "bed_conflict_12",
+      "method": "plan_grid",
+      "independent_hard_violations": 1,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 1.5900004655122757e-05
+    },
+    {
+      "case_id": "bed_conflict_12",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 0,
+      "cell_churn": 2,
+      "repair_passes": 1,
+      "runtime_s": 0.009010800014948472
+    },
+    {
+      "case_id": "bed_conflict_12",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 1,
+      "repair_passes": 1,
+      "runtime_s": 0.28838230000110343
+    },
+    {
+      "case_id": "bed_conflict_12",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 2,
+      "repair_passes": 1,
+      "runtime_s": 0.007254199997987598
+    },
+    {
+      "case_id": "boundary_transfer_01",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 0,
+      "cell_churn": 2,
+      "repair_passes": 1,
+      "runtime_s": 0.008687900000950322
+    },
+    {
+      "case_id": "boundary_transfer_01",
+      "method": "plan_grid",
+      "independent_hard_violations": 2,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 6.400019628927112e-06
+    },
+    {
+      "case_id": "boundary_transfer_01",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 0,
+      "cell_churn": 2,
+      "repair_passes": 1,
+      "runtime_s": 0.009340700024040416
+    },
+    {
+      "case_id": "boundary_transfer_01",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 2,
+      "repair_passes": 1,
+      "runtime_s": 0.34081749999313615
+    },
+    {
+      "case_id": "boundary_transfer_01",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 2,
+      "repair_passes": 1,
+      "runtime_s": 0.006736600014846772
+    },
+    {
+      "case_id": "boundary_transfer_02",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 0,
+      "cell_churn": 2,
+      "repair_passes": 1,
+      "runtime_s": 0.008753799978876486
+    },
+    {
+      "case_id": "boundary_transfer_02",
+      "method": "plan_grid",
+      "independent_hard_violations": 2,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 6.300018867477775e-06
+    },
+    {
+      "case_id": "boundary_transfer_02",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 0,
+      "cell_churn": 2,
+      "repair_passes": 1,
+      "runtime_s": 0.00962450000224635
+    },
+    {
+      "case_id": "boundary_transfer_02",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 2,
+      "repair_passes": 1,
+      "runtime_s": 0.289313499990385
+    },
+    {
+      "case_id": "boundary_transfer_02",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 2,
+      "repair_passes": 1,
+      "runtime_s": 0.006774800014682114
+    },
+    {
+      "case_id": "boundary_transfer_03",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 0,
+      "cell_churn": 2,
+      "repair_passes": 1,
+      "runtime_s": 0.008870599995134398
+    },
+    {
+      "case_id": "boundary_transfer_03",
+      "method": "plan_grid",
+      "independent_hard_violations": 2,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 4.6000059228390455e-06
+    },
+    {
+      "case_id": "boundary_transfer_03",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 0,
+      "cell_churn": 2,
+      "repair_passes": 1,
+      "runtime_s": 0.008345699985511601
+    },
+    {
+      "case_id": "boundary_transfer_03",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 2,
+      "repair_passes": 1,
+      "runtime_s": 0.26027759999851696
+    },
+    {
+      "case_id": "boundary_transfer_03",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 2,
+      "repair_passes": 1,
+      "runtime_s": 0.006460899981902912
+    },
+    {
+      "case_id": "boundary_transfer_04",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 0,
+      "cell_churn": 2,
+      "repair_passes": 1,
+      "runtime_s": 0.008951600000727922
+    },
+    {
+      "case_id": "boundary_transfer_04",
+      "method": "plan_grid",
+      "independent_hard_violations": 2,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 5.89998671784997e-06
+    },
+    {
+      "case_id": "boundary_transfer_04",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 0,
+      "cell_churn": 2,
+      "repair_passes": 1,
+      "runtime_s": 0.008105399989290163
+    },
+    {
+      "case_id": "boundary_transfer_04",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 2,
+      "repair_passes": 1,
+      "runtime_s": 0.2609977000101935
+    },
+    {
+      "case_id": "boundary_transfer_04",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 2,
+      "repair_passes": 1,
+      "runtime_s": 0.006411799986381084
+    },
+    {
+      "case_id": "boundary_transfer_05",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 0,
+      "cell_churn": 2,
+      "repair_passes": 1,
+      "runtime_s": 0.008294999977806583
+    },
+    {
+      "case_id": "boundary_transfer_05",
+      "method": "plan_grid",
+      "independent_hard_violations": 2,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 2.300017513334751e-06
+    },
+    {
+      "case_id": "boundary_transfer_05",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 0,
+      "cell_churn": 2,
+      "repair_passes": 1,
+      "runtime_s": 0.007991099992068484
+    },
+    {
+      "case_id": "boundary_transfer_05",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 2,
+      "repair_passes": 1,
+      "runtime_s": 0.2609247000073083
+    },
+    {
+      "case_id": "boundary_transfer_05",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 2,
+      "repair_passes": 1,
+      "runtime_s": 0.006607799994526431
+    },
+    {
+      "case_id": "boundary_transfer_06",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 0,
+      "cell_churn": 2,
+      "repair_passes": 1,
+      "runtime_s": 0.008416099997702986
+    },
+    {
+      "case_id": "boundary_transfer_06",
+      "method": "plan_grid",
+      "independent_hard_violations": 2,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 3.3999967854470015e-06
+    },
+    {
+      "case_id": "boundary_transfer_06",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 0,
+      "cell_churn": 2,
+      "repair_passes": 1,
+      "runtime_s": 0.008210100000724196
+    },
+    {
+      "case_id": "boundary_transfer_06",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 2,
+      "repair_passes": 1,
+      "runtime_s": 0.2876535999821499
+    },
+    {
+      "case_id": "boundary_transfer_06",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 2,
+      "repair_passes": 1,
+      "runtime_s": 0.006907600007252768
+    },
+    {
+      "case_id": "boundary_transfer_07",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 0,
+      "cell_churn": 2,
+      "repair_passes": 1,
+      "runtime_s": 0.008797999995294958
+    },
+    {
+      "case_id": "boundary_transfer_07",
+      "method": "plan_grid",
+      "independent_hard_violations": 2,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 3.9000005926936865e-06
+    },
+    {
+      "case_id": "boundary_transfer_07",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 0,
+      "cell_churn": 2,
+      "repair_passes": 1,
+      "runtime_s": 0.00818289999733679
+    },
+    {
+      "case_id": "boundary_transfer_07",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 2,
+      "repair_passes": 1,
+      "runtime_s": 0.2728408999973908
+    },
+    {
+      "case_id": "boundary_transfer_07",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 2,
+      "repair_passes": 1,
+      "runtime_s": 0.006365300010656938
+    },
+    {
+      "case_id": "boundary_transfer_08",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 0,
+      "cell_churn": 2,
+      "repair_passes": 1,
+      "runtime_s": 0.008897699997760355
+    },
+    {
+      "case_id": "boundary_transfer_08",
+      "method": "plan_grid",
+      "independent_hard_violations": 2,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 3.3999967854470015e-06
+    },
+    {
+      "case_id": "boundary_transfer_08",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 0,
+      "cell_churn": 2,
+      "repair_passes": 1,
+      "runtime_s": 0.008191100001567975
+    },
+    {
+      "case_id": "boundary_transfer_08",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 2,
+      "repair_passes": 1,
+      "runtime_s": 0.27249010000377893
+    },
+    {
+      "case_id": "boundary_transfer_08",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 2,
+      "repair_passes": 1,
+      "runtime_s": 0.006718600023305044
+    },
+    {
+      "case_id": "boundary_transfer_09",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 0,
+      "cell_churn": 2,
+      "repair_passes": 1,
+      "runtime_s": 0.008617899991804734
+    },
+    {
+      "case_id": "boundary_transfer_09",
+      "method": "plan_grid",
+      "independent_hard_violations": 2,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 3.2999960239976645e-06
+    },
+    {
+      "case_id": "boundary_transfer_09",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 0,
+      "cell_churn": 2,
+      "repair_passes": 1,
+      "runtime_s": 0.008576000022003427
+    },
+    {
+      "case_id": "boundary_transfer_09",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 2,
+      "repair_passes": 1,
+      "runtime_s": 0.2914716999803204
+    },
+    {
+      "case_id": "boundary_transfer_09",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 2,
+      "repair_passes": 1,
+      "runtime_s": 0.0072140000120271
+    },
+    {
+      "case_id": "boundary_transfer_10",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 0,
+      "cell_churn": 2,
+      "repair_passes": 1,
+      "runtime_s": 0.008490700012771413
+    },
+    {
+      "case_id": "boundary_transfer_10",
+      "method": "plan_grid",
+      "independent_hard_violations": 2,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 3.3999967854470015e-06
+    },
+    {
+      "case_id": "boundary_transfer_10",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 0,
+      "cell_churn": 2,
+      "repair_passes": 1,
+      "runtime_s": 0.008237400004873052
+    },
+    {
+      "case_id": "boundary_transfer_10",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 2,
+      "repair_passes": 1,
+      "runtime_s": 0.2685097999928985
+    },
+    {
+      "case_id": "boundary_transfer_10",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 2,
+      "repair_passes": 1,
+      "runtime_s": 0.006687200017040595
+    },
+    {
+      "case_id": "boundary_transfer_11",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 0,
+      "cell_churn": 2,
+      "repair_passes": 1,
+      "runtime_s": 0.008056499995291233
+    },
+    {
+      "case_id": "boundary_transfer_11",
+      "method": "plan_grid",
+      "independent_hard_violations": 2,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 2.2999884095042944e-06
+    },
+    {
+      "case_id": "boundary_transfer_11",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 0,
+      "cell_churn": 2,
+      "repair_passes": 1,
+      "runtime_s": 0.008049700001720339
+    },
+    {
+      "case_id": "boundary_transfer_11",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 2,
+      "repair_passes": 1,
+      "runtime_s": 0.29988519998732954
+    },
+    {
+      "case_id": "boundary_transfer_11",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 2,
+      "repair_passes": 1,
+      "runtime_s": 0.006776499998522922
+    },
+    {
+      "case_id": "boundary_transfer_12",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 0,
+      "cell_churn": 2,
+      "repair_passes": 1,
+      "runtime_s": 0.008863199996994808
+    },
+    {
+      "case_id": "boundary_transfer_12",
+      "method": "plan_grid",
+      "independent_hard_violations": 2,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 3.1999952625483274e-06
+    },
+    {
+      "case_id": "boundary_transfer_12",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 0,
+      "cell_churn": 2,
+      "repair_passes": 1,
+      "runtime_s": 0.008335799997439608
+    },
+    {
+      "case_id": "boundary_transfer_12",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 2,
+      "repair_passes": 1,
+      "runtime_s": 0.2730962999921758
+    },
+    {
+      "case_id": "boundary_transfer_12",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 2,
+      "repair_passes": 1,
+      "runtime_s": 0.006721600017044693
+    },
+    {
+      "case_id": "dense_texture_01",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.005079899972770363
+    },
+    {
+      "case_id": "dense_texture_01",
+      "method": "plan_grid",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 4.3000036384910345e-06
+    },
+    {
+      "case_id": "dense_texture_01",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.004197300004307181
+    },
+    {
+      "case_id": "dense_texture_01",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.3226678999781143
+    },
+    {
+      "case_id": "dense_texture_01",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.0027418000099714845
+    },
+    {
+      "case_id": "dense_texture_02",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.004251500009559095
+    },
+    {
+      "case_id": "dense_texture_02",
+      "method": "plan_grid",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 1.379998866468668e-05
+    },
+    {
+      "case_id": "dense_texture_02",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.004240800015395507
+    },
+    {
+      "case_id": "dense_texture_02",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.3451123000122607
+    },
+    {
+      "case_id": "dense_texture_02",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.0030476999818347394
+    },
+    {
+      "case_id": "dense_texture_03",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.00514559997827746
+    },
+    {
+      "case_id": "dense_texture_03",
+      "method": "plan_grid",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 5.89998671784997e-06
+    },
+    {
+      "case_id": "dense_texture_03",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.004217700014123693
+    },
+    {
+      "case_id": "dense_texture_03",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.3368689000199083
+    },
+    {
+      "case_id": "dense_texture_03",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.0026669000217225403
+    },
+    {
+      "case_id": "dense_texture_04",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.00425820000236854
+    },
+    {
+      "case_id": "dense_texture_04",
+      "method": "plan_grid",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 7.700000423938036e-06
+    },
+    {
+      "case_id": "dense_texture_04",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.004273099999409169
+    },
+    {
+      "case_id": "dense_texture_04",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.3364545999793336
+    },
+    {
+      "case_id": "dense_texture_04",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.0028152000159025192
+    },
+    {
+      "case_id": "dense_texture_05",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.005077699985122308
+    },
+    {
+      "case_id": "dense_texture_05",
+      "method": "plan_grid",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 5.1000097300857306e-06
+    },
+    {
+      "case_id": "dense_texture_05",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.004382000013720244
+    },
+    {
+      "case_id": "dense_texture_05",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.33997799997450784
+    },
+    {
+      "case_id": "dense_texture_05",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.0029374999867286533
+    },
+    {
+      "case_id": "dense_texture_06",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.004318699997384101
+    },
+    {
+      "case_id": "dense_texture_06",
+      "method": "plan_grid",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 8.90000956133008e-06
+    },
+    {
+      "case_id": "dense_texture_06",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.004583300004014745
+    },
+    {
+      "case_id": "dense_texture_06",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.3433989000041038
+    },
+    {
+      "case_id": "dense_texture_06",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.002939199999673292
+    },
+    {
+      "case_id": "dense_texture_07",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.005028200015658513
+    },
+    {
+      "case_id": "dense_texture_07",
+      "method": "plan_grid",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 4.199973773211241e-06
+    },
+    {
+      "case_id": "dense_texture_07",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.004203899996355176
+    },
+    {
+      "case_id": "dense_texture_07",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.33588529998087324
+    },
+    {
+      "case_id": "dense_texture_07",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.0027790000021923333
+    },
+    {
+      "case_id": "dense_texture_08",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.0044572000042535365
+    },
+    {
+      "case_id": "dense_texture_08",
+      "method": "plan_grid",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 3.100023604929447e-06
+    },
+    {
+      "case_id": "dense_texture_08",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.004175000009126961
+    },
+    {
+      "case_id": "dense_texture_08",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.33278579998295754
+    },
+    {
+      "case_id": "dense_texture_08",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.0028156999906059355
+    },
+    {
+      "case_id": "dense_texture_09",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.004119200020795688
+    },
+    {
+      "case_id": "dense_texture_09",
+      "method": "plan_grid",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 6.099988240748644e-06
+    },
+    {
+      "case_id": "dense_texture_09",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.004083600011654198
+    },
+    {
+      "case_id": "dense_texture_09",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.34011809999356046
+    },
+    {
+      "case_id": "dense_texture_09",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.0029049000004306436
+    },
+    {
+      "case_id": "dense_texture_10",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.00461970001924783
+    },
+    {
+      "case_id": "dense_texture_10",
+      "method": "plan_grid",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 4.7000066842883825e-06
+    },
+    {
+      "case_id": "dense_texture_10",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.004232400009641424
+    },
+    {
+      "case_id": "dense_texture_10",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.3270046999969054
+    },
+    {
+      "case_id": "dense_texture_10",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.0028067000093869865
+    },
+    {
+      "case_id": "dense_texture_11",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.004152200010139495
+    },
+    {
+      "case_id": "dense_texture_11",
+      "method": "plan_grid",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 4.1000021155923605e-06
+    },
+    {
+      "case_id": "dense_texture_11",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.004060100007336587
+    },
+    {
+      "case_id": "dense_texture_11",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.3513686000078451
+    },
+    {
+      "case_id": "dense_texture_11",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.002728199993725866
+    },
+    {
+      "case_id": "dense_texture_12",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.004940199985867366
+    },
+    {
+      "case_id": "dense_texture_12",
+      "method": "plan_grid",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 2.6999914553016424e-06
+    },
+    {
+      "case_id": "dense_texture_12",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.004167600010987371
+    },
+    {
+      "case_id": "dense_texture_12",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.3165374999807682
+    },
+    {
+      "case_id": "dense_texture_12",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.002616400015540421
+    },
+    {
+      "case_id": "drop_support_01",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 1,
+      "cell_churn": 4,
+      "repair_passes": 4,
+      "runtime_s": 0.016000400006305426
+    },
+    {
+      "case_id": "drop_support_01",
+      "method": "plan_grid",
+      "independent_hard_violations": 2,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 2.5999906938523054e-06
+    },
+    {
+      "case_id": "drop_support_01",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 1,
+      "cell_churn": 4,
+      "repair_passes": 1,
+      "runtime_s": 0.016975700011244044
+    },
+    {
+      "case_id": "drop_support_01",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 1,
+      "repair_passes": 1,
+      "runtime_s": 0.2723178000014741
+    },
+    {
+      "case_id": "drop_support_01",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 1,
+      "repair_passes": 1,
+      "runtime_s": 0.006729600019752979
+    },
+    {
+      "case_id": "drop_support_02",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 1,
+      "cell_churn": 4,
+      "repair_passes": 4,
+      "runtime_s": 0.016267300001345575
+    },
+    {
+      "case_id": "drop_support_02",
+      "method": "plan_grid",
+      "independent_hard_violations": 2,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 3.6999990697950125e-06
+    },
+    {
+      "case_id": "drop_support_02",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 1,
+      "cell_churn": 4,
+      "repair_passes": 1,
+      "runtime_s": 0.016735299985157326
+    },
+    {
+      "case_id": "drop_support_02",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 1,
+      "repair_passes": 1,
+      "runtime_s": 0.26405299999169074
+    },
+    {
+      "case_id": "drop_support_02",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 1,
+      "repair_passes": 1,
+      "runtime_s": 0.006849299999885261
+    },
+    {
+      "case_id": "drop_support_03",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 1,
+      "cell_churn": 4,
+      "repair_passes": 4,
+      "runtime_s": 0.01716010001837276
+    },
+    {
+      "case_id": "drop_support_03",
+      "method": "plan_grid",
+      "independent_hard_violations": 2,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 2.7999922167509794e-06
+    },
+    {
+      "case_id": "drop_support_03",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 1,
+      "cell_churn": 4,
+      "repair_passes": 1,
+      "runtime_s": 0.01715709999552928
+    },
+    {
+      "case_id": "drop_support_03",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 1,
+      "repair_passes": 1,
+      "runtime_s": 0.2694111999880988
+    },
+    {
+      "case_id": "drop_support_03",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 1,
+      "repair_passes": 1,
+      "runtime_s": 0.006814299995312467
+    },
+    {
+      "case_id": "drop_support_04",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 1,
+      "cell_churn": 4,
+      "repair_passes": 4,
+      "runtime_s": 0.017129300016677007
+    },
+    {
+      "case_id": "drop_support_04",
+      "method": "plan_grid",
+      "independent_hard_violations": 2,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 2.600019797682762e-06
+    },
+    {
+      "case_id": "drop_support_04",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 1,
+      "cell_churn": 4,
+      "repair_passes": 1,
+      "runtime_s": 0.017384000006131828
+    },
+    {
+      "case_id": "drop_support_04",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 1,
+      "repair_passes": 1,
+      "runtime_s": 0.2700596999784466
+    },
+    {
+      "case_id": "drop_support_04",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 1,
+      "repair_passes": 1,
+      "runtime_s": 0.006525700009660795
+    },
+    {
+      "case_id": "drop_support_05",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 1,
+      "cell_churn": 4,
+      "repair_passes": 4,
+      "runtime_s": 0.01686199998948723
+    },
+    {
+      "case_id": "drop_support_05",
+      "method": "plan_grid",
+      "independent_hard_violations": 2,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 3.00002284348011e-06
+    },
+    {
+      "case_id": "drop_support_05",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 1,
+      "cell_churn": 4,
+      "repair_passes": 1,
+      "runtime_s": 0.017698200012091547
+    },
+    {
+      "case_id": "drop_support_05",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 1,
+      "repair_passes": 1,
+      "runtime_s": 0.2676846999966074
+    },
+    {
+      "case_id": "drop_support_05",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 1,
+      "repair_passes": 1,
+      "runtime_s": 0.006711299996823072
+    },
+    {
+      "case_id": "drop_support_06",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 1,
+      "cell_churn": 4,
+      "repair_passes": 4,
+      "runtime_s": 0.016855800000485033
+    },
+    {
+      "case_id": "drop_support_06",
+      "method": "plan_grid",
+      "independent_hard_violations": 2,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 2.9999937396496534e-06
+    },
+    {
+      "case_id": "drop_support_06",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 1,
+      "cell_churn": 4,
+      "repair_passes": 1,
+      "runtime_s": 0.01733309999690391
+    },
+    {
+      "case_id": "drop_support_06",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 1,
+      "repair_passes": 1,
+      "runtime_s": 0.27473629999440163
+    },
+    {
+      "case_id": "drop_support_06",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 1,
+      "repair_passes": 1,
+      "runtime_s": 0.007171699980972335
+    },
+    {
+      "case_id": "drop_support_07",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 1,
+      "cell_churn": 4,
+      "repair_passes": 4,
+      "runtime_s": 0.01672290000715293
+    },
+    {
+      "case_id": "drop_support_07",
+      "method": "plan_grid",
+      "independent_hard_violations": 2,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 8.200004231184721e-06
+    },
+    {
+      "case_id": "drop_support_07",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 1,
+      "cell_churn": 4,
+      "repair_passes": 1,
+      "runtime_s": 0.017892400006530806
+    },
+    {
+      "case_id": "drop_support_07",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 1,
+      "repair_passes": 1,
+      "runtime_s": 0.2934098999830894
+    },
+    {
+      "case_id": "drop_support_07",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 1,
+      "repair_passes": 1,
+      "runtime_s": 0.007465400005457923
+    },
+    {
+      "case_id": "drop_support_08",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 1,
+      "cell_churn": 4,
+      "repair_passes": 4,
+      "runtime_s": 0.017492199986008927
+    },
+    {
+      "case_id": "drop_support_08",
+      "method": "plan_grid",
+      "independent_hard_violations": 2,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 7.700000423938036e-06
+    },
+    {
+      "case_id": "drop_support_08",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 1,
+      "cell_churn": 4,
+      "repair_passes": 1,
+      "runtime_s": 0.016092900012154132
+    },
+    {
+      "case_id": "drop_support_08",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 1,
+      "repair_passes": 1,
+      "runtime_s": 0.269319600018207
+    },
+    {
+      "case_id": "drop_support_08",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 1,
+      "repair_passes": 1,
+      "runtime_s": 0.006435899995267391
+    },
+    {
+      "case_id": "drop_support_09",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 1,
+      "cell_churn": 4,
+      "repair_passes": 4,
+      "runtime_s": 0.016681700013577938
+    },
+    {
+      "case_id": "drop_support_09",
+      "method": "plan_grid",
+      "independent_hard_violations": 2,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 2.600019797682762e-06
+    },
+    {
+      "case_id": "drop_support_09",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 1,
+      "cell_churn": 4,
+      "repair_passes": 1,
+      "runtime_s": 0.01686959998914972
+    },
+    {
+      "case_id": "drop_support_09",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 1,
+      "repair_passes": 1,
+      "runtime_s": 0.26922849999391474
+    },
+    {
+      "case_id": "drop_support_09",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 1,
+      "repair_passes": 1,
+      "runtime_s": 0.006642599997576326
+    },
+    {
+      "case_id": "drop_support_10",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 1,
+      "cell_churn": 4,
+      "repair_passes": 4,
+      "runtime_s": 0.01724600000306964
+    },
+    {
+      "case_id": "drop_support_10",
+      "method": "plan_grid",
+      "independent_hard_violations": 2,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 2.4999899324029684e-06
+    },
+    {
+      "case_id": "drop_support_10",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 1,
+      "cell_churn": 4,
+      "repair_passes": 1,
+      "runtime_s": 0.017152099986560643
+    },
+    {
+      "case_id": "drop_support_10",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 1,
+      "repair_passes": 1,
+      "runtime_s": 0.2737405000079889
+    },
+    {
+      "case_id": "drop_support_10",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 1,
+      "repair_passes": 1,
+      "runtime_s": 0.006521900009829551
+    },
+    {
+      "case_id": "drop_support_11",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 1,
+      "cell_churn": 4,
+      "repair_passes": 4,
+      "runtime_s": 0.017103899997891858
+    },
+    {
+      "case_id": "drop_support_11",
+      "method": "plan_grid",
+      "independent_hard_violations": 2,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 5.399982910603285e-06
+    },
+    {
+      "case_id": "drop_support_11",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 1,
+      "cell_churn": 4,
+      "repair_passes": 1,
+      "runtime_s": 0.017713499983074144
+    },
+    {
+      "case_id": "drop_support_11",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 1,
+      "repair_passes": 1,
+      "runtime_s": 0.26808969999547116
+    },
+    {
+      "case_id": "drop_support_11",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 1,
+      "repair_passes": 1,
+      "runtime_s": 0.00664199999300763
+    },
+    {
+      "case_id": "drop_support_12",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 1,
+      "cell_churn": 4,
+      "repair_passes": 4,
+      "runtime_s": 0.016449700022349134
+    },
+    {
+      "case_id": "drop_support_12",
+      "method": "plan_grid",
+      "independent_hard_violations": 2,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 3.5999983083456755e-06
+    },
+    {
+      "case_id": "drop_support_12",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 1,
+      "cell_churn": 4,
+      "repair_passes": 1,
+      "runtime_s": 0.016880299983313307
+    },
+    {
+      "case_id": "drop_support_12",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 1,
+      "repair_passes": 1,
+      "runtime_s": 0.28729249999742024
+    },
+    {
+      "case_id": "drop_support_12",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 1,
+      "repair_passes": 1,
+      "runtime_s": 0.006494600005680695
+    },
+    {
+      "case_id": "mixed_defect_01",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 1,
+      "cell_churn": 6,
+      "repair_passes": 4,
+      "runtime_s": 0.017190800019307062
+    },
+    {
+      "case_id": "mixed_defect_01",
+      "method": "plan_grid",
+      "independent_hard_violations": 4,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 5.80001506023109e-06
+    },
+    {
+      "case_id": "mixed_defect_01",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 1,
+      "cell_churn": 6,
+      "repair_passes": 1,
+      "runtime_s": 0.017388900014339015
+    },
+    {
+      "case_id": "mixed_defect_01",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 3,
+      "repair_passes": 1,
+      "runtime_s": 0.2761547999980394
+    },
+    {
+      "case_id": "mixed_defect_01",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 5,
+      "repair_passes": 1,
+      "runtime_s": 0.0067980999883729964
+    },
+    {
+      "case_id": "mixed_defect_02",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 1,
+      "cell_churn": 6,
+      "repair_passes": 4,
+      "runtime_s": 0.016947800002526492
+    },
+    {
+      "case_id": "mixed_defect_02",
+      "method": "plan_grid",
+      "independent_hard_violations": 4,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 3.3999967854470015e-06
+    },
+    {
+      "case_id": "mixed_defect_02",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 1,
+      "cell_churn": 6,
+      "repair_passes": 1,
+      "runtime_s": 0.017259800020838156
+    },
+    {
+      "case_id": "mixed_defect_02",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 3,
+      "repair_passes": 1,
+      "runtime_s": 0.28383619998930953
+    },
+    {
+      "case_id": "mixed_defect_02",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 5,
+      "repair_passes": 1,
+      "runtime_s": 0.006866999989142641
+    },
+    {
+      "case_id": "mixed_defect_03",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 1,
+      "cell_churn": 6,
+      "repair_passes": 4,
+      "runtime_s": 0.01656590000493452
+    },
+    {
+      "case_id": "mixed_defect_03",
+      "method": "plan_grid",
+      "independent_hard_violations": 4,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 4.799978341907263e-06
+    },
+    {
+      "case_id": "mixed_defect_03",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 1,
+      "cell_churn": 6,
+      "repair_passes": 1,
+      "runtime_s": 0.016817299998365343
+    },
+    {
+      "case_id": "mixed_defect_03",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 3,
+      "repair_passes": 1,
+      "runtime_s": 0.2807753999950364
+    },
+    {
+      "case_id": "mixed_defect_03",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 5,
+      "repair_passes": 1,
+      "runtime_s": 0.00690130001748912
+    },
+    {
+      "case_id": "mixed_defect_04",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 1,
+      "cell_churn": 6,
+      "repair_passes": 4,
+      "runtime_s": 0.01764570001978427
+    },
+    {
+      "case_id": "mixed_defect_04",
+      "method": "plan_grid",
+      "independent_hard_violations": 4,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 2.9999937396496534e-06
+    },
+    {
+      "case_id": "mixed_defect_04",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 1,
+      "cell_churn": 6,
+      "repair_passes": 1,
+      "runtime_s": 0.017987400002311915
+    },
+    {
+      "case_id": "mixed_defect_04",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 3,
+      "repair_passes": 1,
+      "runtime_s": 0.30366370000410825
+    },
+    {
+      "case_id": "mixed_defect_04",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 5,
+      "repair_passes": 1,
+      "runtime_s": 0.00699320001876913
+    },
+    {
+      "case_id": "mixed_defect_05",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 1,
+      "cell_churn": 6,
+      "repair_passes": 4,
+      "runtime_s": 0.01714070001617074
+    },
+    {
+      "case_id": "mixed_defect_05",
+      "method": "plan_grid",
+      "independent_hard_violations": 4,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 5.900015821680427e-06
+    },
+    {
+      "case_id": "mixed_defect_05",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 1,
+      "cell_churn": 6,
+      "repair_passes": 1,
+      "runtime_s": 0.017845399997895584
+    },
+    {
+      "case_id": "mixed_defect_05",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 3,
+      "repair_passes": 1,
+      "runtime_s": 0.2857877000060398
+    },
+    {
+      "case_id": "mixed_defect_05",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 5,
+      "repair_passes": 1,
+      "runtime_s": 0.006635199999436736
+    },
+    {
+      "case_id": "mixed_defect_06",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 1,
+      "cell_churn": 6,
+      "repair_passes": 4,
+      "runtime_s": 0.016950200020801276
+    },
+    {
+      "case_id": "mixed_defect_06",
+      "method": "plan_grid",
+      "independent_hard_violations": 4,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 1.5900004655122757e-05
+    },
+    {
+      "case_id": "mixed_defect_06",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 1,
+      "cell_churn": 6,
+      "repair_passes": 1,
+      "runtime_s": 0.016614000021945685
+    },
+    {
+      "case_id": "mixed_defect_06",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 3,
+      "repair_passes": 1,
+      "runtime_s": 0.2735539000132121
+    },
+    {
+      "case_id": "mixed_defect_06",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 5,
+      "repair_passes": 1,
+      "runtime_s": 0.006790499988710508
+    },
+    {
+      "case_id": "mixed_defect_07",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 1,
+      "cell_churn": 6,
+      "repair_passes": 4,
+      "runtime_s": 0.01657929999055341
+    },
+    {
+      "case_id": "mixed_defect_07",
+      "method": "plan_grid",
+      "independent_hard_violations": 4,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 8.700008038431406e-06
+    },
+    {
+      "case_id": "mixed_defect_07",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 1,
+      "cell_churn": 6,
+      "repair_passes": 1,
+      "runtime_s": 0.016742799984058365
+    },
+    {
+      "case_id": "mixed_defect_07",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 3,
+      "repair_passes": 1,
+      "runtime_s": 0.2931267000094522
+    },
+    {
+      "case_id": "mixed_defect_07",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 5,
+      "repair_passes": 1,
+      "runtime_s": 0.0067955999984405935
+    },
+    {
+      "case_id": "mixed_defect_08",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 1,
+      "cell_churn": 6,
+      "repair_passes": 4,
+      "runtime_s": 0.017243900016183034
+    },
+    {
+      "case_id": "mixed_defect_08",
+      "method": "plan_grid",
+      "independent_hard_violations": 4,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 2.4999899324029684e-06
+    },
+    {
+      "case_id": "mixed_defect_08",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 1,
+      "cell_churn": 6,
+      "repair_passes": 1,
+      "runtime_s": 0.017340199992759153
+    },
+    {
+      "case_id": "mixed_defect_08",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 3,
+      "repair_passes": 1,
+      "runtime_s": 0.27899859999888577
+    },
+    {
+      "case_id": "mixed_defect_08",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 5,
+      "repair_passes": 1,
+      "runtime_s": 0.006706999993184581
+    },
+    {
+      "case_id": "mixed_defect_09",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 1,
+      "cell_churn": 6,
+      "repair_passes": 4,
+      "runtime_s": 0.01647240002057515
+    },
+    {
+      "case_id": "mixed_defect_09",
+      "method": "plan_grid",
+      "independent_hard_violations": 4,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 2.900022082030773e-06
+    },
+    {
+      "case_id": "mixed_defect_09",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 1,
+      "cell_churn": 6,
+      "repair_passes": 1,
+      "runtime_s": 0.017405299993697554
+    },
+    {
+      "case_id": "mixed_defect_09",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 3,
+      "repair_passes": 1,
+      "runtime_s": 0.27445880000595935
+    },
+    {
+      "case_id": "mixed_defect_09",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 5,
+      "repair_passes": 1,
+      "runtime_s": 0.006812000006902963
+    },
+    {
+      "case_id": "mixed_defect_10",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 1,
+      "cell_churn": 6,
+      "repair_passes": 4,
+      "runtime_s": 0.01694789997418411
+    },
+    {
+      "case_id": "mixed_defect_10",
+      "method": "plan_grid",
+      "independent_hard_violations": 4,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 2.9999937396496534e-06
+    },
+    {
+      "case_id": "mixed_defect_10",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 1,
+      "cell_churn": 6,
+      "repair_passes": 1,
+      "runtime_s": 0.01729459999478422
+    },
+    {
+      "case_id": "mixed_defect_10",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 3,
+      "repair_passes": 1,
+      "runtime_s": 0.2836060000117868
+    },
+    {
+      "case_id": "mixed_defect_10",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 5,
+      "repair_passes": 1,
+      "runtime_s": 0.008113100018817931
+    },
+    {
+      "case_id": "mixed_defect_11",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 1,
+      "cell_churn": 6,
+      "repair_passes": 4,
+      "runtime_s": 0.01731709999148734
+    },
+    {
+      "case_id": "mixed_defect_11",
+      "method": "plan_grid",
+      "independent_hard_violations": 4,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 4.5000051613897085e-06
+    },
+    {
+      "case_id": "mixed_defect_11",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 1,
+      "cell_churn": 6,
+      "repair_passes": 1,
+      "runtime_s": 0.017001000000163913
+    },
+    {
+      "case_id": "mixed_defect_11",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 3,
+      "repair_passes": 1,
+      "runtime_s": 0.2703697000106331
+    },
+    {
+      "case_id": "mixed_defect_11",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 5,
+      "repair_passes": 1,
+      "runtime_s": 0.006411400012439117
+    },
+    {
+      "case_id": "mixed_defect_12",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 1,
+      "cell_churn": 6,
+      "repair_passes": 4,
+      "runtime_s": 0.01636559999315068
+    },
+    {
+      "case_id": "mixed_defect_12",
+      "method": "plan_grid",
+      "independent_hard_violations": 4,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 2.3999891709536314e-06
+    },
+    {
+      "case_id": "mixed_defect_12",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 1,
+      "cell_churn": 6,
+      "repair_passes": 1,
+      "runtime_s": 0.015993299981346354
+    },
+    {
+      "case_id": "mixed_defect_12",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 3,
+      "repair_passes": 1,
+      "runtime_s": 0.28303339998819865
+    },
+    {
+      "case_id": "mixed_defect_12",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 5,
+      "repair_passes": 1,
+      "runtime_s": 0.006671300012385473
+    },
+    {
+      "case_id": "multi_transfer_01",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.004560900008073077
+    },
+    {
+      "case_id": "multi_transfer_01",
+      "method": "plan_grid",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 6.700021913275123e-06
+    },
+    {
+      "case_id": "multi_transfer_01",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.003984800016041845
+    },
+    {
+      "case_id": "multi_transfer_01",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.30238129998906516
+    },
+    {
+      "case_id": "multi_transfer_01",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.002599200000986457
+    },
+    {
+      "case_id": "multi_transfer_02",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.00469680002424866
+    },
+    {
+      "case_id": "multi_transfer_02",
+      "method": "plan_grid",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 3.4999975468963385e-06
+    },
+    {
+      "case_id": "multi_transfer_02",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.00402260001283139
+    },
+    {
+      "case_id": "multi_transfer_02",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.2723106000048574
+    },
+    {
+      "case_id": "multi_transfer_02",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.0026965999859385192
+    },
+    {
+      "case_id": "multi_transfer_03",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.004713400005130097
+    },
+    {
+      "case_id": "multi_transfer_03",
+      "method": "plan_grid",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 4.2000028770416975e-06
+    },
+    {
+      "case_id": "multi_transfer_03",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.004095000011147931
+    },
+    {
+      "case_id": "multi_transfer_03",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.28144910000264645
+    },
+    {
+      "case_id": "multi_transfer_03",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.002817000000504777
+    },
+    {
+      "case_id": "multi_transfer_04",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.005318799987435341
+    },
+    {
+      "case_id": "multi_transfer_04",
+      "method": "plan_grid",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 9.500014130026102e-06
+    },
+    {
+      "case_id": "multi_transfer_04",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.004539899993687868
+    },
+    {
+      "case_id": "multi_transfer_04",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.3041226000059396
+    },
+    {
+      "case_id": "multi_transfer_04",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.0028701999981421977
+    },
+    {
+      "case_id": "multi_transfer_05",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.00415890000294894
+    },
+    {
+      "case_id": "multi_transfer_05",
+      "method": "plan_grid",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 2.800021320581436e-06
+    },
+    {
+      "case_id": "multi_transfer_05",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.0043913999979849905
+    },
+    {
+      "case_id": "multi_transfer_05",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.280514599988237
+    },
+    {
+      "case_id": "multi_transfer_05",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.0026077000075019896
+    },
+    {
+      "case_id": "multi_transfer_06",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.0046415999822784215
+    },
+    {
+      "case_id": "multi_transfer_06",
+      "method": "plan_grid",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 4.7000066842883825e-06
+    },
+    {
+      "case_id": "multi_transfer_06",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.004141899989917874
+    },
+    {
+      "case_id": "multi_transfer_06",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.29947549998178147
+    },
+    {
+      "case_id": "multi_transfer_06",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.002627800015034154
+    },
+    {
+      "case_id": "multi_transfer_07",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.004577999992761761
+    },
+    {
+      "case_id": "multi_transfer_07",
+      "method": "plan_grid",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 2.900022082030773e-06
+    },
+    {
+      "case_id": "multi_transfer_07",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.004113200004212558
+    },
+    {
+      "case_id": "multi_transfer_07",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.2739798999973573
+    },
+    {
+      "case_id": "multi_transfer_07",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.002607500005979091
+    },
+    {
+      "case_id": "multi_transfer_08",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.004661799990572035
+    },
+    {
+      "case_id": "multi_transfer_08",
+      "method": "plan_grid",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 2.6999914553016424e-06
+    },
+    {
+      "case_id": "multi_transfer_08",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.0041077999921981245
+    },
+    {
+      "case_id": "multi_transfer_08",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.2730568000115454
+    },
+    {
+      "case_id": "multi_transfer_08",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.00279869997757487
+    },
+    {
+      "case_id": "multi_transfer_09",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.004192799999145791
+    },
+    {
+      "case_id": "multi_transfer_09",
+      "method": "plan_grid",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 2.200016751885414e-06
+    },
+    {
+      "case_id": "multi_transfer_09",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.004232999985106289
+    },
+    {
+      "case_id": "multi_transfer_09",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.2799505000002682
+    },
+    {
+      "case_id": "multi_transfer_09",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.0026304000057280064
+    },
+    {
+      "case_id": "multi_transfer_10",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.014173900010064244
+    },
+    {
+      "case_id": "multi_transfer_10",
+      "method": "plan_grid",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 8.500006515532732e-06
+    },
+    {
+      "case_id": "multi_transfer_10",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.004503899981500581
+    },
+    {
+      "case_id": "multi_transfer_10",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.2754395000229124
+    },
+    {
+      "case_id": "multi_transfer_10",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.0026744999922811985
+    },
+    {
+      "case_id": "multi_transfer_11",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.004859100008616224
+    },
+    {
+      "case_id": "multi_transfer_11",
+      "method": "plan_grid",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 5.499983672052622e-06
+    },
+    {
+      "case_id": "multi_transfer_11",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.0041602999845054
+    },
+    {
+      "case_id": "multi_transfer_11",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.29804340002010576
+    },
+    {
+      "case_id": "multi_transfer_11",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.002808499993989244
+    },
+    {
+      "case_id": "multi_transfer_12",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.004277900006854907
+    },
+    {
+      "case_id": "multi_transfer_12",
+      "method": "plan_grid",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 9.099981980398297e-06
+    },
+    {
+      "case_id": "multi_transfer_12",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.004337899998063222
+    },
+    {
+      "case_id": "multi_transfer_12",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.2743241999996826
+    },
+    {
+      "case_id": "multi_transfer_12",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.002679500001249835
+    },
+    {
+      "case_id": "nested_scopes_01",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.004602300003170967
+    },
+    {
+      "case_id": "nested_scopes_01",
+      "method": "plan_grid",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 3.6999990697950125e-06
+    },
+    {
+      "case_id": "nested_scopes_01",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.009265600005164742
+    },
+    {
+      "case_id": "nested_scopes_01",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.36825189998489805
+    },
+    {
+      "case_id": "nested_scopes_01",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.00879329998861067
+    },
+    {
+      "case_id": "nested_scopes_02",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.004755400004796684
+    },
+    {
+      "case_id": "nested_scopes_02",
+      "method": "plan_grid",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 6.099988240748644e-06
+    },
+    {
+      "case_id": "nested_scopes_02",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.004180300020379946
+    },
+    {
+      "case_id": "nested_scopes_02",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.3328216999943834
+    },
+    {
+      "case_id": "nested_scopes_02",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.003003700025146827
+    },
+    {
+      "case_id": "nested_scopes_03",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.004495600005611777
+    },
+    {
+      "case_id": "nested_scopes_03",
+      "method": "plan_grid",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 3.5999983083456755e-06
+    },
+    {
+      "case_id": "nested_scopes_03",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.004424200014909729
+    },
+    {
+      "case_id": "nested_scopes_03",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.37442429998191074
+    },
+    {
+      "case_id": "nested_scopes_03",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.002987700019730255
+    },
+    {
+      "case_id": "nested_scopes_04",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.004259500012267381
+    },
+    {
+      "case_id": "nested_scopes_04",
+      "method": "plan_grid",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 1.1899974197149277e-05
+    },
+    {
+      "case_id": "nested_scopes_04",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.004761699994560331
+    },
+    {
+      "case_id": "nested_scopes_04",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.4112682999984827
+    },
+    {
+      "case_id": "nested_scopes_04",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.0029938000079710037
+    },
+    {
+      "case_id": "nested_scopes_05",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.006257400003960356
+    },
+    {
+      "case_id": "nested_scopes_05",
+      "method": "plan_grid",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 1.279998105019331e-05
+    },
+    {
+      "case_id": "nested_scopes_05",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.006352500000502914
+    },
+    {
+      "case_id": "nested_scopes_05",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.4098225000197999
+    },
+    {
+      "case_id": "nested_scopes_05",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.0030399000097531825
+    },
+    {
+      "case_id": "nested_scopes_06",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.00515599999926053
+    },
+    {
+      "case_id": "nested_scopes_06",
+      "method": "plan_grid",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 6.500020390376449e-06
+    },
+    {
+      "case_id": "nested_scopes_06",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.004529099998762831
+    },
+    {
+      "case_id": "nested_scopes_06",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.46119760000146925
+    },
+    {
+      "case_id": "nested_scopes_06",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.003121999994618818
+    },
+    {
+      "case_id": "nested_scopes_07",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.005953400017460808
+    },
+    {
+      "case_id": "nested_scopes_07",
+      "method": "plan_grid",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 7.700000423938036e-06
+    },
+    {
+      "case_id": "nested_scopes_07",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.008150100009515882
+    },
+    {
+      "case_id": "nested_scopes_07",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.4329624999954831
+    },
+    {
+      "case_id": "nested_scopes_07",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.0027494000096339732
+    },
+    {
+      "case_id": "nested_scopes_08",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.004879399988567457
+    },
+    {
+      "case_id": "nested_scopes_08",
+      "method": "plan_grid",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 6.599992047995329e-06
+    },
+    {
+      "case_id": "nested_scopes_08",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.0050066999974660575
+    },
+    {
+      "case_id": "nested_scopes_08",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.37127459998009726
+    },
+    {
+      "case_id": "nested_scopes_08",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.003794499993091449
+    },
+    {
+      "case_id": "nested_scopes_09",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.004891199991106987
+    },
+    {
+      "case_id": "nested_scopes_09",
+      "method": "plan_grid",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 1.2200005585327744e-05
+    },
+    {
+      "case_id": "nested_scopes_09",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.004324600013205782
+    },
+    {
+      "case_id": "nested_scopes_09",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.5475034000119194
+    },
+    {
+      "case_id": "nested_scopes_09",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.002616400015540421
+    },
+    {
+      "case_id": "nested_scopes_10",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.005109399993671104
+    },
+    {
+      "case_id": "nested_scopes_10",
+      "method": "plan_grid",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 3.2999960239976645e-06
+    },
+    {
+      "case_id": "nested_scopes_10",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.004171999986283481
+    },
+    {
+      "case_id": "nested_scopes_10",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.35948760001338087
+    },
+    {
+      "case_id": "nested_scopes_10",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.0027999000158160925
+    },
+    {
+      "case_id": "nested_scopes_11",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.004228200006764382
+    },
+    {
+      "case_id": "nested_scopes_11",
+      "method": "plan_grid",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 5.499983672052622e-06
+    },
+    {
+      "case_id": "nested_scopes_11",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.004496899986406788
+    },
+    {
+      "case_id": "nested_scopes_11",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.36056569998618215
+    },
+    {
+      "case_id": "nested_scopes_11",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.00299579999409616
+    },
+    {
+      "case_id": "nested_scopes_12",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.004779000009875745
+    },
+    {
+      "case_id": "nested_scopes_12",
+      "method": "plan_grid",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 2.829998265951872e-05
+    },
+    {
+      "case_id": "nested_scopes_12",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.004793400003109127
+    },
+    {
+      "case_id": "nested_scopes_12",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.4486201000108849
+    },
+    {
+      "case_id": "nested_scopes_12",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.002799400012008846
+    },
+    {
+      "case_id": "split_tuck_01",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.004233400017255917
+    },
+    {
+      "case_id": "split_tuck_01",
+      "method": "plan_grid",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 8.200004231184721e-06
+    },
+    {
+      "case_id": "split_tuck_01",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.004454200010513887
+    },
+    {
+      "case_id": "split_tuck_01",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.3201753000030294
+    },
+    {
+      "case_id": "split_tuck_01",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.0031660000095143914
+    },
+    {
+      "case_id": "split_tuck_02",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.005005600018193945
+    },
+    {
+      "case_id": "split_tuck_02",
+      "method": "plan_grid",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 1.0399991879239678e-05
+    },
+    {
+      "case_id": "split_tuck_02",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.00522859999909997
+    },
+    {
+      "case_id": "split_tuck_02",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.34094399999594316
+    },
+    {
+      "case_id": "split_tuck_02",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.002894399978686124
+    },
+    {
+      "case_id": "split_tuck_03",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.005033599998569116
+    },
+    {
+      "case_id": "split_tuck_03",
+      "method": "plan_grid",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 4.4000043999403715e-06
+    },
+    {
+      "case_id": "split_tuck_03",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.004340100014815107
+    },
+    {
+      "case_id": "split_tuck_03",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.3181410999968648
+    },
+    {
+      "case_id": "split_tuck_03",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.002884799992898479
+    },
+    {
+      "case_id": "split_tuck_04",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.004598500003339723
+    },
+    {
+      "case_id": "split_tuck_04",
+      "method": "plan_grid",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 3.9000005926936865e-06
+    },
+    {
+      "case_id": "split_tuck_04",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.004433399997651577
+    },
+    {
+      "case_id": "split_tuck_04",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.3433173000230454
+    },
+    {
+      "case_id": "split_tuck_04",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.002954900002805516
+    },
+    {
+      "case_id": "split_tuck_05",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.00438699999358505
+    },
+    {
+      "case_id": "split_tuck_05",
+      "method": "plan_grid",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 4.5000051613897085e-06
+    },
+    {
+      "case_id": "split_tuck_05",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.004430300003150478
+    },
+    {
+      "case_id": "split_tuck_05",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.30636399998911656
+    },
+    {
+      "case_id": "split_tuck_05",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.002802500006509945
+    },
+    {
+      "case_id": "split_tuck_06",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.004091499984497204
+    },
+    {
+      "case_id": "split_tuck_06",
+      "method": "plan_grid",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 2.9999937396496534e-06
+    },
+    {
+      "case_id": "split_tuck_06",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.0043809000053443015
+    },
+    {
+      "case_id": "split_tuck_06",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.3068816000013612
+    },
+    {
+      "case_id": "split_tuck_06",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.0027981000021100044
+    },
+    {
+      "case_id": "split_tuck_07",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.004552700003841892
+    },
+    {
+      "case_id": "split_tuck_07",
+      "method": "plan_grid",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 3.9000005926936865e-06
+    },
+    {
+      "case_id": "split_tuck_07",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.004591900011291727
+    },
+    {
+      "case_id": "split_tuck_07",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.3117201999993995
+    },
+    {
+      "case_id": "split_tuck_07",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.0028599000070244074
+    },
+    {
+      "case_id": "split_tuck_08",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.004306699993321672
+    },
+    {
+      "case_id": "split_tuck_08",
+      "method": "plan_grid",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 3.6999990697950125e-06
+    },
+    {
+      "case_id": "split_tuck_08",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.004636199999367818
+    },
+    {
+      "case_id": "split_tuck_08",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.3050036999920849
+    },
+    {
+      "case_id": "split_tuck_08",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.003690100013045594
+    },
+    {
+      "case_id": "split_tuck_09",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.005269699991913512
+    },
+    {
+      "case_id": "split_tuck_09",
+      "method": "plan_grid",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 3.9000005926936865e-06
+    },
+    {
+      "case_id": "split_tuck_09",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.004439299984369427
+    },
+    {
+      "case_id": "split_tuck_09",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.3041679000016302
+    },
+    {
+      "case_id": "split_tuck_09",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.0027068999770563096
+    },
+    {
+      "case_id": "split_tuck_10",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.004740200005471706
+    },
+    {
+      "case_id": "split_tuck_10",
+      "method": "plan_grid",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 4.7000066842883825e-06
+    },
+    {
+      "case_id": "split_tuck_10",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.00427289999788627
+    },
+    {
+      "case_id": "split_tuck_10",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.3086423999920953
+    },
+    {
+      "case_id": "split_tuck_10",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.002739599993219599
+    },
+    {
+      "case_id": "split_tuck_11",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.004234599997289479
+    },
+    {
+      "case_id": "split_tuck_11",
+      "method": "plan_grid",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 3.0999945010989904e-06
+    },
+    {
+      "case_id": "split_tuck_11",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.0043880000011995435
+    },
+    {
+      "case_id": "split_tuck_11",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.31154930000775494
+    },
+    {
+      "case_id": "split_tuck_11",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.002898599981563166
+    },
+    {
+      "case_id": "split_tuck_12",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.004536799999186769
+    },
+    {
+      "case_id": "split_tuck_12",
+      "method": "plan_grid",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 5.0000089686363935e-06
+    },
+    {
+      "case_id": "split_tuck_12",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.005427999974926934
+    },
+    {
+      "case_id": "split_tuck_12",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.31853920000139624
+    },
+    {
+      "case_id": "split_tuck_12",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.0030732000013813376
+    },
+    {
+      "case_id": "transfer_collision_01",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 0,
+      "cell_churn": 1,
+      "repair_passes": 1,
+      "runtime_s": 0.009332099987659603
+    },
+    {
+      "case_id": "transfer_collision_01",
+      "method": "plan_grid",
+      "independent_hard_violations": 1,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 1.1500000255182385e-05
+    },
+    {
+      "case_id": "transfer_collision_01",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 0,
+      "cell_churn": 1,
+      "repair_passes": 1,
+      "runtime_s": 0.009268100024200976
+    },
+    {
+      "case_id": "transfer_collision_01",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 1,
+      "repair_passes": 1,
+      "runtime_s": 0.30773539998335764
+    },
+    {
+      "case_id": "transfer_collision_01",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 2,
+      "repair_passes": 1,
+      "runtime_s": 0.007306299987249076
+    },
+    {
+      "case_id": "transfer_collision_02",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 0,
+      "cell_churn": 1,
+      "repair_passes": 1,
+      "runtime_s": 0.009154200000921264
+    },
+    {
+      "case_id": "transfer_collision_02",
+      "method": "plan_grid",
+      "independent_hard_violations": 1,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 3.2999960239976645e-06
+    },
+    {
+      "case_id": "transfer_collision_02",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 0,
+      "cell_churn": 1,
+      "repair_passes": 1,
+      "runtime_s": 0.008819399983622134
+    },
+    {
+      "case_id": "transfer_collision_02",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 1,
+      "repair_passes": 1,
+      "runtime_s": 0.2965925000025891
+    },
+    {
+      "case_id": "transfer_collision_02",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 2,
+      "repair_passes": 1,
+      "runtime_s": 0.007787999988067895
+    },
+    {
+      "case_id": "transfer_collision_03",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 0,
+      "cell_churn": 1,
+      "repair_passes": 1,
+      "runtime_s": 0.00908669998170808
+    },
+    {
+      "case_id": "transfer_collision_03",
+      "method": "plan_grid",
+      "independent_hard_violations": 1,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 5.999987479299307e-06
+    },
+    {
+      "case_id": "transfer_collision_03",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 0,
+      "cell_churn": 1,
+      "repair_passes": 1,
+      "runtime_s": 0.009205499984091148
+    },
+    {
+      "case_id": "transfer_collision_03",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 1,
+      "repair_passes": 1,
+      "runtime_s": 0.33024149999255314
+    },
+    {
+      "case_id": "transfer_collision_03",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 2,
+      "repair_passes": 1,
+      "runtime_s": 0.006978099991101772
+    },
+    {
+      "case_id": "transfer_collision_04",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 0,
+      "cell_churn": 1,
+      "repair_passes": 1,
+      "runtime_s": 0.00954160001128912
+    },
+    {
+      "case_id": "transfer_collision_04",
+      "method": "plan_grid",
+      "independent_hard_violations": 1,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 1.470002462156117e-05
+    },
+    {
+      "case_id": "transfer_collision_04",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 0,
+      "cell_churn": 1,
+      "repair_passes": 1,
+      "runtime_s": 0.010465300001669675
+    },
+    {
+      "case_id": "transfer_collision_04",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 1,
+      "repair_passes": 1,
+      "runtime_s": 0.31632720000925474
+    },
+    {
+      "case_id": "transfer_collision_04",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 2,
+      "repair_passes": 1,
+      "runtime_s": 0.007356699992669746
+    },
+    {
+      "case_id": "transfer_collision_05",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 0,
+      "cell_churn": 1,
+      "repair_passes": 1,
+      "runtime_s": 0.008496700000250712
+    },
+    {
+      "case_id": "transfer_collision_05",
+      "method": "plan_grid",
+      "independent_hard_violations": 1,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 3.3999967854470015e-06
+    },
+    {
+      "case_id": "transfer_collision_05",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 0,
+      "cell_churn": 1,
+      "repair_passes": 1,
+      "runtime_s": 0.009209799987729639
+    },
+    {
+      "case_id": "transfer_collision_05",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 1,
+      "repair_passes": 1,
+      "runtime_s": 0.28874160000123084
+    },
+    {
+      "case_id": "transfer_collision_05",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 2,
+      "repair_passes": 1,
+      "runtime_s": 0.007273000024724752
+    },
+    {
+      "case_id": "transfer_collision_06",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 0,
+      "cell_churn": 1,
+      "repair_passes": 1,
+      "runtime_s": 0.00829539998085238
+    },
+    {
+      "case_id": "transfer_collision_06",
+      "method": "plan_grid",
+      "independent_hard_violations": 1,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 2.900022082030773e-06
+    },
+    {
+      "case_id": "transfer_collision_06",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 0,
+      "cell_churn": 1,
+      "repair_passes": 1,
+      "runtime_s": 0.009316799987573177
+    },
+    {
+      "case_id": "transfer_collision_06",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 1,
+      "repair_passes": 1,
+      "runtime_s": 0.2818892999785021
+    },
+    {
+      "case_id": "transfer_collision_06",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 2,
+      "repair_passes": 1,
+      "runtime_s": 0.007423500006552786
+    },
+    {
+      "case_id": "transfer_collision_07",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 0,
+      "cell_churn": 1,
+      "repair_passes": 1,
+      "runtime_s": 0.008728399989195168
+    },
+    {
+      "case_id": "transfer_collision_07",
+      "method": "plan_grid",
+      "independent_hard_violations": 1,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 4.9000082071870565e-06
+    },
+    {
+      "case_id": "transfer_collision_07",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 0,
+      "cell_churn": 1,
+      "repair_passes": 1,
+      "runtime_s": 0.009320000011939555
+    },
+    {
+      "case_id": "transfer_collision_07",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 1,
+      "repair_passes": 1,
+      "runtime_s": 0.3352942999918014
+    },
+    {
+      "case_id": "transfer_collision_07",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 2,
+      "repair_passes": 1,
+      "runtime_s": 0.008086000016191974
+    },
+    {
+      "case_id": "transfer_collision_08",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 0,
+      "cell_churn": 1,
+      "repair_passes": 1,
+      "runtime_s": 0.009784099995158613
+    },
+    {
+      "case_id": "transfer_collision_08",
+      "method": "plan_grid",
+      "independent_hard_violations": 1,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 1.209997572004795e-05
+    },
+    {
+      "case_id": "transfer_collision_08",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 0,
+      "cell_churn": 1,
+      "repair_passes": 1,
+      "runtime_s": 0.010473200003616512
+    },
+    {
+      "case_id": "transfer_collision_08",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 1,
+      "repair_passes": 1,
+      "runtime_s": 0.3256866000010632
+    },
+    {
+      "case_id": "transfer_collision_08",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 2,
+      "repair_passes": 1,
+      "runtime_s": 0.007477900013327599
+    },
+    {
+      "case_id": "transfer_collision_09",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 0,
+      "cell_churn": 1,
+      "repair_passes": 1,
+      "runtime_s": 0.009019699995405972
+    },
+    {
+      "case_id": "transfer_collision_09",
+      "method": "plan_grid",
+      "independent_hard_violations": 1,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 5.700014298781753e-06
+    },
+    {
+      "case_id": "transfer_collision_09",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 0,
+      "cell_churn": 1,
+      "repair_passes": 1,
+      "runtime_s": 0.009118999994825572
+    },
+    {
+      "case_id": "transfer_collision_09",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 1,
+      "repair_passes": 1,
+      "runtime_s": 0.31059899998945184
+    },
+    {
+      "case_id": "transfer_collision_09",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 2,
+      "repair_passes": 1,
+      "runtime_s": 0.007921200012788177
+    },
+    {
+      "case_id": "transfer_collision_10",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 0,
+      "cell_churn": 1,
+      "repair_passes": 1,
+      "runtime_s": 0.009372200001962483
+    },
+    {
+      "case_id": "transfer_collision_10",
+      "method": "plan_grid",
+      "independent_hard_violations": 1,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 1.1399999493733048e-05
+    },
+    {
+      "case_id": "transfer_collision_10",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 0,
+      "cell_churn": 1,
+      "repair_passes": 1,
+      "runtime_s": 0.010455200012074783
+    },
+    {
+      "case_id": "transfer_collision_10",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 1,
+      "repair_passes": 1,
+      "runtime_s": 0.32944059997680597
+    },
+    {
+      "case_id": "transfer_collision_10",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 2,
+      "repair_passes": 1,
+      "runtime_s": 0.006433000002289191
+    },
+    {
+      "case_id": "transfer_collision_11",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 0,
+      "cell_churn": 1,
+      "repair_passes": 1,
+      "runtime_s": 0.008523099997546524
+    },
+    {
+      "case_id": "transfer_collision_11",
+      "method": "plan_grid",
+      "independent_hard_violations": 1,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 9.200011845678091e-06
+    },
+    {
+      "case_id": "transfer_collision_11",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 0,
+      "cell_churn": 1,
+      "repair_passes": 1,
+      "runtime_s": 0.008490500011248514
+    },
+    {
+      "case_id": "transfer_collision_11",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 1,
+      "repair_passes": 1,
+      "runtime_s": 0.3057248000113759
+    },
+    {
+      "case_id": "transfer_collision_11",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 2,
+      "repair_passes": 1,
+      "runtime_s": 0.007339000003412366
+    },
+    {
+      "case_id": "transfer_collision_12",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 0,
+      "cell_churn": 1,
+      "repair_passes": 1,
+      "runtime_s": 0.009371400024974719
+    },
+    {
+      "case_id": "transfer_collision_12",
+      "method": "plan_grid",
+      "independent_hard_violations": 1,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 3.4999975468963385e-06
+    },
+    {
+      "case_id": "transfer_collision_12",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 0,
+      "cell_churn": 1,
+      "repair_passes": 1,
+      "runtime_s": 0.009318399999756366
+    },
+    {
+      "case_id": "transfer_collision_12",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 1,
+      "repair_passes": 1,
+      "runtime_s": 0.3009953000000678
+    },
+    {
+      "case_id": "transfer_collision_12",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 2,
+      "repair_passes": 1,
+      "runtime_s": 0.0070395999937318265
+    },
+    {
+      "case_id": "tuck_stack_01",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.0041640000126790255
+    },
+    {
+      "case_id": "tuck_stack_01",
+      "method": "plan_grid",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 8.100003469735384e-06
+    },
+    {
+      "case_id": "tuck_stack_01",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.004331900010583922
+    },
+    {
+      "case_id": "tuck_stack_01",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.30236830000649206
+    },
+    {
+      "case_id": "tuck_stack_01",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.0029291999817360193
+    },
+    {
+      "case_id": "tuck_stack_02",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 0,
+      "cell_churn": 1,
+      "repair_passes": 1,
+      "runtime_s": 0.009425500000361353
+    },
+    {
+      "case_id": "tuck_stack_02",
+      "method": "plan_grid",
+      "independent_hard_violations": 1,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 2.1799991372972727e-05
+    },
+    {
+      "case_id": "tuck_stack_02",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 0,
+      "cell_churn": 1,
+      "repair_passes": 1,
+      "runtime_s": 0.010504300007596612
+    },
+    {
+      "case_id": "tuck_stack_02",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 1,
+      "repair_passes": 1,
+      "runtime_s": 0.3252088000008371
+    },
+    {
+      "case_id": "tuck_stack_02",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 4,
+      "repair_passes": 1,
+      "runtime_s": 0.007029500004136935
+    },
+    {
+      "case_id": "tuck_stack_03",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 0,
+      "cell_churn": 2,
+      "repair_passes": 2,
+      "runtime_s": 0.012056499981554225
+    },
+    {
+      "case_id": "tuck_stack_03",
+      "method": "plan_grid",
+      "independent_hard_violations": 1,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 3.7999998312443495e-06
+    },
+    {
+      "case_id": "tuck_stack_03",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 0,
+      "cell_churn": 2,
+      "repair_passes": 1,
+      "runtime_s": 0.013337499985937029
+    },
+    {
+      "case_id": "tuck_stack_03",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 1,
+      "repair_passes": 1,
+      "runtime_s": 0.30181820000871085
+    },
+    {
+      "case_id": "tuck_stack_03",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 5,
+      "repair_passes": 1,
+      "runtime_s": 0.00710869999602437
+    },
+    {
+      "case_id": "tuck_stack_04",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 0,
+      "cell_churn": 3,
+      "repair_passes": 3,
+      "runtime_s": 0.018689400021685287
+    },
+    {
+      "case_id": "tuck_stack_04",
+      "method": "plan_grid",
+      "independent_hard_violations": 1,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 5.799985956400633e-06
+    },
+    {
+      "case_id": "tuck_stack_04",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 0,
+      "cell_churn": 3,
+      "repair_passes": 1,
+      "runtime_s": 0.016949300013948232
+    },
+    {
+      "case_id": "tuck_stack_04",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 1,
+      "repair_passes": 1,
+      "runtime_s": 0.3496985000092536
+    },
+    {
+      "case_id": "tuck_stack_04",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 6,
+      "repair_passes": 1,
+      "runtime_s": 0.007324500009417534
+    },
+    {
+      "case_id": "tuck_stack_05",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 0,
+      "cell_churn": 4,
+      "repair_passes": 4,
+      "runtime_s": 0.016961699991952628
+    },
+    {
+      "case_id": "tuck_stack_05",
+      "method": "plan_grid",
+      "independent_hard_violations": 1,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 1.5999830793589354e-06
+    },
+    {
+      "case_id": "tuck_stack_05",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 0,
+      "cell_churn": 4,
+      "repair_passes": 1,
+      "runtime_s": 0.01759239999228157
+    },
+    {
+      "case_id": "tuck_stack_05",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 1,
+      "repair_passes": 1,
+      "runtime_s": 0.31130130001110956
+    },
+    {
+      "case_id": "tuck_stack_05",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 7,
+      "repair_passes": 1,
+      "runtime_s": 0.006748399988282472
+    },
+    {
+      "case_id": "tuck_stack_06",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 1,
+      "cell_churn": 4,
+      "repair_passes": 4,
+      "runtime_s": 0.03008560001035221
+    },
+    {
+      "case_id": "tuck_stack_06",
+      "method": "plan_grid",
+      "independent_hard_violations": 1,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 6.100017344579101e-06
+    },
+    {
+      "case_id": "tuck_stack_06",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 1,
+      "cell_churn": 4,
+      "repair_passes": 1,
+      "runtime_s": 0.01726349999080412
+    },
+    {
+      "case_id": "tuck_stack_06",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 2,
+      "repair_passes": 1,
+      "runtime_s": 0.35558210001909174
+    },
+    {
+      "case_id": "tuck_stack_06",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 8,
+      "repair_passes": 1,
+      "runtime_s": 0.00785409999662079
+    },
+    {
+      "case_id": "tuck_stack_07",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 1,
+      "cell_churn": 4,
+      "repair_passes": 4,
+      "runtime_s": 0.018949199991766363
+    },
+    {
+      "case_id": "tuck_stack_07",
+      "method": "plan_grid",
+      "independent_hard_violations": 1,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 2.600019797682762e-06
+    },
+    {
+      "case_id": "tuck_stack_07",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 1,
+      "cell_churn": 4,
+      "repair_passes": 1,
+      "runtime_s": 0.020252700021956116
+    },
+    {
+      "case_id": "tuck_stack_07",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 2,
+      "repair_passes": 1,
+      "runtime_s": 0.33130910000181757
+    },
+    {
+      "case_id": "tuck_stack_07",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 9,
+      "repair_passes": 1,
+      "runtime_s": 0.0071730999916326255
+    },
+    {
+      "case_id": "tuck_stack_08",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 1,
+      "cell_churn": 4,
+      "repair_passes": 4,
+      "runtime_s": 0.016490000009071082
+    },
+    {
+      "case_id": "tuck_stack_08",
+      "method": "plan_grid",
+      "independent_hard_violations": 1,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 1.5999830793589354e-06
+    },
+    {
+      "case_id": "tuck_stack_08",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 1,
+      "cell_churn": 4,
+      "repair_passes": 1,
+      "runtime_s": 0.017802299989853054
+    },
+    {
+      "case_id": "tuck_stack_08",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 2,
+      "repair_passes": 1,
+      "runtime_s": 0.3258026000112295
+    },
+    {
+      "case_id": "tuck_stack_08",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 10,
+      "repair_passes": 1,
+      "runtime_s": 0.007170199998654425
+    },
+    {
+      "case_id": "tuck_stack_09",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.004132300004130229
+    },
+    {
+      "case_id": "tuck_stack_09",
+      "method": "plan_grid",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 3.0999945010989904e-06
+    },
+    {
+      "case_id": "tuck_stack_09",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.004442600009497255
+    },
+    {
+      "case_id": "tuck_stack_09",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.3100801999971736
+    },
+    {
+      "case_id": "tuck_stack_09",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 0.002899400016758591
+    },
+    {
+      "case_id": "tuck_stack_10",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 0,
+      "cell_churn": 1,
+      "repair_passes": 1,
+      "runtime_s": 0.008757600007811561
+    },
+    {
+      "case_id": "tuck_stack_10",
+      "method": "plan_grid",
+      "independent_hard_violations": 1,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 3.2999960239976645e-06
+    },
+    {
+      "case_id": "tuck_stack_10",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 0,
+      "cell_churn": 1,
+      "repair_passes": 1,
+      "runtime_s": 0.009364300000015646
+    },
+    {
+      "case_id": "tuck_stack_10",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 1,
+      "repair_passes": 1,
+      "runtime_s": 0.32544790001702495
+    },
+    {
+      "case_id": "tuck_stack_10",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 4,
+      "repair_passes": 1,
+      "runtime_s": 0.006888400006573647
+    },
+    {
+      "case_id": "tuck_stack_11",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 0,
+      "cell_churn": 2,
+      "repair_passes": 2,
+      "runtime_s": 0.01242919999640435
+    },
+    {
+      "case_id": "tuck_stack_11",
+      "method": "plan_grid",
+      "independent_hard_violations": 1,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 2.200016751885414e-06
+    },
+    {
+      "case_id": "tuck_stack_11",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 0,
+      "cell_churn": 2,
+      "repair_passes": 1,
+      "runtime_s": 0.013535400008549914
+    },
+    {
+      "case_id": "tuck_stack_11",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 1,
+      "repair_passes": 1,
+      "runtime_s": 0.3187493000004906
+    },
+    {
+      "case_id": "tuck_stack_11",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 5,
+      "repair_passes": 1,
+      "runtime_s": 0.007242500025313348
+    },
+    {
+      "case_id": "tuck_stack_12",
+      "method": "full_system_available_repair_stack",
+      "independent_hard_violations": 0,
+      "cell_churn": 3,
+      "repair_passes": 3,
+      "runtime_s": 0.01875399998971261
+    },
+    {
+      "case_id": "tuck_stack_12",
+      "method": "plan_grid",
+      "independent_hard_violations": 1,
+      "cell_churn": 0,
+      "repair_passes": 0,
+      "runtime_s": 4.7000066842883825e-06
+    },
+    {
+      "case_id": "tuck_stack_12",
+      "method": "plan_grid_repair",
+      "independent_hard_violations": 0,
+      "cell_churn": 3,
+      "repair_passes": 1,
+      "runtime_s": 0.01776749998680316
+    },
+    {
+      "case_id": "tuck_stack_12",
+      "method": "plan_grid_csp",
+      "independent_hard_violations": 0,
+      "cell_churn": 1,
+      "repair_passes": 1,
+      "runtime_s": 0.3471878000127617
+    },
+    {
+      "case_id": "tuck_stack_12",
+      "method": "independent_greedy",
+      "independent_hard_violations": 0,
+      "cell_churn": 6,
+      "repair_passes": 1,
+      "runtime_s": 0.007111100014299154
+    }
+  ],
+  "summary": {
+    "full_system_available_repair_stack": {
+      "n": 120,
+      "zero_hard": 93,
+      "mean_hard": 0.225,
+      "mean_churn": 1.7333333333333334,
+      "mean_passes": 1.3333333333333333,
+      "mean_runtime_s": 0.00939801916780804
+    },
+    "plan_grid": {
+      "n": 120,
+      "zero_hard": 50,
+      "mean_hard": 1.0833333333333333,
+      "mean_churn": 0.0,
+      "mean_passes": 0.0,
+      "mean_runtime_s": 5.561667057918384e-06
+    },
+    "plan_grid_repair": {
+      "n": 120,
+      "zero_hard": 93,
+      "mean_hard": 0.225,
+      "mean_churn": 1.7333333333333334,
+      "mean_passes": 0.5833333333333334,
+      "mean_runtime_s": 0.009285234167570404
+    },
+    "plan_grid_csp": {
+      "n": 120,
+      "zero_hard": 120,
+      "mean_hard": 0.0,
+      "mean_churn": 0.9083333333333333,
+      "mean_passes": 0.5833333333333334,
+      "mean_runtime_s": 0.30913381916543586
+    },
+    "independent_greedy": {
+      "n": 120,
+      "zero_hard": 120,
+      "mean_hard": 0.0,
+      "mean_churn": 1.7333333333333334,
+      "mean_passes": 0.5833333333333334,
+      "mean_runtime_s": 0.005297942502268901
+    }
+  }
+}
