@@ -114,7 +114,7 @@ class PipelineConfig:
     fixed_plan_path: str = ""  # Ablation: reuse a fixed pattern_plan JSON, skip LLM
     no_layer_clip: bool = False  # Baseline: disable layer clipping
     no_wave_pair_guard: bool = False  # Baseline: disable wave pair guard
-    bridge_outline: bool = True
+    bridge_outline: bool = False
     enforce_final_contract: bool = True  # Versioned deterministic scope/owner/pair guard
     recover_final_wave_pairs: bool = True  # Only exact original planned pairs; rule-checked
     compile_mode: str = "event"  # event: 稀疏事件编译（完整方法）/ dense: Plan-Grid 密集填充基线
