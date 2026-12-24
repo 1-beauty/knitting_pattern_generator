@@ -157,7 +157,7 @@ def test_pipeline_resolves_residual_support_cycle_without_removing_other_transfe
     g[1, 15] = actions.idx("b_knit")  # independent craft support for the transfer
     pipeline = KnittingPipeline(None, config=PipelineConfig(enable_llm_repair=False))
     out, audit = pipeline._final_contract_pass(g, plan)
-    assert audit["version"] == "final-contract-guard/v4"
+    assert audit["version"] == "final-contract-guard/v5"
     assert not check_physical(out) and not check_craft_actions(out)
     assert out[0, 21] == 0 and out[1, 21] == 0
     assert out[1, 16] == actions.idx("xfer_f_b")
@@ -216,3 +216,37 @@ def test_schedule_completes_wave_or_skips_whole_group():
     assert changes[0]["added"]==1
     d.owner[:]=-1
     assert not schedule_events(events,d)[0]
+
+
+def test_outline_bridge_preserves_protected_stitches_and_reserved_gap():
+    from generation.final_contract_guard import bridge_outline_gaps
+    d = domains()
+    d.base[[2, 4], 3] = actions.idx('b_knit')
+    d.protected[[2, 4], 3] = True
+    g = d.base.copy()
+    assert any(v.rule == 'C1' for v in check_craft_actions(g))
+    out, edits = bridge_outline_gaps(g, d)
+    assert edits == [dict(row=3, col=3, declared=0, realized=1)]
+    assert np.argwhere(g != out).tolist() == [[3, 3]]
+    assert not check_craft_actions(out) and not check_physical(out)
+    assert not bridge_outline_gaps(out, d)[1]
+    assert not bridge_outline_gaps(g, d, [EventPoint(3,3,'f_knit','wave')])[1]
+    d.protected[3,3] = True
+    assert not bridge_outline_gaps(g, d)[1]
+    d.protected[:,:] = False
+    assert not bridge_outline_gaps(g, d)[1]
+
+
+def test_two_gaps_in_one_column_commit_or_roll_back_together():
+    from generation.final_contract_guard import bridge_outline_gaps
+    d = OutputDomains(np.zeros((14,14), dtype=np.int16),
+                      np.full((14,14), -1), np.zeros((14,14), dtype=bool),
+                      (), (), ())
+    d.protected[[2,4,9,11], 6] = True
+    d.base[d.protected] = actions.idx('b_knit')
+    g = d.base.copy()
+    assert len([v for v in check_craft_actions(g) if v.rule == 'C1']) == 1
+    out, edits = bridge_outline_gaps(g, d)
+    assert len(edits) == 2 and not check_craft_actions(out)
+    blocked, edits = bridge_outline_gaps(g, d, [EventPoint(10,6,'f_knit','ground')])
+    assert not edits and np.array_equal(blocked, g)

@@ -365,3 +365,47 @@ def schedule_events(events, domains):
                 reserve(key, members, dr, dc) for _,_,dr,dc in offsets):
             changes.append(dict(group=list(key), skipped=True))
     return placed, changes
+
+
+def bridge_outline_gaps(grid, domains, events=()):
+    '''Close a single opposite-bed ground stitch between matching outlines.'''
+    from rules import check_physical, check_craft_actions
+
+    current = np.asarray(grid).copy()
+    reserved = {(e.row, e.col) for e in events}
+    knits = {actions.idx('f_knit'), actions.idx('b_knit')}
+    craft = check_craft_actions(current)
+    edits = []
+    for violation in craft:
+        if violation.rule != 'C1':
+            continue
+        col = int(violation.col)
+        # C1 reports only the longest run per column. Resolve successive
+        # runs transactionally, committing only if the whole column clears.
+        trial = current.copy()
+        pending = []
+        active = violation
+        while active is not None:
+            for row in (int(active.row) + 1, int(active.row) + 2):
+                if not (1 < row < current.shape[0] - 2 and 0 < col < current.shape[1] - 1):
+                    continue
+                if (row, col) in reserved or domains.protected[row, col]:
+                    continue
+                if not (domains.protected[row-1, col] and domains.protected[row+1, col]):
+                    continue
+                above, old, below = map(int, trial[row-1:row+2, col])
+                if above != below or {above, old} != knits or old != domains.base[row, col]:
+                    continue
+                trial[row, col] = above
+                pending.append(dict(row=row, col=col, declared=old, realized=above))
+                remaining = check_craft_actions(trial)
+                active = next((v for v in remaining if v.rule == 'C1' and v.col == col), None)
+                break
+            else:
+                break
+        if (active is None and len(remaining) < len(craft)
+                and not check_physical(trial)
+                and np.array_equal(enforce_output_domains(trial, domains)[0], trial)):
+            current, craft = trial, remaining
+            edits.extend(pending)
+    return current, edits

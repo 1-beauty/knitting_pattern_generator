@@ -114,6 +114,7 @@ class PipelineConfig:
     fixed_plan_path: str = ""  # Ablation: reuse a fixed pattern_plan JSON, skip LLM
     no_layer_clip: bool = False  # Baseline: disable layer clipping
     no_wave_pair_guard: bool = False  # Baseline: disable wave pair guard
+    bridge_outline: bool = True
     enforce_final_contract: bool = True  # Versioned deterministic scope/owner/pair guard
     recover_final_wave_pairs: bool = True  # Only exact original planned pairs; rule-checked
     compile_mode: str = "event"  # event: 稀疏事件编译（完整方法）/ dense: Plan-Grid 密集填充基线
@@ -315,7 +316,7 @@ class KnittingPipeline:
         """
         from generation.final_contract_guard import (prepare_output_domains, enforce_output_domains,
             close_empty_base_support, recover_planned_wave_groups,
-            add_scoped_c1_transitions)
+            add_scoped_c1_transitions, bridge_outline_gaps)
         domains = domains or prepare_output_domains(realization_plan)
         current = action_grid.copy()
         seen = set()
@@ -350,16 +351,20 @@ class KnittingPipeline:
             events if self.config.recover_final_wave_pairs else ())
         recovery["disabled"] = not self.config.recover_final_wave_pairs
         current, c1_repair = add_scoped_c1_transitions(current, domains, events=events)
+        bridges = []
+        if self.config.bridge_outline:
+            current, bridges = bridge_outline_gaps(current, domains, events)
         hard, craft = check_physical(current), check_craft_actions(current)
         planned_counts = {rid: sum(str(e.region_id) == rid for e in events) for rid in domains.region_ids}
         if not hard and not craft:
             reason = "valid"
-        return current, {"version": "final-contract-guard/v4",
+        return current, {"version": "final-contract-guard/v5" if self.config.bridge_outline else "final-contract-guard/v4",
+                         "outline_bridges": bridges,
                          "base_realization_adjustment": {"inserted_support_cells": len(support_coordinates),
                              "coordinates": [list(x) for x in sorted(support_coordinates)],
                              "replaced_empty_texture_cells": len(support_coordinates),
                              "knit_bed_adjustments": support["knit_bed_adjustments"],
-                             "changes_declared_base_orientation": support["changes_declared_base_orientation"],
+                             "changes_declared_base_orientation": bool(bridges) or support["changes_declared_base_orientation"],
                              "changes_declared_empty_base": False},
                          "planned_wave_recovery": recovery, "solver_used": False,
                          "scoped_c1_repair": c1_repair,
