@@ -157,7 +157,7 @@ def test_pipeline_resolves_residual_support_cycle_without_removing_other_transfe
     g[1, 15] = actions.idx("b_knit")  # independent craft support for the transfer
     pipeline = KnittingPipeline(None, config=PipelineConfig(enable_llm_repair=False))
     out, audit = pipeline._final_contract_pass(g, plan)
-    assert audit["version"] == "final-contract-guard/v3c"
+    assert audit["version"] == "final-contract-guard/v4"
     assert not check_physical(out) and not check_craft_actions(out)
     assert out[0, 21] == 0 and out[1, 21] == 0
     assert out[1, 16] == actions.idx("xfer_f_b")
@@ -194,3 +194,25 @@ def test_scoped_c1_repair_adds_only_safe_in_scope_transition():
     assert not check_physical(out)
     assert np.all(d.owner[out == actions.idx("f_split")] == 0)
     assert not np.any(out[d.protected] == actions.idx("f_split"))
+
+
+def test_schedule_reserves_outline_and_moves_both_partners():
+    from generation.final_contract_guard import schedule_events
+    d = domains()
+    d.protected[3,2] = True
+    events = [EventPoint(3,2,"f_split","wave"), EventPoint(3,3,"f_tuck","wave")]
+    out, changes = schedule_events(events,d)
+    assert len(out)==2 and changes and events[0].col==2
+    assert out[1].row==out[0].row and out[1].col==out[0].col+1
+    assert all(not d.protected[e.row,e.col] for e in out)
+
+
+def test_schedule_completes_wave_or_skips_whole_group():
+    from generation.final_contract_guard import schedule_events
+    d = domains()
+    events = [EventPoint(3,3,"f_tuck","wave")]
+    out, changes = schedule_events(events,d)
+    assert [(e.col,e.action_abbr) for e in out]==[(2,"f_split"),(3,"f_tuck")]
+    assert changes[0]["added"]==1
+    d.owner[:]=-1
+    assert not schedule_events(events,d)[0]

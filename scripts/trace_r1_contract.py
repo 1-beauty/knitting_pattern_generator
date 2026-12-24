@@ -1,4 +1,4 @@
-"""Compare the archived pair with the first domain filter and replay the final pass."""
+"""Audit v4 outputs against the original fixed inputs and unmodified event list."""
 import csv
 import io
 import json
@@ -18,50 +18,45 @@ logging.disable(logging.CRITICAL)
 from pipeline import KnittingPipeline, PipelineConfig
 from generation.final_contract_guard import prepare_output_domains, enforce_output_domains
 from rules import check_craft_actions, check_physical
+from core import actions
 
 
 def inspect_case(cid):
-    with zipfile.ZipFile(OUT / "records.zip") as archive:
-        data = archive.read(f"plans/{cid}.json")
-        record = json.loads(archive.read(cid + ".json"))
-        with np.load(io.BytesIO(archive.read(cid + ".npz"))) as grids:
-            before, after = grids["no_contract"], grids["event"]
+    with zipfile.ZipFile(OUT/"records_before_c1_repair.zip") as old, zipfile.ZipFile(OUT/"records.zip") as new:
+        name = f"plans/{cid}.json"
+        data = new.read(name)
+        assert data == old.read(name)
+        record = json.loads(new.read(cid+".json"))
+        assert record["events"] == json.loads(old.read(cid+".json"))["events"]
+        with np.load(io.BytesIO(old.read(cid+".npz"))) as grids:
+            original = grids["event"]
+            baseline = grids["no_contract"]
+        with np.load(io.BytesIO(new.read(cid+".npz"))) as grids:
+            assert np.array_equal(baseline, grids["no_contract"])
+            after = grids["event"]
     with tempfile.TemporaryDirectory() as tmp:
-        path = Path(tmp) / "plan.json"
+        path = Path(tmp)/"plan.json"
         path.write_bytes(data)
-        pipe = KnittingPipeline(None, config=PipelineConfig(
-            fixed_plan_path=str(path), enable_llm_repair=False))
-        _, spec = pipe._step1_design(cid)
-        plan = pipe._step2_realization(spec)
-        events = pipe._step3_events(plan)
-    domains = prepare_output_domains(plan)
-    first, _ = enforce_output_domains(before, domains)
-    replay, trace = pipe._final_contract_pass(before.copy(), plan, events)
-    assert np.array_equal(replay, after), cid
-    diff = before != after
-    counts = dict(protected=0, outside=0, orphan=0, later=0, gained=0)
-    planned = [e for e in record["events"] if e[3] == "main"]
-    for r,c,a,_ in planned:
-        if before[r,c] == a and after[r,c] != a:
-            key = ("later" if first[r,c] == a else "protected" if domains.protected[r,c]
-                   else "outside" if domains.owner[r,c] < 0 else "orphan")
-            counts[key] += 1
-        if before[r,c] != a and after[r,c] == a:
-            counts["gained"] += 1
-    stats = record["stats"]
-    final_craft = check_craft_actions(replay)
-    final_hard = check_physical(replay)
-    row = dict(case=cid, planned=len(planned), **counts, changed=int(diff.sum()),
-               first_changes=int((before!=first).sum()), later_net=int((first!=after).sum()),
-               stop=trace["stop_reason"], craft_before=stats["no_contract"]["craft"],
-               craft_after=stats["event"]["craft"],
-               final_hard_rules=";".join(sorted({str(v.rule) for v in final_hard})),
-               final_craft_rules=";".join(sorted({str(v.rule) for v in final_craft})),
-               c1_added=trace.get("scoped_c1_repair",{}).get("c1_transitions_added",0),
-               c1_repair_stop=trace.get("scoped_c1_repair",{}).get("stop_reason",""))
-    if not row["craft_before"] and row["craft_after"]:
-        print(cid, [(int(r),int(c),int(before[r,c]),int(after[r,c]),bool(domains.protected[r,c]))
-                    for r,c in np.argwhere(diff)], check_craft_actions(first),trace["passes"][:2],flush=True)
+        pipe = KnittingPipeline(None, config=PipelineConfig(fixed_plan_path=str(path),enable_llm_repair=False))
+        _,spec = pipe._step1_design(cid)
+        domains = prepare_output_domains(pipe._step2_realization(spec))
+    assert np.array_equal(enforce_output_domains(after,domains)[0], after)
+    events = [(r,c,a) for r,c,a,m in record["events"] if m=="main"]
+    row = dict(case=cid, planned=len(events), changed=int((original!=after).sum()),
+               c1_added=record["guard"]["scoped_c1_repair"]["c1_transitions_added"],
+               selected_pass=record["guard"]["selected_pass"])
+    for key,g in [('original',original),('no_contract',baseline),('v4',after)]:
+        craft = check_craft_actions(g)
+        assert not check_physical(g)
+        row[key+'_craft'] = len(craft)
+        row[key+'_rules'] = ','.join(sorted({v.rule for v in craft}))
+        row[key+'_matched'] = sum(int(g[r,c]==a) for r,c,a in events)
+        if json.loads(data)['motifs'][1]['effect']=='wave_tuck':
+            split = g==actions.idx('f_split')
+            tuck = g==actions.idx('f_tuck')
+            pairs = int((split[:,:-1]&tuck[:,1:]).sum())
+            row[key+'_pairs'] = pairs
+            row[key+'_orphans'] = int(split.sum()+tuck.sum())-2*pairs
     return row
 
 

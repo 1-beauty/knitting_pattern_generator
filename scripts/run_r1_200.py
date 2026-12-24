@@ -61,6 +61,8 @@ def run(path):
         results[method] = res.action_grid_40x40
         stats[method] = dict(seconds=res.execution_time)
         if method == 'event':
+            schedule = res.statistics['event_schedule']
+            guard = res.statistics['final_contract_guard']
             events = sorted(set((int(e.row),int(e.col),actions.idx(e.action_abbr),str(e.region_id))
                                 for e in res.events))
             realized = [(str(z.region_id),str(z.event_pattern)) for z in res.realization_plan.regions]
@@ -78,7 +80,7 @@ def run(path):
                            independent=len(audit(g)))
     np.savez_compressed(OUT / (path.stem+'.npz'), **results)
     (OUT / (path.stem+'.json')).write_text(json.dumps(dict(
-        stats=stats, events=events, realized=realized)), encoding='utf8')
+        stats=stats, events=events, realized=realized, schedule=schedule, guard=guard)), encoding='utf8')
     return path.stem
 
 

@@ -197,6 +197,14 @@ class KnittingPipeline:
             events = []
         else:
             events = self._step3_events(realization_plan)
+        domains = None
+        scheduled = events
+        if not _dense and self.config.enforce_final_contract:
+            from generation.final_contract_guard import prepare_output_domains, schedule_events
+            domains = prepare_output_domains(realization_plan)
+            scheduled, changes = schedule_events(events, domains)
+            result.statistics["event_schedule"] = dict(count=len(scheduled), changes=changes)
+        # Preserve the original event list for intent scoring.
         timings["step3_event_planning"] = time.time() - _t
         result.events = events
         result.statistics["total_events"] = len(events)
@@ -206,7 +214,7 @@ class KnittingPipeline:
         if _dense:
             action_grid = self.action_builder.build_dense(realization_plan)
         else:
-            action_grid = self._step4_build(realization_plan, events)
+            action_grid = self._step4_build(realization_plan, scheduled)
         timings["step4_action_build"] = time.time() - _t
         # Capture rejection diagnostics from action builder
         _rej_info = getattr(self.action_builder, '_last_rejection_info', None)
@@ -219,7 +227,7 @@ class KnittingPipeline:
 
         # Step 5: Refinement
         _t = time.time()
-        action_grid = self._step5_refinement(action_grid, events)
+        action_grid = self._step5_refinement(action_grid, scheduled)
 
         # Step 6: Aesthetic
         action_grid = self._step6_aesthetic(action_grid, realization_plan)
@@ -278,7 +286,7 @@ class KnittingPipeline:
         # 边框保护：最终防线，必须在 _final_rules_pass 之后，确保边框像素不被任何后处理破坏
         action_grid = self._protect_border_pixels(action_grid, realization_plan)
         if self.config.enforce_final_contract and not _dense:
-            action_grid, contract_guard_stats = self._final_contract_pass(action_grid, realization_plan, events)
+            action_grid, contract_guard_stats = self._final_contract_pass(action_grid, realization_plan, scheduled, domains)
             result.statistics["final_contract_guard"] = contract_guard_stats
         else:
             result.statistics["final_contract_guard"] = {"disabled": True}
@@ -299,7 +307,7 @@ class KnittingPipeline:
     # Steps
     # ============================================================
 
-    def _final_contract_pass(self, action_grid, realization_plan, events=()):
+    def _final_contract_pass(self, action_grid, realization_plan, events=(), domains=None):
         """Close final scope/pair gaps and disclose hard-rule residuals.
 
         This bounded guard uses compiler geometry only; it never invokes the
@@ -308,11 +316,12 @@ class KnittingPipeline:
         from generation.final_contract_guard import (prepare_output_domains, enforce_output_domains,
             close_empty_base_support, recover_planned_wave_groups,
             add_scoped_c1_transitions)
-        domains = prepare_output_domains(realization_plan)
+        domains = domains or prepare_output_domains(realization_plan)
         current = action_grid.copy()
         seen = set()
         trace = []
         support_coordinates = set()
+        best = None
         reason = "pass_limit"
         for index in range(10):
             fingerprint = current.tobytes()
@@ -322,6 +331,9 @@ class KnittingPipeline:
             seen.add(fingerprint)
             current, counts = enforce_output_domains(current, domains)
             hard, craft = check_physical(current), check_craft_actions(current)
+            score = (len(hard), len(craft), int(np.count_nonzero(current != action_grid)))
+            if best is None or score < best[0]:
+                best = score, current.copy(), index + 1
             trace.append({"pass": index + 1, **counts,
                           "hard_violations": len(hard), "craft_violations": len(craft)})
             if not hard and not craft:
@@ -331,18 +343,18 @@ class KnittingPipeline:
                 current = self._final_rules_pass(current)
         # The saved result always satisfies the scope/pair filter. Hard-rule
         # validity is checked afterwards, not assumed after a restoration.
-        current, last = enforce_output_domains(current, domains)
+        current, last = enforce_output_domains(best[1], domains)
         current, support = close_empty_base_support(current, domains)
         support_coordinates.update(map(tuple, support["support_coordinates"]))
         current, recovery = recover_planned_wave_groups(current, domains,
             events if self.config.recover_final_wave_pairs else ())
         recovery["disabled"] = not self.config.recover_final_wave_pairs
-        current, c1_repair = add_scoped_c1_transitions(current, domains)
+        current, c1_repair = add_scoped_c1_transitions(current, domains, events=events)
         hard, craft = check_physical(current), check_craft_actions(current)
         planned_counts = {rid: sum(str(e.region_id) == rid for e in events) for rid in domains.region_ids}
         if not hard and not craft:
             reason = "valid"
-        return current, {"version": "final-contract-guard/v3c",
+        return current, {"version": "final-contract-guard/v4",
                          "base_realization_adjustment": {"inserted_support_cells": len(support_coordinates),
                              "coordinates": [list(x) for x in sorted(support_coordinates)],
                              "replaced_empty_texture_cells": len(support_coordinates),
@@ -351,7 +363,7 @@ class KnittingPipeline:
                              "changes_declared_empty_base": False},
                          "planned_wave_recovery": recovery, "solver_used": False,
                          "scoped_c1_repair": c1_repair,
-                         "passes": trace, "stop_reason": reason, "last_filter": last,
+                         "selected_pass": best[2], "passes": trace, "stop_reason": reason, "last_filter": last,
                          "changed_cells": int(np.count_nonzero(current != action_grid)),
                          "special_cells_before": int(np.count_nonzero(~np.isin(action_grid, [0, 1]))),
                          "special_cells_after": int(np.count_nonzero(~np.isin(current, [0, 1]))),

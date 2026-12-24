@@ -15,7 +15,7 @@ from core import actions
 from generation.action_builder import ActionBuilder
 from generation.event_planner import EventPlanner
 from generation.layer_utils import region_by_id
-from generation.mask_utils import has_mask_shape, point_in_mask
+from dataclasses import replace
 
 @dataclass
 class OutputDomains:
@@ -46,18 +46,7 @@ def prepare_output_domains(realization_plan):
         stencil = np.full((n, n), -1, dtype=np.int16)
         builder._draw_border(stencil, region)
         border_outline |= stencil >= 0
-    # Match _protect_border_pixels: an outer outline is reserved except where
-    # a declared child texture explicitly owns the same cell. This lets a
-    # clipped child retain its planned action inside the parent boundary.
-    child_texture = np.zeros((n, n), dtype=bool)
-    for region in ordered:
-        placement = region.placement or {}
-        if ((placement.get("clip_to_parent") or placement.get("parent_id"))
-                and region.layout_role != "border" and has_mask_shape(placement)):
-            for row, col in np.ndindex((n, n)):
-                if point_in_mask(row, col, placement, n):
-                    child_texture[row, col] = True
-    protected |= border_outline & ~child_texture
+    protected |= border_outline
     protected[[0, -1], :] = True
     protected[:, [0, -1]] = True
     base[[0, -1], :] = actions.DEFAULT_BG
@@ -187,8 +176,8 @@ def close_empty_base_support(grid, domains):
                     "changes_declared_empty_base": False}
 
 
-def add_scoped_c1_transitions(grid, domains, max_edits: int = 20):
-    """Add the smallest legal, in-scope split groups that reduce C1.
+def add_scoped_c1_transitions(grid, domains, max_edits: int = 20, events=()):
+    """Try nearby in-scope transitions that reduce C1.
 
     Only base-knit cells owned by the same planned event region are eligible.
     Wave regions receive an atomic split/tuck pair. Each proposal must reduce
@@ -200,12 +189,12 @@ def add_scoped_c1_transitions(grid, domains, max_edits: int = 20):
     current = np.asarray(grid).copy()
     edits = []
     base_ids = {actions.idx("f_knit"), actions.idx("b_knit")}
+    reserved = {(e.row, e.col) for e in events}
     transitions = ([actions.idx("f_split"), actions.idx("b_split")]
                    + sorted(actions.transfer_ids()))
     tuck = actions.idx("f_tuck")
 
     for _ in range(max_edits):
-        hard_before = check_physical(current)
         craft_before = check_craft_actions(current)
         c1_before = [v for v in craft_before if getattr(v, "rule", "") == "C1"]
         if not c1_before:
@@ -220,19 +209,20 @@ def add_scoped_c1_transitions(grid, domains, max_edits: int = 20):
                     if not (0 <= rr < current.shape[0] and 0 <= cc < current.shape[1]):
                         continue
                     owner = int(domains.owner[rr, cc])
-                    if owner < 0 or domains.protected[rr, cc] or int(current[rr, cc]) not in base_ids:
+                    if (rr, cc) in reserved or owner < 0 or domains.protected[rr, cc] or int(current[rr, cc]) not in base_ids:
                         continue
                     delta = domains.pair_deltas[owner]
                     for transition in transitions:
                         if transition not in domains.allowed_actions[owner]:
                             continue
                         # Only split actions participate in a wave pair.
-                        if delta is not None and transition not in actions.split_ids():
+                        if delta is not None and transition != actions.idx("f_split"):
                             continue
                         placements = [(rr, cc, transition)]
                         if delta is not None:
                             partner = cc + delta
                             if not (0 <= partner < current.shape[1]
+                                    and (rr, partner) not in reserved
                                     and domains.owner[rr, partner] == owner
                                     and not domains.protected[rr, partner]
                                     and int(current[rr, partner]) in base_ids
@@ -248,7 +238,7 @@ def add_scoped_c1_transitions(grid, domains, max_edits: int = 20):
                 hard_after = check_physical(trial)
                 craft_after = check_craft_actions(trial)
                 c1_after = sum(getattr(v, "rule", "") == "C1" for v in craft_after)
-                if (len(hard_after) <= len(hard_before)
+                if (not hard_after and np.array_equal(enforce_output_domains(trial, domains)[0], trial)
                         and len(craft_after) < len(craft_before)
                         and c1_after < len(c1_before)):
                     current = trial
@@ -325,3 +315,53 @@ def recover_planned_wave_groups(grid, domains, events):
         audit["recovered_groups"] += 1
         current = trial
     return current, audit
+
+
+def schedule_events(events, domains):
+    """Keep exact groups first. Relocate blocked groups at most two cells."""
+    owners = {rid: k for k, rid in enumerate(domains.region_ids)}
+    groups = {}
+    for e in events:
+        k = owners.get(str(e.region_id))
+        if k is None:
+            continue
+        delta = domains.pair_deltas[k]
+        wave = delta is not None and e.action_abbr in ('f_split', 'f_tuck')
+        anchor = e.col - delta if wave and e.action_abbr == 'f_tuck' else e.col
+        key = (k, e.row, anchor, 'pair' if wave else e.action_abbr)
+        groups.setdefault(key, {})[e.action_abbr] = e
+
+    used = set()
+    placed = []
+    changes = []
+    pending = []
+    height, width = domains.owner.shape
+
+    def reserve(key, members, dr, dc):
+        k, row, col, kind = key
+        proto = next(iter(members.values()))
+        cells = [(row+dr, col+dc, kind)]
+        if kind == 'pair':
+            cells = [(row+dr, col+dc, 'f_split'),
+                     (row+dr, col+dc+domains.pair_deltas[k], 'f_tuck')]
+        if any(not (0 <= r < height and 0 <= c < width)
+               or domains.protected[r,c] or domains.owner[r,c] != k
+               or (r,c) in used for r,c,_ in cells):
+            return False
+        for r,c,a in cells:
+            placed.append(replace(members.get(a, proto), row=r, col=c, action_abbr=a))
+            used.add((r,c))
+        if dr or dc or len(members) < len(cells):
+            changes.append(dict(group=list(key), offset=[dr,dc], added=len(cells)-len(members)))
+        return True
+
+    for key, members in sorted(groups.items(), key=lambda item: -len(item[1])):
+        if not reserve(key, members, 0, 0):
+            pending.append((key, members))
+    offsets = sorted((abs(r)+abs(c),abs(r),r,c) for r in range(-2,3)
+                     for c in range(-2,3) if 0 < abs(r)+abs(c) <= 2)
+    for key, members in pending:
+        if key[-1] in ('f_knit','b_knit') or not any(
+                reserve(key, members, dr, dc) for _,_,dr,dc in offsets):
+            changes.append(dict(group=list(key), skipped=True))
+    return placed, changes
