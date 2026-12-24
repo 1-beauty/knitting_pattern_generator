@@ -4,7 +4,7 @@
 
 ## Methods
 
-| method | zero hard | zero craft | mean hard after | mean special cells | mean planned events (full denominator) | event retention | mean time (s) |
+| method | zero hard | zero craft | mean hard after | mean special cells | mean planned events (full denominator) | action count ratio | mean time (s) |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | full_event | 38/50 | 50/50 | 0.380 | 61.12 | 70.58 | 0.950 | 0.513 |
 | event_no_layer_clip | 38/50 | 50/50 | 0.380 | 61.12 | 70.58 | 0.950 | 0.502 |
@@ -13,13 +13,6 @@
 | plan_grid | 38/50 | 45/50 | 0.460 | 49.64 | 70.58 | 0.780 | 0.147 |
 | plan_grid_repair | 39/50 | 50/50 | 0.300 | 46.80 | 70.58 | 0.718 | 0.162 |
 
-## Interpretation
+## Correction
 
-- The full event pipeline retains the largest number of planned special-action cells among the compared methods, with an event-retention proxy of 0.950.
-- Plan-Grid has lower mean hard violations in this replay, but its event-retention proxy is 0.780 versus 0.950 for the full event pipeline.
-- Region IoU is not dominated by the full pipeline in this replay. This metric should be reported as a trade-off, not used to claim universal superiority.
-- The experiment supports a narrower claim about preserving sparse intended texture events and paired wave operations. It does not yet support claims about semantic parsing quality or human preference.
-
-## Required next experiment
-
-Run the same manifest with a real parser or blinded human annotations. Store the parsed PatternPlan, annotator agreement, and reference intent masks separately from this replay.
+The legacy retention field is a count ratio without location or action matching. Rule counts reflect an intermediate stage. Some synthetic captions and parent IDs disagree with the plans. Do not use this pilot for semantic or final compliance claims. See ../r1_200/report.md for a separate experiment.
