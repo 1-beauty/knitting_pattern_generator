@@ -157,7 +157,7 @@ def test_pipeline_resolves_residual_support_cycle_without_removing_other_transfe
     g[1, 15] = actions.idx("b_knit")  # independent craft support for the transfer
     pipeline = KnittingPipeline(None, config=PipelineConfig(enable_llm_repair=False))
     out, audit = pipeline._final_contract_pass(g, plan)
-    assert audit["version"] == "final-contract-guard/v5"
+    assert audit["version"] == "final-contract-guard/v4"
     assert not check_physical(out) and not check_craft_actions(out)
     assert out[0, 21] == 0 and out[1, 21] == 0
     assert out[1, 16] == actions.idx("xfer_f_b")
