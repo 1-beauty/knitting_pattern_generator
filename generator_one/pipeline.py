@@ -15,6 +15,7 @@
 
 import time
 import json
+import copy
 import numpy as np
 from pathlib import Path
 from dataclasses import dataclass, field as dc_field
@@ -60,6 +61,45 @@ def action_grid_to_rgb(action_grid: np.ndarray) -> np.ndarray:
     return rgb
 
 
+def realization_adjustments(requested: VisualSpec, realized: RealizationPlan) -> Dict[str, Any]:
+    """Expose requested placement changes without changing the compiled design.
+
+    Comparison is limited to explicit placement fields with the same semantics
+    on both sides, plus border thickness. Different representational names
+    (visual effect versus event family) are deliberately not compared as equals.
+    Added defaults are not changes to a user-specified value. A record signals
+    an observable conversion adjustment, not proof of a compiler defect.
+    """
+    regions = {r.region_id: r for r in realized.regions}
+    changes: List[Dict[str, Any]] = []
+    missing: List[str] = []
+    placement_fields = ("center", "size", "shape", "mask_shape", "parent_id",
+                        "aspect", "rotation", "top_left", "bottom_right")
+    for source in requested.regions:
+        target = regions.get(source.region_id)
+        if target is None:
+            missing.append(source.region_id)
+            continue
+        before, after = source.placement or {}, target.placement or {}
+        for key in placement_fields:
+            if key in before and before[key] != after.get(key):
+                changes.append({"region_id": source.region_id,
+                    "field": "placement." + key,
+                    "requested": copy.deepcopy(before[key]),
+                    "realized": copy.deepcopy(after.get(key)),
+                    "kind": "changed" if key in after else "removed"})
+        if source.layout_role in {"border", "frame"}:
+            params = source.params or {}
+            key = next((k for k in ("border_thickness", "thickness") if k in params), None)
+            if key is not None and params[key] != target.border_thickness:
+                changes.append({"region_id": source.region_id,
+                    "field": "params." + key,
+                    "requested": copy.deepcopy(params[key]),
+                    "realized": target.border_thickness, "kind": "changed"})
+    return {"stage": "visual_to_realization", "changed_fields": changes,
+        "missing_region_ids": missing, "has_adjustments": bool(changes or missing)}
+
+
 @dataclass
 class PipelineConfig:
     num_few_shot_examples: int = 4
@@ -74,6 +114,8 @@ class PipelineConfig:
     fixed_plan_path: str = ""  # Ablation: reuse a fixed pattern_plan JSON, skip LLM
     no_layer_clip: bool = False  # Baseline: disable layer clipping
     no_wave_pair_guard: bool = False  # Baseline: disable wave pair guard
+    enforce_final_contract: bool = True  # Versioned deterministic scope/owner/pair guard
+    recover_final_wave_pairs: bool = True  # Only exact original planned pairs; rule-checked
     compile_mode: str = "event"  # event: 稀疏事件编译（完整方法）/ dense: Plan-Grid 密集填充基线
 
 
@@ -141,9 +183,12 @@ class KnittingPipeline:
 
         # Step 2: VisualSpec -> RealizationPlan
         _t = time.time()
+        requested_visual_spec = copy.deepcopy(visual_spec)
         realization_plan = self._step2_realization(visual_spec)
         timings["step2_realization"] = time.time() - _t
         result.realization_plan = realization_plan
+        result.statistics["realization_adjustments"] = realization_adjustments(
+            requested_visual_spec, realization_plan)
 
         # Step 3: RealizationPlan -> EventPoints
         _t = time.time()
@@ -232,6 +277,11 @@ class KnittingPipeline:
 
         # 边框保护：最终防线，必须在 _final_rules_pass 之后，确保边框像素不被任何后处理破坏
         action_grid = self._protect_border_pixels(action_grid, realization_plan)
+        if self.config.enforce_final_contract and not _dense:
+            action_grid, contract_guard_stats = self._final_contract_pass(action_grid, realization_plan, events)
+            result.statistics["final_contract_guard"] = contract_guard_stats
+        else:
+            result.statistics["final_contract_guard"] = {"disabled": True}
         timings["post_guards_final"] = time.time() - _t
 
         result.action_grid_40x40 = action_grid
@@ -248,6 +298,76 @@ class KnittingPipeline:
     # ============================================================
     # Steps
     # ============================================================
+
+    def _final_contract_pass(self, action_grid, realization_plan, events=()):
+        """Close final scope/pair gaps and disclose hard-rule residuals.
+
+        This bounded guard uses compiler geometry only; it never invokes the
+        experimental CSP baseline. Every removal and repeat is recorded.
+        """
+        from generation.final_contract_guard import (prepare_output_domains, enforce_output_domains,
+            close_empty_base_support, recover_planned_wave_groups,
+            add_scoped_c1_transitions)
+        domains = prepare_output_domains(realization_plan)
+        current = action_grid.copy()
+        seen = set()
+        trace = []
+        support_coordinates = set()
+        reason = "pass_limit"
+        for index in range(10):
+            fingerprint = current.tobytes()
+            if fingerprint in seen:
+                reason = "cycle"
+                break
+            seen.add(fingerprint)
+            current, counts = enforce_output_domains(current, domains)
+            hard, craft = check_physical(current), check_craft_actions(current)
+            trace.append({"pass": index + 1, **counts,
+                          "hard_violations": len(hard), "craft_violations": len(craft)})
+            if not hard and not craft:
+                reason = "valid"
+                break
+            if index < 9:
+                current = self._final_rules_pass(current)
+        # The saved result always satisfies the scope/pair filter. Hard-rule
+        # validity is checked afterwards, not assumed after a restoration.
+        current, last = enforce_output_domains(current, domains)
+        current, support = close_empty_base_support(current, domains)
+        support_coordinates.update(map(tuple, support["support_coordinates"]))
+        current, recovery = recover_planned_wave_groups(current, domains,
+            events if self.config.recover_final_wave_pairs else ())
+        recovery["disabled"] = not self.config.recover_final_wave_pairs
+        current, c1_repair = add_scoped_c1_transitions(current, domains)
+        hard, craft = check_physical(current), check_craft_actions(current)
+        planned_counts = {rid: sum(str(e.region_id) == rid for e in events) for rid in domains.region_ids}
+        if not hard and not craft:
+            reason = "valid"
+        return current, {"version": "final-contract-guard/v3c",
+                         "base_realization_adjustment": {"inserted_support_cells": len(support_coordinates),
+                             "coordinates": [list(x) for x in sorted(support_coordinates)],
+                             "replaced_empty_texture_cells": len(support_coordinates),
+                             "knit_bed_adjustments": support["knit_bed_adjustments"],
+                             "changes_declared_base_orientation": support["changes_declared_base_orientation"],
+                             "changes_declared_empty_base": False},
+                         "planned_wave_recovery": recovery, "solver_used": False,
+                         "scoped_c1_repair": c1_repair,
+                         "passes": trace, "stop_reason": reason, "last_filter": last,
+                         "changed_cells": int(np.count_nonzero(current != action_grid)),
+                         "special_cells_before": int(np.count_nonzero(~np.isin(action_grid, [0, 1]))),
+                         "special_cells_after": int(np.count_nonzero(~np.isin(current, [0, 1]))),
+                         "region_responses": [{"region_id": rid,
+                             "eligible_cells": int(np.count_nonzero(domains.owner == k)),
+                             "planned_events": planned_counts[rid],
+                             "response_diagnostic": ("no_eligible_cells" if not np.any(domains.owner == k)
+                                 else "no_planned_events" if not planned_counts[rid]
+                                 else "no_special_output" if not np.any((domains.owner == k) & ~np.isin(current, [0, 1]))
+                                 else "special_output_present"),
+                             "output_special_cells": int(np.count_nonzero((domains.owner == k) & ~np.isin(current, [0, 1]))),
+                             "pair_required": domains.pair_deltas[k] is not None,
+                             "no_special_response": bool(not np.any((domains.owner == k) & ~np.isin(current, [0, 1])))}
+                             for k, rid in enumerate(domains.region_ids)],
+                         "hard_violations": len(hard), "craft_violations": len(craft),
+                         "joint_rule_valid": not hard and not craft}
 
     def _step1_design(
         self,

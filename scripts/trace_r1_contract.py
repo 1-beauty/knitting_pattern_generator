@@ -17,7 +17,7 @@ sys.path.insert(0, str(ROOT / "generator_one"))
 logging.disable(logging.CRITICAL)
 from pipeline import KnittingPipeline, PipelineConfig
 from generation.final_contract_guard import prepare_output_domains, enforce_output_domains
-from rules import check_craft_actions
+from rules import check_craft_actions, check_physical
 
 
 def inspect_case(cid):
@@ -49,10 +49,16 @@ def inspect_case(cid):
         if before[r,c] != a and after[r,c] == a:
             counts["gained"] += 1
     stats = record["stats"]
+    final_craft = check_craft_actions(replay)
+    final_hard = check_physical(replay)
     row = dict(case=cid, planned=len(planned), **counts, changed=int(diff.sum()),
                first_changes=int((before!=first).sum()), later_net=int((first!=after).sum()),
                stop=trace["stop_reason"], craft_before=stats["no_contract"]["craft"],
-               craft_after=stats["event"]["craft"])
+               craft_after=stats["event"]["craft"],
+               final_hard_rules=";".join(sorted({str(v.rule) for v in final_hard})),
+               final_craft_rules=";".join(sorted({str(v.rule) for v in final_craft})),
+               c1_added=trace.get("scoped_c1_repair",{}).get("c1_transitions_added",0),
+               c1_repair_stop=trace.get("scoped_c1_repair",{}).get("stop_reason",""))
     if not row["craft_before"] and row["craft_after"]:
         print(cid, [(int(r),int(c),int(before[r,c]),int(after[r,c]),bool(domains.protected[r,c]))
                     for r,c in np.argwhere(diff)], check_craft_actions(first),trace["passes"][:2],flush=True)
