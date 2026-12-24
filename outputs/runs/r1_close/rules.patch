@@ -1,0 +1,86 @@
+diff --git a/generator_one/rules/craft_rules.py b/generator_one/rules/craft_rules.py
+index 2473826..b004e76 100644
+--- a/generator_one/rules/craft_rules.py
++++ b/generator_one/rules/craft_rules.py
+@@ -98,22 +98,6 @@ def check_action_grid(grid: np.ndarray) -> List[Violation]:
+     # 说明该列处于 cable 影响范围内，应豁免 C1 检查。
+     # ------------------------------------------------------------
+     
+-    # 预计算：收集所有 transfer 所在的列，扩展 ±2 列作为 cable 影响区。
+-    # cable 实际影响范围 = transfer列 ± side_offset(通常2) ± b_knit支撑(1)
+-    # = center_col ± 3。从 transfer 列扩展 ±2 可覆盖 center_col ± 4，
+-    # 已包含全部 cable 影响区并留 1 列余量。
+-    _cable_affected_cols: Set[int] = set()
+-    if _XFER:
+-        for i in range(rows):
+-            for j in range(cols):
+-                if int(grid[i, j]) in _XFER:
+-                    for dj in range(-2, 3):
+-                        nj = j + dj
+-                        if 0 <= nj < cols:
+-                            _cable_affected_cols.add(nj)
+-    
+-    _B_KNIT = actions.idx_safe("b_knit", default=-1)
+-
+     def _has_transition_nearby(row: int, col: int) -> bool:
+         """
+         检查该位置附近是否已有 transfer/split 做过渡
+@@ -132,13 +116,6 @@ def check_action_grid(grid: np.ndarray) -> List[Violation]:
+                     return True
+         return False
+ 
+-    def _is_border_b_knit(row: int, col: int) -> bool:
+-        """Check if pixel at (row,col) is b_knit.
+-        b_knit is only used for intentional geometric borders (back_loop_outline),
+-        so ANY b_knit pixel creating a bed switch is a deliberate border transition,
+-        not a C1 violation."""
+-        return _B_KNIT >= 0 and int(grid[row, col]) == _B_KNIT
+-    
+     # 对每一列统计"连续切换 streak"
+     col_streak: Dict[int, int] = {}
+     col_prev_row: Dict[int, int] = {}
+@@ -163,22 +140,12 @@ def check_action_grid(grid: np.ndarray) -> List[Violation]:
+                 col_streak[j] = 0
+                 continue
+     
+-            # Cable 影响区内的列：transfer 已经处理了床切换，豁免 C1
+-            if j in _cable_affected_cols:
+-                col_streak[j] = 0
+-                continue
+-    
+-            # 附近已有 split / transfer 过渡，不报
++            # 仅当当前切换附近存在 split / transfer 过渡时豁免 C1。
++            # 避免某一行的 transfer 将整列在远处的独立切换一并豁免。
+             if _has_transition_nearby(i, j):
+                 col_streak[j] = 0
+                 continue
+ 
+-            # 几何边框豁免：如果 bed 切换由 b_knit 边框像素引起，
+-            # 该切换是预期的（f_knit↔b_knit 是边框轮廓），不报 C1。
+-            if _is_border_b_knit(i, j) or _is_border_b_knit(i + 1, j):
+-                col_streak[j] = 0
+-                continue
+-
+             # streak 统计
+             prev = col_prev_row.get(j, -99)
+             if i - prev == 1:
+@@ -465,4 +432,4 @@ def _find_boundary(
+             if (i + di, j + dj) in r2:
+                 boundary.append((i, j))
+                 break
+-    return boundary
+\ No newline at end of file
++    return boundary
+diff --git a/generator_one/rules/physical_rules.py b/generator_one/rules/physical_rules.py
+index 3654a97..2cbe7a5 100644
+--- a/generator_one/rules/physical_rules.py
++++ b/generator_one/rules/physical_rules.py
+@@ -50,7 +50,7 @@ def check(grid: np.ndarray) -> List[Violation]:
+     _TRANSFER = actions.transfer_ids()
+     _TUCK = actions.tuck_ids()
+     _DROP = actions.drop_ids()
+-    _MAX_OFFSET = actions.executable_max_transfer_offset()
++    _MAX_OFFSET = actions.max_transfer_offset()
+ 
+     for i in range(rows):
+         # 同行移针目标碰撞检测

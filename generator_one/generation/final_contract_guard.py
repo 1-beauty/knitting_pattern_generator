@@ -367,7 +367,7 @@ def schedule_events(events, domains):
     return placed, changes
 
 
-def bridge_outline_gaps(grid, domains, events=()):
+def bridge_outline_gaps(grid, domains, events=(), *, batch=True):
     '''Close a single opposite-bed ground stitch between matching outlines.'''
     from rules import check_physical, check_craft_actions
 
@@ -376,6 +376,36 @@ def bridge_outline_gaps(grid, domains, events=()):
     knits = {actions.idx('f_knit'), actions.idx('b_knit')}
     craft = check_craft_actions(current)
     edits = []
+    if batch and craft and all(v.rule == 'C1' for v in craft):
+        # Fast path only for pure knit columns with unambiguous single gaps.
+        # Nearby transfers can exempt individual runs. Exclude such windows.
+        trial = current.copy()
+        pending = []
+        transitions = np.isin(current, list(actions.split_ids() | actions.transfer_ids()))
+        for v in craft:
+            col = int(v.col)
+            line = current[:, col]
+            switches = line[1:] != line[:-1]
+            starts = np.flatnonzero(switches[:-2] & switches[1:-1] & switches[2:])
+            for start in starts:
+                if not set(map(int, line[start:start+4])) <= knits:
+                    continue
+                if transitions[max(0,start-1):start+5,max(0,col-2):col+3].any():
+                    continue
+                for row in (int(start)+1, int(start)+2):
+                    if not (1 < row < len(line)-2 and 0 < col < current.shape[1]-1):
+                        continue
+                    if ((row,col) in reserved or domains.protected[row,col]
+                            or not domains.protected[row-1,col] or not domains.protected[row+1,col]
+                            or line[row] != domains.base[row,col] or trial[row,col] != line[row]):
+                        continue
+                    trial[row,col] = line[row-1]
+                    pending.append(dict(row=row, col=col, declared=int(line[row]),
+                                        realized=int(line[row-1])))
+                    break
+        if (pending and not check_craft_actions(trial) and not check_physical(trial)
+                and np.array_equal(enforce_output_domains(trial, domains)[0], trial)):
+            return trial, pending
     for violation in craft:
         if violation.rule != 'C1':
             continue
