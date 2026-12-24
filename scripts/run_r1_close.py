@@ -7,6 +7,7 @@ from ortools.sat.python import cp_model
 from scipy.ndimage import label
 from audit_r1_independent_checker import audit
 sys.path.insert(0, 'generator_one')
+sys.path.insert(0, 'outputs/runs/r1_close/frozen')
 from core import actions
 from rules import check_physical, check_craft_actions
 from generation.final_contract_guard import OutputDomains, bridge_outline_gaps
